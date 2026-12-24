@@ -1,0 +1,1812 @@
+[
+ {
+  "id": "U00",
+  "title": "Boot & Loading",
+  "kind": "U",
+  "room": "Splash",
+  "group": "A · Boot & onboarding",
+  "purpose": "Cold start: Unity player boots, the Kotlin game-core loads the save, the clock is reconciled, the Studio Lot is pre-loaded behind the splash.",
+  "elements": [
+   "Animated clapperboard logo (first render of the 3D world)",
+   "Progress bar fed by real init steps (core init → save restore → clock catch-up → Lot Addressables)",
+   "Rotating tip line (includes the time rule)"
+  ],
+  "notes": [
+   [
+    395,
+    90
+   ],
+   [
+    548,
+    268
+   ],
+   [
+    548,
+    318
+   ]
+  ],
+  "data": "Reads: save metadata, last wall-clock anchor. Writes: nothing.",
+  "time": "0 days (≤ 4 s target)",
+  "nxt": "U02 Studio Lot (returning) · N01 Consent (first run)"
+ },
+ {
+  "id": "U01",
+  "title": "Producer Setup (Avatar Selection)",
+  "kind": "U",
+  "room": "Dressing room",
+  "group": "A · Boot & onboarding",
+  "purpose": "First character-selection moment: the player picks the 3D producer avatar who will physically walk through every room.",
+  "elements": [
+   "Swipeable 3D avatar carousel (6 base rigs × outfits); the chosen avatar is used in every door transition",
+   "Name and studio banner (the only typing in the game besides title/logline)",
+   "Outfit and banner colour (cosmetic; banner colour tints posters and the Lot signboard)",
+   "Starting wallet and clock start (Day 1)"
+  ],
+  "notes": [
+   [
+    255,
+    150
+   ],
+   [
+    548,
+    62
+   ],
+   [
+    548,
+    160
+   ],
+   [
+    548,
+    304
+   ]
+  ],
+  "data": "Writes: StudioProfile, AvatarProfile, initial ledger entry (STARTING_FUND ₹5 Cr), clock epoch.",
+  "time": "0 days (setup is free)",
+  "nxt": "U02 Studio Lot (guided tour on)"
+ },
+ {
+  "id": "U02",
+  "title": "Studio Lot (Hub World)",
+  "kind": "U",
+  "room": "Studio Lot",
+  "group": "A · Boot & onboarding",
+  "purpose": "The always-loaded 3D hub. Every room is a door on this street; the sky runs a full day/night cycle once per real minute (= one game day).",
+  "elements": [
+   "Eight room doors (Office, Casting, Storyboard, Set, Edit, Marketing, Premiere, Vault); the next logical step glows",
+   "Guided hint: pill that names the next action for the oldest film that needs the player",
+   "Pipeline pins: one chip per film (stage / promo day / run day); tap = walk to that room",
+   "Native hand-off buttons: Data Hub (N02) and Studio Upgrades (U29)",
+   "Studio level + XP and day/night sun arc",
+   "Producer avatar with the hired cast trailing behind"
+  ],
+  "notes": [
+   [
+    395,
+    148
+   ],
+   [
+    296,
+    36
+   ],
+   [
+    8,
+    254
+   ],
+   [
+    686,
+    296
+   ],
+   [
+    640,
+    44
+   ],
+   [
+    372,
+    300
+   ]
+  ],
+  "data": "Reads: pipeline snapshot, clock, wallet, level. Sends: ENTER_ROOM(roomId). Never writes.",
+  "time": "Clock runs (1 min = 1 day); sky cycle = 60 s",
+  "nxt": "U03 → any room · N02 Data Hub"
+ },
+ {
+  "id": "U03",
+  "title": "3D Door Transition (Walk In / Walk Out)",
+  "kind": "U",
+  "room": "Every room",
+  "group": "A · Boot & onboarding",
+  "purpose": "The signature transition. The producer avatar is seen walking to a door, entering the room, and walking out when the task is confirmed. A door \"airlock\" hides additive scene loading.",
+  "elements": [
+   "Auto-walk along a NavMesh path, third-person follow camera; cast entourage follows at 1.2 m",
+   "Door-open animation + light spill; room scene loads additively behind the door (airlock)",
+   "Camera cut/dolly into the room; room HUD fades in; ambient track crossfades",
+   "Exit: avatar walks back out; the next required door glows; Guided mode can auto-continue"
+  ],
+  "notes": [
+   [
+    12,
+    30
+   ],
+   [
+    210,
+    30
+   ],
+   [
+    408,
+    30
+   ],
+   [
+    606,
+    30
+   ]
+  ],
+  "data": "Bridge: ENTER_ROOM / ROOM_READY / EXIT_ROOM. No state written until the room confirms.",
+  "time": "Walk-in ≈ 3.2 s, walk-out ≈ 2.5 s; skip = 0.6 s (does not change game time)",
+  "nxt": "Any room"
+ },
+ {
+  "id": "U04",
+  "title": "Producer's Office — New Film",
+  "kind": "U",
+  "room": "Office",
+  "group": "B · Develop",
+  "purpose": "Creates the film shell: title, genre, budget. Replaces the legacy \"basics\" tab and adds genre as a first-class attribute.",
+  "elements": [
+   "Title field (only mandatory typing)",
+   "Primary genre (15) + optional secondary tags; drives suggested scene cards and environments",
+   "Tone tags (Mass / Emotional / Dark …) bias scene-card fit",
+   "Budget slider in ₹ Cr, capped by wallet (Indian grouping on long-press)",
+   "Optional logline (140 chars, no scoring; shown on posters/news)",
+   "Checks panel (funds, free production slot) and the single forward action"
+  ],
+  "notes": [
+   [
+    276,
+    58
+   ],
+   [
+    276,
+    94
+   ],
+   [
+    276,
+    160
+   ],
+   [
+    276,
+    214
+   ],
+   [
+    596,
+    148
+   ],
+   [
+    604,
+    296
+   ]
+  ],
+  "data": "Writes (on Next): Movie(state=DEVELOPING, genre, tags, budget). No money moves yet.",
+  "time": "Clock runs; no time cost",
+  "nxt": "U05 Casting Hall"
+ },
+ {
+  "id": "U05",
+  "title": "Casting Hall — Lead Audition (Character Selection)",
+  "kind": "U",
+  "room": "Casting Hall",
+  "group": "B · Develop",
+  "purpose": "Primary character-selection scene. Candidates walk onto the audition stage one by one; the player swipes the 3D carousel and hires.",
+  "elements": [
+   "Role tabs for all seven roles (legacy limits: up to 3 director/actor/actress/writer/music, 1 cine, 1 editor)",
+   "Centre candidate performs an idle/pose loop; neighbours are lower-LOD; swipe or ◀ ▶",
+   "Info plate: grade, rating trend, rate, P/L, films/hits, availability, genre strength",
+   "\"Hire as primary ★\" makes the explicit primary (fixes legacy last-checked quirk)",
+   "Screen test: 10 s clip that reveals chemistry hints (unlocks at Lv 2)",
+   "Running cast-cost vs budget; hand-off to the native catalogue for sort/filter-heavy browsing"
+  ],
+  "notes": [
+   [
+    140,
+    36
+   ],
+   [
+    270,
+    130
+   ],
+   [
+    554,
+    38
+   ],
+   [
+    554,
+    188
+   ],
+   [
+    554,
+    250
+   ],
+   [
+    4,
+    314
+   ]
+  ],
+  "data": "Reads: CrewSeed + CrewState (rate, rating), availability rules. Sends: CAST_BROWSE_REQUEST / HIRE_CONFIRM. Kotlin validates limits and funds.",
+  "time": "No time cost (clock runs)",
+  "nxt": "U06 · U07 · U08"
+ },
+ {
+  "id": "U06",
+  "title": "Casting Hall — Lead Pair & Chemistry",
+  "kind": "U",
+  "room": "Casting Hall",
+  "group": "B · Develop",
+  "purpose": "Hero and heroine stand together so the player sees chemistry as a visible, understandable bonus (not hidden maths).",
+  "elements": [
+   "Hero card (rate, rating, genre strengths, availability)",
+   "Chemistry meter from past pairings + genre match; feeds crewFit in scene scoring",
+   "Heroine card",
+   "Hire pair / swap one member without leaving the scene"
+  ],
+  "notes": [
+   [
+    2,
+    42
+   ],
+   [
+    286,
+    38
+   ],
+   [
+    618,
+    42
+   ],
+   [
+    296,
+    312
+   ]
+  ],
+  "data": "Reads: pairing history (CrewState.pairs), genre tags. Chemistry shown = value Kotlin uses (no hidden modifier).",
+  "time": "No time cost",
+  "nxt": "U07 Technical crew"
+ },
+ {
+  "id": "U07",
+  "title": "Casting Hall — Technical Crew Wall",
+  "kind": "U",
+  "room": "Casting Hall",
+  "group": "B · Develop",
+  "purpose": "Music director, cinematographer, editor and writer are picked from a framed \"wall of portraits\" (denser roles use this view instead of the audition stage).",
+  "elements": [
+   "Column per role with three suggested portraits (filter by genre fit); scroll for more",
+   "Selected frames glow gold; selection limits enforced by Kotlin",
+   "Budget bar: cast cost vs budget (remaining for scenes + reserve)",
+   "Forward to contract"
+  ],
+  "notes": [
+   [
+    24,
+    44
+   ],
+   [
+    168,
+    66
+   ],
+   [
+    8,
+    312
+   ],
+   [
+    614,
+    312
+   ]
+  ],
+  "data": "Same bridge messages as U05. Technical crew skills feed Editing (editor), Sound (music) and Shoot (cine).",
+  "time": "No time cost",
+  "nxt": "U08 Contract"
+ },
+ {
+  "id": "U08",
+  "title": "Contract Signing (\"Make Sure\")",
+  "kind": "U",
+  "room": "Office",
+  "group": "B · Develop",
+  "purpose": "Final confirmation of cast, crew and costs. Cast cost is debited here (legacy: at creation).",
+  "elements": [
+   "Itemised contract: cast & crew lines (tap to expand all credits)",
+   "Scene budget and the **reserve** (the 4 legacy scene rows that were never spent now fund Editing and Promotion)",
+   "Wallet before/after; optional co-director note",
+   "Sign: one transactional use-case; walks the avatar out of the office"
+  ],
+  "notes": [
+   [
+    156,
+    44
+   ],
+   [
+    156,
+    140
+   ],
+   [
+    534,
+    42
+   ],
+   [
+    534,
+    288
+   ]
+  ],
+  "data": "Writes (single Room transaction): Movie(state=READY), CastCredit×n, SceneCost schedule (5×a,b,c), reserve, ledger CAST −₹2.6 Cr, news item.",
+  "time": "No time cost; starts the film's production clock stamp (devDay)",
+  "nxt": "U03 → U09 Storyboard"
+ },
+ {
+  "id": "U09",
+  "title": "Storyboard Room (Scene Cards per Stage)",
+  "kind": "U",
+  "room": "Storyboard Room",
+  "group": "B · Develop",
+  "purpose": "Implements the \"Approach V2\" beat cards in 3D: one card per beat, dealt per genre, with beat-fit and continuity shown as simple hints.",
+  "elements": [
+   "Five pinned beat panels (Intro, First Half, Interval, Second Half, Climax); tap to focus",
+   "Chosen card per beat with fit pips and arrows showing story continuity",
+   "Three dealt cards for the focused beat with risk and cost modifier (safe −10 %, bold +15 %)",
+   "Contextual explanation (why these cards)",
+   "Live story-score hint (never the final score)",
+   "Next: location scout"
+  ],
+  "notes": [
+   [
+    16,
+    30
+   ],
+   [
+    140,
+    42
+   ],
+   [
+    252,
+    196
+   ],
+   [
+    6,
+    198
+   ],
+   [
+    556,
+    214
+   ],
+   [
+    614,
+    312
+   ]
+  ],
+  "data": "Writes: StageCardChoice(movieId, stage, cardId). Reads: scene-card catalogue, genre tags.",
+  "time": "No time cost",
+  "nxt": "U10 Location Scout"
+ },
+ {
+  "id": "U10",
+  "title": "Location Scout (Environment Select)",
+  "kind": "U",
+  "room": "Storyboard Room",
+  "group": "B · Develop",
+  "purpose": "Selects the environment for each stage from the 120-preset catalogue; 3–6 recommendations are shown, never the full list at once.",
+  "elements": [
+   "Recommended environments filtered by genre + stage + card tags; \"Random\" and full-catalogue escape hatches",
+   "3D live preview of the environment with the stage's characters",
+   "Variant selectors (time, weather, lighting, crowd, dressing) — data-driven, no extra authored scenes",
+   "Camera presets available in this set",
+   "Lock the location; repeat per stage (or \"Apply to all\")"
+  ],
+  "notes": [
+   [
+    4,
+    38
+   ],
+   [
+    200,
+    48
+   ],
+   [
+    596,
+    38
+   ],
+   [
+    596,
+    178
+   ],
+   [
+    596,
+    296
+   ]
+  ],
+  "data": "Writes: StageSetup(movieId, stage, environmentId, variants). Locations cost nothing (prior design rule).",
+  "time": "No time cost",
+  "nxt": "U11 Shooting Floor"
+ },
+ {
+  "id": "U11",
+  "title": "Shooting Floor — Stage Select (Clapperboard)",
+  "kind": "U",
+  "room": "Shooting Floor",
+  "group": "C · Shoot",
+  "purpose": "Progress board for the five legacy scene groups, shown as a giant clapperboard. When all five are ✓ a \"Wrap party\" cutscene plays and the film moves to Editing.",
+  "elements": [
+   "Clapperboard header (cast call sheet appears on tap)",
+   "Five stage tiles: status ✓ / ● / ○, best rating so far, takes used, cost of next take",
+   "Context line: card, environment, variants, take costs a/b/c (legacy 1× / 2× / 3.5×)",
+   "Go to set (walk-in transition) and shoot-mode switch (Classic / Direct / Auto-Direct)",
+   "Running scene spend and game day"
+  ],
+  "notes": [
+   [
+    132,
+    40
+   ],
+   [
+    232,
+    106
+   ],
+   [
+    196,
+    258
+   ],
+   [
+    604,
+    274
+   ],
+   [
+    6,
+    312
+   ]
+  ],
+  "data": "Reads: Movie, StageSetup, SceneTake best. Money shown is read-only; take cost is debited when the take is committed.",
+  "time": "Each take ≈ 1 game day of real play",
+  "nxt": "U12 Direct · U14 Classic/Auto → U15 Editing"
+ },
+ {
+  "id": "U12",
+  "title": "Shoot — Direct Mode (Live Take, Moving Characters)",
+  "kind": "U",
+  "room": "Shooting Floor · Set",
+  "group": "C · Shoot",
+  "purpose": "The core interactive scene. Characters move dynamically on authored choreography (walk-in, circle, clash, fall, rise); the player live-cuts cameras and hits marks.",
+  "elements": [
+   "Beat progress; each beat has a mark window and a \"best camera\" set",
+   "Four live-cut camera buttons (preview thumbs); cutting to a fitting camera at the right beat scores camera points",
+   "Hero and villain follow different paths (gold / red dashed trails) generated from the choreography + seeded variation; extras wander and react",
+   "Timing meter: sweet-spot zone, ◆ = mark pulses; ACTION must land in the zone",
+   "Pause / Auto-Direct / Exit (exit keeps committed state, uncommitted take is discarded)",
+   "ACTION: commits the key moment (haptic + flash)",
+   "Entry path of the secondary character (door) — shows entrances are animated, not static"
+  ],
+  "notes": [
+   [
+    236,
+    38
+   ],
+   [
+    700,
+    38
+   ],
+   [
+    292,
+    258
+   ],
+   [
+    114,
+    316
+   ],
+   [
+    6,
+    288
+   ],
+   [
+    614,
+    288
+   ],
+   [
+    560,
+    205
+   ]
+  ],
+  "data": "Sends: START_SHOOTING(sceneId, env, cast, cams, seed). Receives: TAKE_COMPLETED(cameraCuts[], marks[], timingAccuracy). Kotlin scores and debits.",
+  "time": "One take ≈ 40–70 s real time ≈ 1 game day",
+  "nxt": "U13 Take Result"
+ },
+ {
+  "id": "U13",
+  "title": "Take Result — Dailies (Print / Reshoot)",
+  "kind": "U",
+  "room": "Shooting Floor · Screening corner",
+  "group": "C · Shoot",
+  "purpose": "Shows the validated take score with an understandable breakdown, then the Print or Reshoot decision. Score is shown only after Kotlin commits it.",
+  "elements": [
+   "Final rating 1–10 (same scale as legacy) and the five weighted components",
+   "Editor one-liner (data-driven hint to improve next take)",
+   "Cost lines with exact reshoot price (1× → 2× → 3.5×); 5 s undo window after confirm",
+   "Print (keeps best) or Reshoot (new seed, new choreography variation)",
+   "Best-of-takes reminder (legacy rule)"
+  ],
+  "notes": [
+   [
+    244,
+    42
+   ],
+   [
+    566,
+    42
+   ],
+   [
+    566,
+    118
+   ],
+   [
+    566,
+    214
+   ],
+   [
+    8,
+    208
+   ]
+  ],
+  "data": "Receives validated TakeResult from Kotlin; writes SceneTake, ledger SHOOT −cost, advances stage when printed.",
+  "time": "Reading = 0 days; reshoot = +1 game day of play",
+  "nxt": "U11 (next stage) or U12 (reshoot)"
+ },
+ {
+  "id": "U14",
+  "title": "Shoot — Classic and Auto-Direct Variants",
+  "kind": "U",
+  "room": "Shooting Floor · Set",
+  "group": "C · Shoot",
+  "purpose": "The two non-interactive alternatives, kept so parity, accessibility and quick play are preserved. Both still use the 3D set and moving characters as presentation.",
+  "elements": [
+   "Classic: one Shoot button, claps, number roll — exact legacy distribution (parity tests)",
+   "Auto-Direct: choreography auto-plays; timing/camera resolved by the player's rolling skill average + luck",
+   "Classic action button",
+   "Auto-Direct progress; can be cancelled before commit"
+  ],
+  "notes": [
+   [
+    6,
+    38
+   ],
+   [
+    404,
+    38
+   ],
+   [
+    104,
+    286
+   ],
+   [
+    514,
+    286
+   ]
+  ],
+  "data": "Classic uses GameRng (seeded per movie); Auto-Direct passes mode=AUTO to the bridge.",
+  "time": "1 take ≈ 20–30 s ≈ 0.4 day",
+  "nxt": "U13 Take Result"
+ },
+ {
+  "id": "U15",
+  "title": "Editing Room — Cut",
+  "kind": "U",
+  "room": "Editing Room",
+  "group": "D · Post-production",
+  "purpose": "Players \"enter the editing room\" (3D walk-in) and assemble the final cut from the best takes of the five stages.",
+  "elements": [
+   "Timeline of five reels sized by runtime; each reel shows its best-take colour",
+   "Trim handles: drag to hit the target runtime (mini-game, 2–3 drags)",
+   "Runtime meter vs sweet spot + cut-quality score C (0–1)",
+   "Pace preset per reel (Tight / Balanced / Indulgent: runtime vs impact trade-off)",
+   "Preview monitor with the real printed takes playing back",
+   "Editor crew member contributes a small bonus to C"
+  ],
+  "notes": [
+   [
+    90,
+    214
+   ],
+   [
+    696,
+    232
+   ],
+   [
+    610,
+    42
+   ],
+   [
+    610,
+    168
+   ],
+   [
+    316,
+    36
+   ],
+   [
+    4,
+    316
+   ]
+  ],
+  "data": "Writes: PostProduction.cut(C, runtime, paces). Reads: SceneTake best, editor CrewState.",
+  "time": "≈ 1 game day",
+  "nxt": "U16 Sound Booth"
+ },
+ {
+  "id": "U16",
+  "title": "Editing Room — Sound Booth (BGM & Music)",
+  "kind": "U",
+  "room": "Editing Room",
+  "group": "D · Post-production",
+  "purpose": "BGM/music selection: one track per stage plus a title song. Mood match against the stage card and the music director's skill produce the Music Fit.",
+  "elements": [
+   "Mood filter and track list with preview playback",
+   "Six lanes (5 stages + title song); drag a track onto a lane",
+   "Mixing console (levels per lane, dialogue duck); cosmetic but audible",
+   "Music Fit score M (0–1): mood vs scene mood, director rating, genre fit",
+   "Preview full mix against the cut"
+  ],
+  "notes": [
+   [
+    4,
+    38
+   ],
+   [
+    190,
+    38
+   ],
+   [
+    306,
+    210
+   ],
+   [
+    556,
+    38
+   ],
+   [
+    4,
+    296
+   ]
+  ],
+  "data": "Writes: PostProduction.sound(M, trackIds[6], levels). Reads: music catalogue, music director CrewState. Tracks must be licensed/original.",
+  "time": "≈ 1 game day",
+  "nxt": "U17 VFX Bay"
+ },
+ {
+  "id": "U17",
+  "title": "Editing Room — VFX Bay",
+  "kind": "U",
+  "room": "Editing Room",
+  "group": "D · Post-production",
+  "purpose": "VFX purchase and assignment: weather, impact, slow-mo, sci-fi/fantasy packs, with a live preview on the real take.",
+  "elements": [
+   "Pack grid with tier (Basic/Pro/Premium) and price; higher tiers unlock with studio level and the VFX Unit upgrade",
+   "Live preview of the pack on the chosen stage clip",
+   "Assignment per stage; Climax weighs most; budget meter vs reserve",
+   "Forward to screening"
+  ],
+  "notes": [
+   [
+    4,
+    38
+   ],
+   [
+    246,
+    36
+   ],
+   [
+    548,
+    38
+   ],
+   [
+    614,
+    314
+   ]
+  ],
+  "data": "Writes: PostProduction.vfx(V, packs per stage), ledger VFX −cost. Particle caps by quality tier.",
+  "time": "≈ 1 game day",
+  "nxt": "U18 Screening"
+ },
+ {
+  "id": "U18",
+  "title": "Editing Room — Screening & Final Cut Lock",
+  "kind": "U",
+  "room": "Editing Room · Screening",
+  "group": "D · Post-production",
+  "purpose": "Test screening with a live audience reaction graph; combines Cut/Music/VFX into the post-production modifier and locks the cut. Replaces the legacy \"shoot-out\" trigger.",
+  "elements": [
+   "Audience reaction curve (Audience Test, G3) shows where to improve before locking",
+   "Component recap and the polish modifier P = −0.10 + 0.30·E applied to the 0–5 rating; projected verdict band (±1 tier)",
+   "Lock Final Cut: idempotent `finalizeShoot()` (verdict, crew re-pricing, box-office model, release plan)",
+   "Audience silhouettes react (laugh/cheer) in 3D"
+  ],
+  "notes": [
+   [
+    494,
+    38
+   ],
+   [
+    494,
+    148
+   ],
+   [
+    494,
+    248
+   ],
+   [
+    140,
+    240
+   ]
+  ],
+  "data": "Writes: PostProduction.locked, Movie.rateAvgFinal; runs engine finalizeShoot() once (guarded by state).",
+  "time": "≈ 1 game day",
+  "nxt": "U19 Verdict Reveal"
+ },
+ {
+  "id": "U19",
+  "title": "Verdict Reveal (Wrap & Reveal)",
+  "kind": "U",
+  "room": "Premiere Hall (curtain)",
+  "group": "D · Post-production",
+  "purpose": "The dramatic reveal after Final Cut Lock: star count, stamped verdict, opening centres and crew re-pricing. Skippable, ≤ 3 s of reveal.",
+  "elements": [
+   "Animated star fill to the final 0–5 rating (legacy rateavg + polish)",
+   "Verdict stamp (10 tiers, DISASTER … INDUSTRY HIT) with haptics",
+   "Opening centres from the actual-spend bracket (legacy table)",
+   "Crew value deltas (point table from legacy; fixes configurable)",
+   "Forward to promotions, or open the film report natively"
+  ],
+  "notes": [
+   [
+    396,
+    86
+   ],
+   [
+    304,
+    168
+   ],
+   [
+    4,
+    54
+   ],
+   [
+    576,
+    54
+   ],
+   [
+    294,
+    296
+   ]
+  ],
+  "data": "Displays engine output; reads Movie.result, rel_cent, crew deltas. News item \"Shooting completed\" generated.",
+  "time": "0 days",
+  "nxt": "U20 Marketing Room · N04 Film Report"
+ },
+ {
+  "id": "U20",
+  "title": "Marketing Room (Promotion Hub)",
+  "kind": "U",
+  "room": "Marketing Room",
+  "group": "E · Market & release",
+  "purpose": "Hub for the three promotion channels (Web, TV, Posters) with the Buzz thermometer and release countdown.",
+  "elements": [
+   "Web station (laptop): trailer and social campaigns",
+   "TV station: spots, interviews, song promos",
+   "Poster wall: poster composer + city hoardings",
+   "Buzz thermometer (0–100) with predicted effect on opening",
+   "Countdown to the scheduled release date (game calendar)",
+   "Campaign slots and the reserve still available"
+  ],
+  "notes": [
+   [
+    24,
+    104
+   ],
+   [
+    286,
+    84
+   ],
+   [
+    536,
+    66
+   ],
+   [
+    686,
+    48
+   ],
+   [
+    4,
+    38
+   ],
+   [
+    4,
+    296
+   ]
+  ],
+  "data": "Reads: PromoCampaign[], Buzz, reserve. Writes: none (stations write).",
+  "time": "Campaigns run in game days; hub = 0",
+  "nxt": "U21 · U22 · U23 → U24"
+ },
+ {
+  "id": "U21",
+  "title": "Promotions — Web Campaign",
+  "kind": "U",
+  "room": "Marketing Room · Web station",
+  "group": "E · Market & release",
+  "purpose": "Web/social promotion: build a trailer from the film's own best takes, choose platforms, launch a timed campaign.",
+  "elements": [
+   "Trailer builder: pick three shots (uses real stage ratings); quality decides viral chance",
+   "Platform tags, duration (days), cost (% of budget), expected Buzz",
+   "Campaign slot and channel level",
+   "Launch: debits ledger PROMO and starts a campaign that runs in game days (also offline)"
+  ],
+  "notes": [
+   [
+    74,
+    50
+   ],
+   [
+    74,
+    164
+   ],
+   [
+    554,
+    38
+   ],
+   [
+    554,
+    278
+   ]
+  ],
+  "data": "Writes: PromoCampaign(channel=WEB, startDay, endDay, buzzPlanned), ledger PROMO.",
+  "time": "Campaign 3–7 game days (3–7 real minutes), no player waiting required",
+  "nxt": "U20"
+ },
+ {
+  "id": "U22",
+  "title": "Promotions — TV Campaign",
+  "kind": "U",
+  "room": "Marketing Room · TV station",
+  "group": "E · Market & release",
+  "purpose": "TV promotion in a 3D studio: book weekly time slots and content (ads, interviews, song promos). Biggest Buzz, highest cost.",
+  "elements": [
+   "Slot grid (time-of-day × weekday in the game calendar); prime time reaches more",
+   "Content picks reuse game data (cast, song, making-of)",
+   "Reach/cost/Buzz preview with channel synergy",
+   "Book: ledger PROMO + timed campaign"
+  ],
+  "notes": [
+   [
+    54,
+    38
+   ],
+   [
+    54,
+    186
+   ],
+   [
+    494,
+    38
+   ],
+   [
+    494,
+    278
+   ]
+  ],
+  "data": "Writes: PromoCampaign(channel=TV, slots[]), ledger PROMO.",
+  "time": "Campaign 5–10 game days",
+  "nxt": "U20"
+ },
+ {
+  "id": "U23",
+  "title": "Promotions — Posters & Hoardings",
+  "kind": "U",
+  "room": "Marketing Room · Poster wall",
+  "group": "E · Market & release",
+  "purpose": "Poster studio and city hoardings. The poster is composed in Unity (RenderTexture → PNG) with the legacy randomised look; hoardings are the promotion effect.",
+  "elements": [
+   "Three randomised layouts (background, fonts, cut-outs as in legacy poster-v2)",
+   "Main poster preview (1000×1500 export, share/save)",
+   "Language and text blocks (legacy fields)",
+   "City hoardings coverage using the 18 large-theatre cities",
+   "Print & post: ledger PROMO, saves PosterAsset(main)"
+  ],
+  "notes": [
+   [
+    8,
+    38
+   ],
+   [
+    118,
+    38
+   ],
+   [
+    326,
+    38
+   ],
+   [
+    550,
+    38
+   ],
+   [
+    550,
+    278
+   ]
+  ],
+  "data": "Writes: PosterAsset(main, layoutSeed), PromoCampaign(channel=POSTER), ledger PROMO. Gallery is native (N12).",
+  "time": "Hoardings run until release + 7 days",
+  "nxt": "U20 → U24"
+ },
+ {
+  "id": "U24",
+  "title": "Premiere Hall — Release Planner",
+  "kind": "U",
+  "room": "Premiere Hall",
+  "group": "E · Market & release",
+  "purpose": "Chooses the release date from the game calendar and the number of centres; merges legacy \"release / add centres\" with release slots (G6).",
+  "elements": [
+   "Calendar wall: festivals (opening boost), AI rival releases (clash penalty), your selected day",
+   "Centre planner: base from spend bracket + Buzz bonus + manual add/pull-out; cost and wallet-after",
+   "Projection: expected verdict, run length in game days and real time",
+   "Distributors placeholder (legacy tab) unlocks as a real mechanic at Lv 10 (G10)",
+   "Schedule (date in future) or Release now"
+  ],
+  "notes": [
+   [
+    2,
+    38
+   ],
+   [
+    278,
+    38
+   ],
+   [
+    278,
+    188
+   ],
+   [
+    554,
+    38
+   ],
+   [
+    554,
+    238
+   ]
+  ],
+  "data": "Writes: ReleasePlan(plannedDay, centres, extra), ledger CENTRES −cost; state SCHEDULED.",
+  "time": "Scheduling lead time 0–28 game days",
+  "nxt": "U25 Premiere Night on the release day"
+ },
+ {
+  "id": "U25",
+  "title": "Premiere Night (Release Cinematic)",
+  "kind": "U",
+  "room": "Premiere Hall · Red carpet",
+  "group": "E · Market & release",
+  "purpose": "Short celebratory cutscene on the actual release day: the producer and the film's cast walk the red carpet; the marquee lights up with the title.",
+  "elements": [
+   "Marquee uses the film title and banner colour",
+   "Producer and cast (the same 3D characters used in shooting) arrive in order of billing",
+   "Skip button (≤ 6 s total), never blocks the clock",
+   "Camera flashes / crowd VFX (instanced)"
+  ],
+  "notes": [
+   [
+    400,
+    8
+   ],
+   [
+    392,
+    316
+   ],
+   [
+    694,
+    4
+   ],
+   [
+    76,
+    238
+   ]
+  ],
+  "data": "Triggers: state SCHEDULED → RUNNING (once); plays only if app is in foreground on release day, otherwise summarised in \"While you were away\".",
+  "time": "0 days",
+  "nxt": "U26 Box Office Live"
+ },
+ {
+  "id": "U26",
+  "title": "Box Office Live (Theatre District)",
+  "kind": "U",
+  "room": "Box Office Tower",
+  "group": "E · Market & release",
+  "purpose": "The live run as a 3D city skyline: each lit window is a theatre centre; the marquee shows title and milestone; counters tick in real time (1 min = 1 day).",
+  "elements": [
+   "Collection odometer in Indian grouping; today's collection and next weekly settlement",
+   "Centres counter + decay sparkline (windows go dark as centres drop)",
+   "Day counter (target max days) and elapsed real clock",
+   "Actions: native analytics, Promote tap (G7), Fast-forward ticket, Force out",
+   "Marquee/poster swaps at 25/50/75/100/150/175 days"
+  ],
+  "notes": [
+   [
+    4,
+    38
+   ],
+   [
+    4,
+    128
+   ],
+   [
+    574,
+    38
+   ],
+   [
+    574,
+    128
+   ],
+   [
+    396,
+    188
+   ]
+  ],
+  "data": "Reads: RunState(day) from Kotlin (interpolated legacy buckets); weekly settlement events. Writes: none.",
+  "time": "Run lasts 7–600 game days = 7 min – 10 h real, runs while app is closed",
+  "nxt": "U27 Vault (weekly) · U28 milestone"
+ },
+ {
+  "id": "U27",
+  "title": "Revenue Vault (Revenue Generation)",
+  "kind": "U",
+  "room": "Revenue Vault",
+  "group": "E · Market & release",
+  "purpose": "Where money is generated and credited. Weekly settlements (every 7 game days = 7 real minutes) replace the legacy single credit at run end; ancillary rights add small extra streams.",
+  "elements": [
+   "Settlement table by week: idempotent ledger keys COLLECT:{movie}:{week}",
+   "Revenue streams: theatrical (legacy), music rights, TV/OTT rights (caps keep the economy near legacy)",
+   "Payout mode: Weekly (default) or At end (legacy parity)",
+   "Coin-pile animation and collect (auto when entering after time away)"
+  ],
+  "notes": [
+   [
+    2,
+    38
+   ],
+   [
+    494,
+    38
+   ],
+   [
+    2,
+    188
+   ],
+   [
+    554,
+    288
+   ]
+  ],
+  "data": "Writes: ledger entries via engine; RevenueSettlement rows. Offline catch-up credits every missed week in order.",
+  "time": "Every 7 game days",
+  "nxt": "U26 · N09 Finance (native ledger)"
+ },
+ {
+  "id": "U28",
+  "title": "Milestone Celebration & Force-Out",
+  "kind": "U",
+  "room": "Box Office Tower (modals)",
+  "group": "E · Market & release",
+  "purpose": "Two overlays on the live run: the jubilee celebration (25/50/75/100/150/175 days) and the guarded force-out confirmation.",
+  "elements": [
+   "Milestone banner: poster variant, XP, share",
+   "Force-out dialog with exact consequences (what is credited, what is forfeited)",
+   "Confirm button; the use-case is idempotent (fixes legacy double-credit)"
+  ],
+  "notes": [
+   [
+    34,
+    68
+   ],
+   [
+    414,
+    68
+   ],
+   [
+    520,
+    218
+   ]
+  ],
+  "data": "Milestone: writes XP + PosterAsset(variant). Force-out: engine forceOut(movieId) → settlements + state OUT.",
+  "time": "0 days",
+  "nxt": "U26 / U27"
+ },
+ {
+  "id": "U29",
+  "title": "Studio Upgrades & Level (Expansion Board)",
+  "kind": "U",
+  "room": "Studio Lot · Upgrade board",
+  "group": "F · Progression",
+  "purpose": "The long-term money sink and progression board (G13): upgrades with capped effects, XP level, and what the next level unlocks.",
+  "elements": [
+   "Six upgrade lines, 5 levels each; effects are capped so the base economy stays comparable",
+   "Level, XP, and production-slot status",
+   "Preview of the next unlock (channels, locations, tiers)",
+   "Upgrade purchase (ledger UPGRADE)"
+  ],
+  "notes": [
+   [
+    2,
+    38
+   ],
+   [
+    578,
+    38
+   ],
+   [
+    578,
+    194
+   ],
+   [
+    12,
+    210
+   ]
+  ],
+  "data": "Writes: StudioUpgrade rows, XP; ledger UPGRADE. Static: upgrade catalogue JSON.",
+  "time": "0 days; some upgrades take build days (e.g. 3 game days)",
+  "nxt": "U02"
+ },
+ {
+  "id": "U30",
+  "title": "Pause / Quick Menu",
+  "kind": "U",
+  "room": "Overlay (any room)",
+  "group": "F · Progression",
+  "purpose": "Overlay available everywhere. Pausing never stops the world clock (it is wall-clock based); it only pauses animation and timing challenges.",
+  "elements": [
+   "Resume / return to Lot (uncommitted takes are discarded safely)",
+   "Hand-off to native Data Hub, and quick toggles",
+   "Reminder of the clock rule"
+  ],
+  "notes": [
+   [
+    284,
+    38
+   ],
+   [
+    284,
+    80
+   ],
+   [
+    284,
+    180
+   ]
+  ],
+  "data": "No writes. Sends: OPEN_NATIVE(DATA_HUB), EXIT_ROOM.",
+  "time": "0 days",
+  "nxt": "Any"
+ },
+ {
+  "id": "D01",
+  "title": "Choreography Plan — \"Interval Confrontation\" (top-down)",
+  "kind": "D",
+  "room": "Authoring spec",
+  "group": "C · Shoot",
+  "purpose": "Design diagram (not a player screen) that shows how a scene is authored so characters move dynamically: waypoints, clips, marks, camera positions and per-beat best cameras.",
+  "elements": [
+   "Authoring data attached to every scene card (waypoints, clips, marks, best cameras, seed variation)",
+   "Beat timeline (entry → circle → clash → resolve) = 30 s of authored action",
+   "Character paths: Hero (gold) and Villain (red) with timestamps and a mark point",
+   "Extras / crowd rules"
+  ],
+  "notes": [
+   [
+    566,
+    42
+   ],
+   [
+    548,
+    322
+   ],
+   [
+    292,
+    18
+   ],
+   [
+    596,
+    198
+   ]
+  ],
+  "data": "Stored as JSON/ScriptableObject in content/scenes/*.json (see §8 of the document).",
+  "time": "Authoring-time only",
+  "nxt": "—"
+ },
+ {
+  "id": "N01",
+  "title": "Consent, Sign-in & Permissions",
+  "kind": "N",
+  "room": "First-run dialogs",
+  "group": "A · Boot & onboarding",
+  "purpose": "Native first-run sequence shown before the Unity world on a fresh install (and from Settings later).",
+  "elements": [
+   "Welcome and local-first statement",
+   "Play Games sign-in (optional; guest allowed)",
+   "Notification permission with purpose text",
+   "Consent/Data-Safety summary matching the Play Console form"
+  ],
+  "notes": [
+   [
+    8,
+    16
+   ],
+   [
+    268,
+    16
+   ],
+   [
+    528,
+    16
+   ],
+   [
+    8,
+    186
+   ]
+  ],
+  "data": "Writes: DataStore flags (consentShown, signedIn). No game data.",
+  "time": "0 days",
+  "nxt": "U00 → U01"
+ },
+ {
+  "id": "N02",
+  "title": "Data Hub Home",
+  "kind": "N",
+  "room": "Native · Hub",
+  "group": "G · Native data hub",
+  "purpose": "Landing page of the native data module (opened from the Lot phone, pause menu or a notification). Landscape two-pane layout with navigation rail.",
+  "elements": [
+   "Wallet and net worth (Σ ledger)",
+   "Studio level/XP",
+   "Hit ratio donut (legacy: rating > 3 ÷ released)",
+   "World clock and time rule",
+   "Pipeline table with next action (deep-links back to the exact Unity room)",
+   "\"While you were away\" summary generated from the engine catch-up"
+  ],
+  "notes": [
+   [
+    70,
+    42
+   ],
+   [
+    226,
+    42
+   ],
+   [
+    382,
+    42
+   ],
+   [
+    538,
+    42
+   ],
+   [
+    70,
+    138
+   ],
+   [
+    382,
+    138
+   ]
+  ],
+  "data": "Reads: Room (Movie, Ledger, Studio). Sends: ENTER_ROOM deep links.",
+  "time": "n/a (clock runs)",
+  "nxt": "N03–N19 · back to U02"
+ },
+ {
+  "id": "N03",
+  "title": "Film Library",
+  "kind": "N",
+  "room": "Native · Library",
+  "group": "G · Native data hub",
+  "purpose": "All films in all states with filter, sort and search (replaces mydata / myreleaseddata / readyfor* lists).",
+  "elements": [
+   "State filter segments and sort/search",
+   "Table: state, verdict, budget, collection, P/L; row = film",
+   "Preview pane with poster and deep links (report / walk to the room)"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    118,
+    66
+   ],
+   [
+    560,
+    66
+   ]
+  ],
+  "data": "Reads: Room (Movie, ReleasePlan, Ledger).",
+  "time": "n/a",
+  "nxt": "N04 Film Report"
+ },
+ {
+  "id": "N04",
+  "title": "Film Report (Graphs)",
+  "kind": "N",
+  "room": "Native · Library",
+  "group": "G · Native data hub",
+  "purpose": "Full report for one film with graphs (replaces movie.php): result, curves, cost breakdown, credits and the production timeline in game days.",
+  "elements": [
+   "Poster, verdict, stars, review triplet r1–r3",
+   "Cumulative collection curve (from bucket model, to max day)",
+   "Stacked cost breakdown: cast, shoot, post, promo, centres",
+   "Credits with re-pricing deltas",
+   "Production timeline (days per phase)"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    226,
+    44
+   ],
+   [
+    534,
+    44
+   ],
+   [
+    70,
+    154
+   ],
+   [
+    380,
+    154
+   ]
+  ],
+  "data": "Reads: Movie, ReleasePlan.bucketsJson, SceneTake, PostProduction, PromoCampaign, Ledger.",
+  "time": "n/a",
+  "nxt": "N05 Run Analytics"
+ },
+ {
+  "id": "N05",
+  "title": "Run Analytics",
+  "kind": "N",
+  "room": "Native · Library",
+  "group": "G · Native data hub",
+  "purpose": "Box-office analytics for a running or finished film (opened from U26).",
+  "elements": [
+   "Daily collection from interpolated buckets",
+   "Centres step chart (legacy milestone drops)",
+   "Weekly settlement bars (each = one ledger entry)",
+   "Buzz curve and hype-gap indicator"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    450,
+    44
+   ],
+   [
+    70,
+    160
+   ],
+   [
+    450,
+    160
+   ]
+  ],
+  "data": "Reads: engine runState(day) snapshots + Ledger.",
+  "time": "Live: refreshes every game day (60 s)",
+  "nxt": "U26"
+ },
+ {
+  "id": "N06",
+  "title": "Talent Catalogue",
+  "kind": "N",
+  "room": "Native · Talent",
+  "group": "G · Native data hub",
+  "purpose": "Data-heavy browser for all seven roles + producers (replaces list*.php). Also opened from the Casting Hall to sort/filter and return picked IDs.",
+  "elements": [
+   "Role tabs (8 lists)",
+   "Availability filter (Pending/Flop/All per legacy), grade chips, search, sort",
+   "Sortable table with rating, rate, P/L (computed live), films, hits, trend arrow"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    70,
+    70
+   ],
+   [
+    70,
+    106
+   ]
+  ],
+  "data": "Reads: CrewSeed + CrewState. Returns CAST_SELECTED to Unity when opened from U05.",
+  "time": "n/a",
+  "nxt": "N07 Talent Profile"
+ },
+ {
+  "id": "N07",
+  "title": "Talent Profile",
+  "kind": "N",
+  "room": "Native · Talent",
+  "group": "G · Native data hub",
+  "purpose": "One person's career: rate trend, result distribution, hit ratio, filmography (replaces actor.php, director.php …).",
+  "elements": [
+   "Portrait (fictional) and grade",
+   "Rate trend chart",
+   "Result donut and hit ratio",
+   "Filmography with per-film rating change"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    232,
+    44
+   ],
+   [
+    496,
+    44
+   ],
+   [
+    70,
+    168
+   ]
+  ],
+  "data": "Reads: CrewState history, CastCredit, Movie.",
+  "time": "n/a",
+  "nxt": "N06"
+ },
+ {
+  "id": "N08",
+  "title": "Studio Stats (Graphs)",
+  "kind": "N",
+  "room": "Native · Stats",
+  "group": "G · Native data hub",
+  "purpose": "Producer-level KPIs and charts (replaces mydata/proddata/userdashboardAjax).",
+  "elements": [
+   "KPI tiles",
+   "Verdict distribution (10 tiers)",
+   "Profit per film",
+   "Genre breakdown"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    70,
+    130
+   ],
+   [
+    382,
+    130
+   ],
+   [
+    70,
+    232
+   ]
+  ],
+  "data": "Reads: Movie aggregates (Room queries).",
+  "time": "n/a",
+  "nxt": "N13 Leaderboards"
+ },
+ {
+  "id": "N09",
+  "title": "Finance — Ledger & P/L (Graphs)",
+  "kind": "N",
+  "room": "Native · Finance",
+  "group": "G · Native data hub",
+  "purpose": "Auditable money view: every wallet change is a ledger entry (balance = Σ). Replaces the legacy opaque balance.",
+  "elements": [
+   "Balance chart over game days",
+   "Income by stream (theatrical vs ancillary vs rewards)",
+   "Filterable ledger table with idempotency key and CSV export"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    400,
+    44
+   ],
+   [
+    70,
+    150
+   ]
+  ],
+  "data": "Reads: LedgerEntry, RevenueSettlement.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N10",
+  "title": "News Feed",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "Local generated news (replaces global tolly_news) with deep links to films, talent and slots; capped at 200 items.",
+  "elements": [
+   "News card: day stamp, headline, icon by type (release, award, rival, rate change)",
+   "Deep-link actions"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    650,
+    44
+   ]
+  ],
+  "data": "Reads: NewsItem. Written by engine events.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N11",
+  "title": "Theatre Explorer",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "Browse 1,346 theatres by city and see which theatres a film runs in at each milestone (replaces thInfo.php).",
+  "elements": [
+   "City list with counts",
+   "Theatre table with membership in the selected milestone list (nested subsets)",
+   "Milestone filter"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    280,
+    44
+   ],
+   [
+    70,
+    202
+   ]
+  ],
+  "data": "Reads: Theatre assets + deterministic regeneration from ReleasePlan.theatreSeed.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N12",
+  "title": "Poster Gallery",
+  "kind": "N",
+  "room": "Native · Library",
+  "group": "G · Native data hub",
+  "purpose": "Saved posters and milestone variants; share via Android share sheet (replaces share.php).",
+  "elements": [
+   "Grid of main + milestone posters",
+   "Share / save / regenerate (re-opens U23 for a new look)"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    70,
+    218
+   ]
+  ],
+  "data": "Reads: PosterAsset (PNG in app-private storage via FileProvider).",
+  "time": "n/a",
+  "nxt": "U23"
+ },
+ {
+  "id": "N13",
+  "title": "Leaderboards & Achievements",
+  "kind": "N",
+  "room": "Native · Stats",
+  "group": "G · Native data hub",
+  "purpose": "Cross-player comparison replaces alldata/allcollections. Scores come only from the engine (never from UI values).",
+  "elements": [
+   "Play Games leaderboards (weekly/all-time/best film)",
+   "Achievement list with progress mirrored to PGS"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    372,
+    44
+   ]
+  ],
+  "data": "Reads/writes PGS; local fallback \"Industry Records\" when guest.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N14",
+  "title": "Rewards",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "Replaces earn.php (unlimited ₹1 L–1 Cr per click) with capped, auditable rewards; also issues Fast-forward tickets for the 1 min/day pacing.",
+  "elements": [
+   "7-day streak calendar",
+   "Share-card bonus with cooldown",
+   "Fast-forward tickets (free daily, optional rewarded video)"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    70,
+    130
+   ],
+   [
+    382,
+    130
+   ]
+  ],
+  "data": "Writes: RewardClaim (idempotent by day), ledger REWARD.",
+  "time": "Cooldowns in game days",
+  "nxt": "—"
+ },
+ {
+  "id": "N15",
+  "title": "Producer Profile",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "Studio banner text and avatar (replaces myprofile.php).",
+  "elements": [
+   "Avatar preview (re-selects the 3D avatar used in transitions)",
+   "Banner text and lifetime summary"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    280,
+    44
+   ]
+  ],
+  "data": "Writes: StudioProfile, AvatarProfile.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N16",
+  "title": "Settings",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "All preferences; the clock rule itself is not configurable (design constant) so that leaderboards stay comparable.",
+  "elements": [
+   "Shooting mode, timing window, haptics, reduce-motion",
+   "Time info, payout mode, notification toggles",
+   "Graphics tier, FPS, audio mix",
+   "Guided walk, language"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    70,
+    148
+   ],
+   [
+    382,
+    44
+   ],
+   [
+    382,
+    148
+   ]
+  ],
+  "data": "Writes: DataStore; pushes SETTINGS_CHANGED to Unity.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N17",
+  "title": "Sync & Backup (with Conflict Resolver)",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "Storage layers L1–L4 from the base design, surfaced to the player, plus the conflict dialog.",
+  "elements": [
+   "Status for Play Games, Saved Games, Auto Backup, export/import and snapshot size",
+   "Conflict resolver: merge ledger by id, movies by rev, or choose a side; previous cloud slot kept"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    440,
+    44
+   ]
+  ],
+  "data": "Reads/writes: SaveMetadata, PGS Saved Games, SAF file.",
+  "time": "n/a",
+  "nxt": "—"
+ },
+ {
+  "id": "N18",
+  "title": "Notifications & Home Widget",
+  "kind": "N",
+  "room": "Android system surfaces",
+  "group": "G · Native data hub",
+  "purpose": "Out-of-game touchpoints: WorkManager notifications (weekly settlement, milestones, run end, festival slots) and a Glance widget. Time-driven because the world clock runs while the app is closed.",
+  "elements": [
+   "Notification types; tapping deep-links to the exact room via ENTER_ROOM",
+   "Box-Office widget (latest running film)"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    450,
+    44
+   ]
+  ],
+  "data": "Reads: engine run state computed on demand from timestamps.",
+  "time": "Triggers at day boundaries (every 60 s of game time, batched)",
+  "nxt": "U26 / U27"
+ },
+ {
+  "id": "N19",
+  "title": "About, Credits, Privacy & Diagnostics",
+  "kind": "N",
+  "room": "Native · More",
+  "group": "G · Native data hub",
+  "purpose": "Compliance surface: version, licences and asset credits, privacy and data deletion; debug-only diagnostics.",
+  "elements": [
+   "Version, parity hash, third-party licences",
+   "Privacy links and data deletion",
+   "Developer diagnostics (build-flavour gated)"
+  ],
+  "notes": [
+   [
+    70,
+    44
+   ],
+   [
+    382,
+    44
+   ],
+   [
+    70,
+    162
+   ]
+  ],
+  "data": "Reads: build config. Delete writes: wipes Room + DataStore.",
+  "time": "n/a",
+  "nxt": "—"
+ }
+]
