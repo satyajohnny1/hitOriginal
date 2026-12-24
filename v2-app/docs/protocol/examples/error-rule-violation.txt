@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":2,"type":"LOCK_FINAL_CUT","requestId":"error-rule","filmId":"m1"}
+// response
+{"protocolVersion":2,"type":"ERROR","requestId":"error-rule","ok":false,"failedType":"LOCK_FINAL_CUT","code":"RULE_VIOLATION","message":"all five stages must be printed"}

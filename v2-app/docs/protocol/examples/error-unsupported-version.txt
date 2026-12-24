@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":99,"type":"HELLO","requestId":"bad-version"}
+// response
+{"protocolVersion":2,"type":"ERROR","requestId":"bad-version","ok":false,"failedType":"?","code":"UNSUPPORTED_VERSION","message":"bridge speaks protocol 2, got 99"}

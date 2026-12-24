@@ -1,0 +1,11 @@
+{
+  "name": "HitandFut.Editor",
+  "rootNamespace": "HitandFut.Editor",
+  "references": [ "HitandFut.Core", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime" ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "autoReferenced": true,
+  "versionDefines": [
+    { "name": "com.unity.render-pipelines.universal", "expression": "", "define": "HF_URP" }
+  ]
+}

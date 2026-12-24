@@ -39,8 +39,11 @@ class GameContent(
     fun slot(key: String) = repricing.first { it.key == key }
 
     companion object {
-        fun load(dir: File): GameContent {
-            fun j(n: String) = Json.parse(File(dir, n).readText()).obj()
+        fun load(dir: File): GameContent = load { File(dir, it).readText() }
+
+        /** @param read returns the text of a content file by name (files on desktop, APK assets on Android) */
+        fun load(read: (String) -> String): GameContent {
+            fun j(n: String) = Json.parse(read(n)).obj()
             val v = j("verdicts.json")
             val verdicts = v["verdicts"].arr().map { it.obj().let { m -> VerdictBand(m["name"] as String, m["lo"].dblOrNull(), m["hi"].dblOrNull()) } }
             val points = v["crewPoint"].arr().map { it.obj().let { m -> PointRow(m["lo"].dblOrNull(), m["hi"].dblOrNull(), m["point"].dbl()) } }

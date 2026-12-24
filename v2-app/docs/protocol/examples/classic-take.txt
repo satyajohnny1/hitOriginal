@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":2,"type":"RECORD_CLASSIC_TAKE","requestId":"take","filmId":"m1","stage":1,"attempt":"a"}
+// response
+{"protocolVersion":2,"type":"RECORD_CLASSIC_TAKE_OK","requestId":"take","ok":true,"rating":9.2,"cost":1842623,"best":9.2,"wallet":23557377,"film":{"id":"m1","title":"Nela Raju","genre":"ACTION","state":"SHOOTING","budget":40000000,"castCost":24600000,"spend":26442623,"stagesPrinted":[],"takes":{"1:a":9.2},"sceneCosts":[[1842623,3701667,6523044],[1559029,3069890,5012846],[1744584,3747984,6436698],[1831652,3727797,6144026],[1757276,3459665,6011977],[1731038,3637368,6523251],[1645090,3318454,5657074],[1716693,3295844,5888001],[1769333,3570601,6081064]],"verdict":null,"finalRate":0.0,"relCentres":0,"releaseDay":0,"releasedDay":0,"centresFinal":0,"buzz":0.0,"profit":0}}

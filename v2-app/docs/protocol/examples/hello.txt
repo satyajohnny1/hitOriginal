@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":2,"type":"HELLO","requestId":"hello"}
+// response
+{"protocolVersion":2,"type":"HELLO_OK","requestId":"hello","ok":true,"engineVersion":"0.2.0","snapshotSchema":4,"day":12,"contentFilms":415}
