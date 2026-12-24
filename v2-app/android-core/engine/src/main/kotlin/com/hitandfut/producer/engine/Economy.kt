@@ -81,11 +81,14 @@ class Economy(private val c: GameContent, private val parity: ParityConfig = Par
     data class ShootOutcome(val rateAvg: Double, val verdict: VerdictBand, val point: Double, val repriced: Map<String, RepriceResult>, val relCentres: Int, val model: BoxOfficeModel)
 
     /** Everything the legacy shoot-out did, as one pure function (the use-case wrapper adds idempotency in P3). */
-    fun finalizeShoot(bestOfFive: List<Double>, spend: Long, credits: List<Credit>, rng: GameRng): ShootOutcome {
-        val ra = rateAvg(bestOfFive)
-        val point = crewPoint(ra)
+    fun finalizeShoot(bestOfFive: List<Double>, spend: Long, credits: List<Credit>, rng: GameRng): ShootOutcome =
+        finalizeRated(rateAvg(bestOfFive), spend, credits, rng)
+
+    /** Same, from an already computed 0–5 rating (v2: stage average + post-production polish). */
+    fun finalizeRated(rateAvg: Double, spend: Long, credits: List<Credit>, rng: GameRng): ShootOutcome {
+        val point = crewPoint(rateAvg)
         val repriced = credits.associate { it.slotKey to reprice(it.state, point, c.slot(it.slotKey)) }
         val rel = openingCentres(spend, rng)
-        return ShootOutcome(ra, verdict(ra), point, repriced, rel, BoxOffice(c, parity).build(ra, rel, rng))
+        return ShootOutcome(rateAvg, verdict(rateAvg), point, repriced, rel, BoxOffice(c, parity).build(rateAvg, rel, rng))
     }
 }
