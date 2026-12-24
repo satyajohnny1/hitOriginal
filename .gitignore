@@ -1,6 +1,36 @@
-sendgrid.env
-backups/
-db/migrations/.migrated
-poster/done/
-poster/.cloudinary_versions.json
+# secrets / local env
 .env
+.env.*
+sendgrid.env
+*.keystore
+*.jks
+local.properties
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Android / Gradle
+.gradle/
+build/
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Unity
+unity-project/[Ll]ibrary/
+unity-project/[Tt]emp/
+unity-project/[Oo]bj/
+unity-project/[Bb]uild/
+unity-project/[Bb]uilds/
+unity-project/[Ll]ogs/
+unity-project/[Uu]ser[Ss]ettings/
+unity-project/.vs/
+*.csproj
+*.sln
+*.pidb.meta
+
+# OS
+.DS_Store

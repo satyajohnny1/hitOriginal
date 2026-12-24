@@ -5,6 +5,8 @@
 
 ## 0. How we work
 
+> **Repo layout on this branch:** `v2-app/` (all v2 work) and `old/` (read-only legacy reference: the PHP economy/flow files, schema and seed data the extractor reads). The full legacy site stays on `master`.
+
 | Item | Rule |
 |---|---|
 | Tags | 🤖 Claude does it alone · 🤝 Claude writes, **you** run/see/approve · 👤 only you (accounts, art, audio, devices, legal) |
@@ -83,10 +85,10 @@ flowchart LR
 
 | # | Task | Tag |
 |---|---|---|
-| 1.1 | Parse `db/migrations/Data.sql` → `content/crew.json` (≈ 415 people, 7 roles, grades, rate, rating) and `content/theatres.json` (1,346); **drop all user/password rows** | 🤖 |
+| 1.1 | Parse `old/db/Data.sql` → `content/crew.json` (≈ 415 people, 7 roles, grades, rate, rating) and `content/theatres.json` (1,346); **drop all user/password rows** | 🤖 |
 | 1.2 | Extract opening-centre brackets, crew point table, re-pricing multipliers, verdict thresholds from `shootout.php` | 🤖 |
-| 1.3 | Extract **all 10** box-office tier branches (`shootout.php` ≈ 696–1262) → `box_office_tiers.json` with `phpQuirk` flags; diff every number back against the source | 🤖 |
-| 1.4 | Extract run-playback rules from `runningAjax.php` | 🤖 |
+| 1.3 | Extract **all 10** box-office tier branches (`old/shootout.php` ≈ 696–1262) → `box_office_tiers.json` with `phpQuirk` flags; diff every number back against the source | 🤖 |
+| 1.4 | Extract run-playback rules from `old/runningAjax.php` | 🤖 |
 | 1.5 | Generate `content/environments.json` (120 presets from the merged design §16.2), `genres.json` (15), `sceneCards.json` (cards per beat/genre, per Approach V2) | 🤖 |
 | 1.6 | Create **fictional** display names + appearance recipes for the catalogue (mapping file kept out of public output if you choose — see doubt B2) | 🤖 → 👤 review |
 | 1.7 | Draft `music.json` (40 BGM + 12 title-song **metadata only**), `vfx.json` (packs), `economy.json` (all new 🔵 constants) | 🤖 |
@@ -248,7 +250,7 @@ Phases **P0 → P1 → P2 → P3 → P4** and **P11** (Data Hub) can start as so
 | # | Question | My default if you don't answer |
 |---|---|---|
 | **A1** | **Remote and branch policy:** this repo has two remotes (`upstream` = satyajohnny1, which master tracks; `origin` = smlcodes, diverged history). Push `v2-app` and phase branches to **which one**? | `upstream` only; I will not touch `origin` |
-| **A2** | **Where does the Unity project live?** Same repo (needs Git LFS for art/audio) or a separate repo? The PHP game stays in this repo. | Same repo under `v2-app/unity-project`, with Git LFS (**not installed yet**: `brew install git-lfs`, I'd need your OK) |
+| **A2** | **Where does the Unity project live?** *(Legacy PHP reference now lives in `old/`; everything else of the old site is removed on this branch.)* Same repo (needs Git LFS for art/audio) or a separate repo? The PHP game stays in this repo. | Same repo under `v2-app/unity-project`, with Git LFS (**not installed yet**: `brew install git-lfs`, I'd need your OK) |
 | **A3** | **Real names in a public repo:** the legacy data uses real Telugu film personalities. Should `content/` ship **only fictional names** (mapping kept private) or keep real names for internal testing? | Fictional names in the repo; real-name mapping not committed |
 | **A4** | **Package / app id** and studio name (e.g. `com.<you>.hitandfut`). | I'll propose one for approval |
 | **A5** | **Tooling OK?** Download Gradle wrapper and Kotlin/Android dependencies from Maven Central/Google (network). | Ask before each download |
