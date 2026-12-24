@@ -28,13 +28,23 @@ data class Playback(val segments: List<PlaybackSegment>, val unitDivisors: Map<S
 data class SceneRules(val unitDivisor: Int, val bMultiplier: Double, val cMultiplier: Double, val jitterLoPct: Int, val jitterHiPct: Int,
                       val rollA: IntRange, val rollB: IntRange, val rollC: IntRange, val rollDivisor: Int)
 
-data class CrewMember(val id: String, val role: String, val name: String, val grade: String, val baseRate: Long, val baseRating: Double)
+data class CrewMember(val id: String, val role: String, val name: String, val grade: String, val baseRate: Long, val baseRating: Double, val genreAffinity: Map<String, Double> = emptyMap())
 data class Theatre(val id: Int, val city: String, val capacity: Int, val name: String = "", val code: String = "")
+
+data class MarkDef(val id: String, val t: Double, val weight: Double)
+data class BeatDef(val t: Double, val best: Set<String>, val ok: Set<String>)
+data class TrackKey(val t: Double, val waypoint: String, val clip: String)
+data class SceneDef(val id: String, val title: String, val cardId: String, val stage: String, val roles: List<String>, val difficulty: Double, val durationSec: Double,
+                    val marks: List<MarkDef>, val beats: List<BeatDef>, val tracks: Map<String, List<TrackKey>>)
+data class CardDef(val id: String, val name: String, val risk: String, val beatFit: Map<String, Double>)
+data class CardCatalog(val beats: List<String>, val cards: List<CardDef>, val riskCostMod: Map<String, Double>, val goodFlows: List<List<String>>, val genreFit: Map<String, Map<String, Double>>)
+data class EnvDef(val id: String, val name: String, val genreTags: List<String>, val stageTags: List<String>, val cameras: List<String>, val unlockLevel: Int)
 
 class GameContent(
     val verdicts: List<VerdictBand>, val crewPoints: List<PointRow>, val ratingCapIfAbove: Double, val ratingCapTo: Double,
     val brackets: List<Bracket>, val repricing: List<RepriceSlot>, val box: BoxOfficeConfig, val playback: Playback, val scene: SceneRules,
     val crew: List<CrewMember>, val theatres: List<Theatre>, val economy: Map<String, Any?>,
+    val scenes: List<SceneDef> = emptyList(), val cards: CardCatalog? = null, val environments: List<EnvDef> = emptyList(),
 ) {
     fun slot(key: String) = repricing.first { it.key == key }
 
@@ -85,9 +95,19 @@ class GameContent(
             fun rng(k: String) = rolls[k].arr().let { it[0].int()..it[1].int() }
             val scene = SceneRules(sr["unitDivisor"].int(), sr["bMultiplier"].dbl(), sr["cMultiplier"].dbl(), sr["jitterPct"].arr()[0].int(), sr["jitterPct"].arr()[1].int(),
                 rng("a"), rng("b"), rng("c"), rolls["divisor"].int())
-            val crew = j("crew.json")["crew"].arr().map { it.obj().let { m -> CrewMember(m["id"] as String, m["role"] as String, m["name"] as String, m["grade"] as String, m["baseRate"].lng(), m["baseRating"].dbl()) } }
+            val crew = j("crew.json")["crew"].arr().map { it.obj().let { m -> CrewMember(m["id"] as String, m["role"] as String, m["name"] as String, m["grade"] as String, m["baseRate"].lng(), m["baseRating"].dbl(), (m["genreAffinity"] as Map<*, *>?)?.entries?.associate { e -> e.key as String to e.value.dbl() } ?: emptyMap()) } }
             val th = j("theatres.json")["theatres"].arr().map { it.obj().let { m -> Theatre(m["id"].int(), m["city"] as String, m["capacity"].int(), m["name"] as? String ?: "", m["code"] as? String ?: "") } }
-            return GameContent(verdicts, points, cap["ifAbove"].dbl(), cap["setTo"].dbl(), br, slots, box, playback, scene, crew, th, j("economy.json"))
+            val sj = j("scenes.json")
+            val scenes = sj["scenes"].arr().map { x -> val m = x.obj(); val ch = m["choreography"].obj()
+                SceneDef(m["sceneId"] as String, m["title"] as String, m["cardId"] as String, m["stage"] as String, m["roles"].arr().map { it as String }, m["difficulty"].dbl(), ch["durationSec"].dbl(),
+                    ch["marks"].arr().map { mk -> mk.obj().let { MarkDef(it["id"] as String, it["t"].dbl(), it["w"].dbl()) } },
+                    ch["beats"].arr().map { b -> b.obj().let { BeatDef(it["t"].dbl(), it["best"].arr().map { c -> c as String }.toSet(), it["ok"].arr().map { c -> c as String }.toSet()) } },
+                    ch["tracks"].obj().mapValues { (_, v) -> v.arr().map { k -> k.obj().let { TrackKey(it["t"].dbl(), it["wp"] as String, it["clip"] as String) } } }) }
+            val cj = j("sceneCards.json")
+            val cards = CardCatalog(cj["beats"].arr().map { it as String }, cj["cards"].arr().map { c -> c.obj().let { CardDef(it["id"] as String, it["name"] as String, it["risk"] as String, it["beatFit"].obj().mapValues { v -> v.value.dbl() }) } },
+                cj["riskProfiles"].obj().mapValues { it.value.obj()["costMod"].dbl() }, cj["goodFlows"].arr().map { f -> f.arr().map { it as String } }, cj["genreFit"].obj().mapValues { (_, v) -> v.obj().mapValues { g -> g.value.dbl() } })
+            val envs = j("environments.json")["environments"].arr().map { e -> e.obj().let { EnvDef(it["environmentId"] as String, it["displayName"] as String, it["genreTags"].arr().map { g -> g as String }, it["stageTags"].arr().map { g -> g as String }, it["cameraPresetIds"].arr().map { g -> g as String }, it["unlockLevel"].int()) } }
+            return GameContent(verdicts, points, cap["ifAbove"].dbl(), cap["setTo"].dbl(), br, slots, box, playback, scene, crew, th, j("economy.json"), scenes, cards, envs)
         }
     }
 }

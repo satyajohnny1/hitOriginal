@@ -75,7 +75,62 @@
    "genreFit": 0.2
   },
   "efficientShootBonusRateavg": 0.1,
-  "autoDirectTimingAccuracy": 0.58
+  "autoDirectTimingAccuracy": 0.58,
+  "windows": {
+   "markSec": 0.25,
+   "actionSec": 0.3,
+   "difficultyScale": {
+    "EASY": 1.4,
+    "NORMAL": 1.0,
+    "PRO": 0.7
+   },
+   "soundStagePerLevel": 0.012
+  },
+  "auto": {
+   "timingSd": 0.1,
+   "camera": 0.55,
+   "cameraSd": 0.1
+  },
+  "crewFit": {
+   "role": 0.5,
+   "genre": 0.3,
+   "chemistry": 0.2,
+   "defaultGenreAffinity": 0.4,
+   "beatRoles": {
+    "INTRO": [
+     "WRITER",
+     "DIRECTOR"
+    ],
+    "FIRST_HALF": [
+     "ACTOR",
+     "ACTRESS"
+    ],
+    "INTERVAL": [
+     "EDITOR",
+     "DIRECTOR"
+    ],
+    "SECOND_HALF": [
+     "CINE",
+     "MUSIC"
+    ],
+    "CLIMAX": [
+     "MUSIC",
+     "ACTOR",
+     "DIRECTOR"
+    ]
+   },
+   "chemistryRules": {
+    "base": 0.5,
+    "perHit": 0.15,
+    "perOther": 0.05,
+    "perFlop": -0.05,
+    "min": 0.2,
+    "max": 1.0
+   }
+  },
+  "investment": {
+   "denominatorTimesCostA": 2.0
+  }
  },
  "post": {
   "E": {

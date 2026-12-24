@@ -29,6 +29,8 @@ object Snapshot {
         "id" to q(f.id), "title" to q(f.title), "genre" to q(f.genre), "budget" to f.budget.toString(), "seed" to f.seed.toString(), "created" to f.createdDay.toString(), "state" to q(f.state.name),
         "castCost" to f.castCost.toString(), "credits" to arr(f.credits) { "[" + q(it.role.name) + "," + q(it.crewId) + "," + q(it.slotKey) + "," + it.ratePaid + "]" },
         "scenes" to arr(f.sceneCosts) { "[${it.a},${it.b},${it.c}]" }, "takes" to obj(*f.takes.map { it.key to d(it.value) }.toTypedArray()), "printed" to arr(f.printed) { it.toString() },
+        "cards" to obj(*f.stageCards.map { it.key.toString() to q(it.value) }.toTypedArray()), "envs" to obj(*f.stageEnv.map { it.key.toString() to q(it.value) }.toTypedArray()),
+        "breakdowns" to obj(*f.takeBreakdown.map { e -> e.key to obj(*e.value.map { it.key to d(it.value) }.toTypedArray()) }.toTypedArray()),
         "spend" to f.spend.toString(), "cut" to d(f.cut), "sound" to d(f.sound), "vfx" to d(f.vfx), "soundPaid" to f.soundPaid.toString(), "vfxPaid" to f.vfxPaid.toString(),
         "baseRate" to d(f.baseRate), "polish" to d(f.polish), "eff" to d(f.efficientBonus), "finalRate" to d(f.finalRate), "verdict" to (f.verdict?.let(::q) ?: "null"),
         "relCentres" to f.relCentres.toString(), "crewPoint" to d(f.crewPoint),
@@ -57,6 +59,8 @@ object Snapshot {
             f.credits = o["credits"].arr().map { c -> c.arr().let { AssignedCredit(Role.valueOf(it[0] as String), it[1] as String, it[2] as String, it[3].lng()) } }
             f.sceneCosts = o["scenes"].arr().map { c -> c.arr().let { SceneCost(it[0].lng(), it[1].lng(), it[2].lng()) } }
             o["takes"].obj().forEach { (k, v) -> f.takes[k] = v.dbl() }; o["printed"].arr().forEach { f.printed += it.int() }
+            (o["cards"] as Map<*, *>?)?.forEach { (k, v) -> f.stageCards[(k as String).toInt()] = v as String }; (o["envs"] as Map<*, *>?)?.forEach { (k, v) -> f.stageEnv[(k as String).toInt()] = v as String }
+            (o["breakdowns"] as Map<*, *>?)?.forEach { (k, v) -> f.takeBreakdown[k as String] = v.obj().mapValues { it.value.dbl() } }
             f.spend = o["spend"].lng(); f.cut = o["cut"].dbl(); f.sound = o["sound"].dbl(); f.vfx = o["vfx"].dbl(); f.soundPaid = o["soundPaid"] as Boolean; f.vfxPaid = o["vfxPaid"] as Boolean
             f.baseRate = o["baseRate"].dbl(); f.polish = o["polish"].dbl(); f.efficientBonus = o["eff"].dbl(); f.finalRate = o["finalRate"].dbl(); f.verdict = o["verdict"] as String?
             f.relCentres = o["relCentres"].int(); f.crewPoint = o["crewPoint"].dbl()

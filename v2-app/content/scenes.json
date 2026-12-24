@@ -1,0 +1,5612 @@
+{
+ "status": "PROPOSED baseline; waypoints are markers every environment prefab provides",
+ "cameras": [
+  "WIDE",
+  "MEDIUM",
+  "CLOSE_UP",
+  "LOW_ANGLE",
+  "OVER_SHOULDER",
+  "TRACKING",
+  "HIGH_ANGLE",
+  "DUTCH"
+ ],
+ "stages": [
+  "INTRO",
+  "FIRST_HALF",
+  "INTERVAL",
+  "SECOND_HALF",
+  "CLIMAX"
+ ],
+ "scenes": [
+  {
+   "sceneId": "action_intro_01",
+   "title": "Confrontation",
+   "cardId": "ACTION",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 3,
+       "wp": "markA",
+       "clip": "FACE_OFF"
+      },
+      {
+       "t": 8,
+       "wp": "circle1",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "PUNCH_A"
+      },
+      {
+       "t": 22,
+       "wp": "centre",
+       "clip": "RISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 1.5,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 8,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "STUMBLE"
+      },
+      {
+       "t": 24,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 28,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE",
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE",
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 26,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "action_first_half_01",
+   "title": "Confrontation",
+   "cardId": "ACTION",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 3,
+       "wp": "markA",
+       "clip": "FACE_OFF"
+      },
+      {
+       "t": 8,
+       "wp": "circle1",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "PUNCH_A"
+      },
+      {
+       "t": 22,
+       "wp": "centre",
+       "clip": "RISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 1.5,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 8,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "STUMBLE"
+      },
+      {
+       "t": 24,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 28,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE",
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE",
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 26,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "action_interval_01",
+   "title": "Confrontation",
+   "cardId": "ACTION",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 3,
+       "wp": "markA",
+       "clip": "FACE_OFF"
+      },
+      {
+       "t": 8,
+       "wp": "circle1",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "PUNCH_A"
+      },
+      {
+       "t": 22,
+       "wp": "centre",
+       "clip": "RISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 1.5,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 8,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "STUMBLE"
+      },
+      {
+       "t": 24,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 28,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE",
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE",
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 26,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "action_second_half_01",
+   "title": "Confrontation",
+   "cardId": "ACTION",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 3,
+       "wp": "markA",
+       "clip": "FACE_OFF"
+      },
+      {
+       "t": 8,
+       "wp": "circle1",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "PUNCH_A"
+      },
+      {
+       "t": 22,
+       "wp": "centre",
+       "clip": "RISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 1.5,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 8,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "STUMBLE"
+      },
+      {
+       "t": 24,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 28,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE",
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE",
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 26,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "action_climax_01",
+   "title": "Confrontation",
+   "cardId": "ACTION",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 3,
+       "wp": "markA",
+       "clip": "FACE_OFF"
+      },
+      {
+       "t": 8,
+       "wp": "circle1",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "PUNCH_A"
+      },
+      {
+       "t": 22,
+       "wp": "centre",
+       "clip": "RISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 1.5,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 8,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "STUMBLE"
+      },
+      {
+       "t": 24,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 28,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE",
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE",
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 26,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "emotion_intro_01",
+   "title": "Heart to heart",
+   "cardId": "EMOTION",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 4,
+       "wp": "markA",
+       "clip": "TALK_A"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markA",
+       "clip": "SAD"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "IDLE_A"
+      },
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "LISTEN_B"
+      },
+      {
+       "t": 14,
+       "wp": "markB",
+       "clip": "CRY"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "HUG"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 14,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 21,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 6,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM",
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "emotion_first_half_01",
+   "title": "Heart to heart",
+   "cardId": "EMOTION",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 4,
+       "wp": "markA",
+       "clip": "TALK_A"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markA",
+       "clip": "SAD"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "IDLE_A"
+      },
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "LISTEN_B"
+      },
+      {
+       "t": 14,
+       "wp": "markB",
+       "clip": "CRY"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "HUG"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 14,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 21,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 6,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM",
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "emotion_interval_01",
+   "title": "Heart to heart",
+   "cardId": "EMOTION",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 4,
+       "wp": "markA",
+       "clip": "TALK_A"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markA",
+       "clip": "SAD"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "IDLE_A"
+      },
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "LISTEN_B"
+      },
+      {
+       "t": 14,
+       "wp": "markB",
+       "clip": "CRY"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "HUG"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 14,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 21,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 6,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM",
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "emotion_second_half_01",
+   "title": "Heart to heart",
+   "cardId": "EMOTION",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 4,
+       "wp": "markA",
+       "clip": "TALK_A"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markA",
+       "clip": "SAD"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "IDLE_A"
+      },
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "LISTEN_B"
+      },
+      {
+       "t": 14,
+       "wp": "markB",
+       "clip": "CRY"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "HUG"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 14,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 21,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 6,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM",
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "emotion_climax_01",
+   "title": "Heart to heart",
+   "cardId": "EMOTION",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 4,
+       "wp": "markA",
+       "clip": "TALK_A"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markA",
+       "clip": "SAD"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "IDLE_A"
+      },
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "LISTEN_B"
+      },
+      {
+       "t": 14,
+       "wp": "markB",
+       "clip": "CRY"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "HUG"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 14,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 21,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 6,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM",
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "comedy_intro_01",
+   "title": "Chaos",
+   "cardId": "COMEDY",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 5,
+       "wp": "centre",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 12,
+       "wp": "markA",
+       "clip": "ARGUE"
+      },
+      {
+       "t": 20,
+       "wp": "exit",
+       "clip": "LAUGH"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "BG_WALK_A"
+      },
+      {
+       "t": 9,
+       "wp": "centre",
+       "clip": "GASP"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 9,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 16,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 21,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "comedy_first_half_01",
+   "title": "Chaos",
+   "cardId": "COMEDY",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 5,
+       "wp": "centre",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 12,
+       "wp": "markA",
+       "clip": "ARGUE"
+      },
+      {
+       "t": 20,
+       "wp": "exit",
+       "clip": "LAUGH"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "BG_WALK_A"
+      },
+      {
+       "t": 9,
+       "wp": "centre",
+       "clip": "GASP"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 9,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 16,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 21,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "comedy_interval_01",
+   "title": "Chaos",
+   "cardId": "COMEDY",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 5,
+       "wp": "centre",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 12,
+       "wp": "markA",
+       "clip": "ARGUE"
+      },
+      {
+       "t": 20,
+       "wp": "exit",
+       "clip": "LAUGH"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "BG_WALK_A"
+      },
+      {
+       "t": 9,
+       "wp": "centre",
+       "clip": "GASP"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 9,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 16,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 21,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "comedy_second_half_01",
+   "title": "Chaos",
+   "cardId": "COMEDY",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 5,
+       "wp": "centre",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 12,
+       "wp": "markA",
+       "clip": "ARGUE"
+      },
+      {
+       "t": 20,
+       "wp": "exit",
+       "clip": "LAUGH"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "BG_WALK_A"
+      },
+      {
+       "t": 9,
+       "wp": "centre",
+       "clip": "GASP"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 9,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 16,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 21,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "comedy_climax_01",
+   "title": "Chaos",
+   "cardId": "COMEDY",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 5,
+       "wp": "centre",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 12,
+       "wp": "markA",
+       "clip": "ARGUE"
+      },
+      {
+       "t": 20,
+       "wp": "exit",
+       "clip": "LAUGH"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "BG_WALK_A"
+      },
+      {
+       "t": 9,
+       "wp": "centre",
+       "clip": "GASP"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 9,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 16,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 21,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "romance_intro_01",
+   "title": "Walk and talk",
+   "cardId": "ROMANCE",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 32,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "TALK_B"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "SHY"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "TWIRL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 26,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 29,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "romance_first_half_01",
+   "title": "Walk and talk",
+   "cardId": "ROMANCE",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 32,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "TALK_B"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "SHY"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "TWIRL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 26,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 29,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "romance_interval_01",
+   "title": "Walk and talk",
+   "cardId": "ROMANCE",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 32,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "TALK_B"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "SHY"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "TWIRL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 26,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 29,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "romance_second_half_01",
+   "title": "Walk and talk",
+   "cardId": "ROMANCE",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 32,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "TALK_B"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "SHY"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "TWIRL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 26,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 29,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "romance_climax_01",
+   "title": "Walk and talk",
+   "cardId": "ROMANCE",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 32,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "TALK_B"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "SHY"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 10,
+       "wp": "markA",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 22,
+       "wp": "markB",
+       "clip": "TWIRL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 26,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 29,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "twist_intro_01",
+   "title": "The reveal",
+   "cardId": "TWIST",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 24,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "SURPRISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 6,
+       "wp": "entryB",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 12,
+       "wp": "centre",
+       "clip": "POINT"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 6,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 2
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "twist_first_half_01",
+   "title": "The reveal",
+   "cardId": "TWIST",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 24,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "SURPRISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 6,
+       "wp": "entryB",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 12,
+       "wp": "centre",
+       "clip": "POINT"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 6,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 2
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "twist_interval_01",
+   "title": "The reveal",
+   "cardId": "TWIST",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 24,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "SURPRISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 6,
+       "wp": "entryB",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 12,
+       "wp": "centre",
+       "clip": "POINT"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 6,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 2
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "twist_second_half_01",
+   "title": "The reveal",
+   "cardId": "TWIST",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 24,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "SURPRISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 6,
+       "wp": "entryB",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 12,
+       "wp": "centre",
+       "clip": "POINT"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 6,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 2
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "twist_climax_01",
+   "title": "The reveal",
+   "cardId": "TWIST",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 24,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 14,
+       "wp": "markA",
+       "clip": "SURPRISE"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 6,
+       "wp": "entryB",
+       "clip": "WALK_CONFIDENT"
+      },
+      {
+       "t": 12,
+       "wp": "centre",
+       "clip": "POINT"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 6,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 2
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 15,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "CLOSE_UP"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "revenge_intro_01",
+   "title": "Settling scores",
+   "cardId": "REVENGE",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 6,
+       "wp": "markA",
+       "clip": "ANGRY"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "PUNCH_B"
+      },
+      {
+       "t": 24,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 10,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "BLOCK_A"
+      },
+      {
+       "t": 22,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 13,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 27,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 24,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "revenge_first_half_01",
+   "title": "Settling scores",
+   "cardId": "REVENGE",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 6,
+       "wp": "markA",
+       "clip": "ANGRY"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "PUNCH_B"
+      },
+      {
+       "t": 24,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 10,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "BLOCK_A"
+      },
+      {
+       "t": 22,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 13,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 27,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 24,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "revenge_interval_01",
+   "title": "Settling scores",
+   "cardId": "REVENGE",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 6,
+       "wp": "markA",
+       "clip": "ANGRY"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "PUNCH_B"
+      },
+      {
+       "t": 24,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 10,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "BLOCK_A"
+      },
+      {
+       "t": 22,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 13,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 27,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 24,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "revenge_second_half_01",
+   "title": "Settling scores",
+   "cardId": "REVENGE",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 6,
+       "wp": "markA",
+       "clip": "ANGRY"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "PUNCH_B"
+      },
+      {
+       "t": 24,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 10,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "BLOCK_A"
+      },
+      {
+       "t": 22,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 13,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 27,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 24,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "revenge_climax_01",
+   "title": "Settling scores",
+   "cardId": "REVENGE",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "VILLAIN"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 6,
+       "wp": "markA",
+       "clip": "ANGRY"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "PUNCH_B"
+      },
+      {
+       "t": 24,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "VILLAIN": [
+      {
+       "t": 2,
+       "wp": "entryB",
+       "clip": "STEP_OUT"
+      },
+      {
+       "t": 10,
+       "wp": "circle2",
+       "clip": "CIRCLE"
+      },
+      {
+       "t": 16,
+       "wp": "centre",
+       "clip": "BLOCK_A"
+      },
+      {
+       "t": 22,
+       "wp": "cover",
+       "clip": "FALL"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 13,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1.5
+     },
+     {
+      "id": "m4",
+      "t": 27,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 24,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mystery_intro_01",
+   "title": "Following the clue",
+   "cardId": "MYSTERY",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 22,
+       "wp": "exit",
+       "clip": "RUN"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "IDLE_B"
+      },
+      {
+       "t": 18,
+       "wp": "cover",
+       "clip": "STEP_OUT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 20,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "HIGH_ANGLE"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mystery_first_half_01",
+   "title": "Following the clue",
+   "cardId": "MYSTERY",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 22,
+       "wp": "exit",
+       "clip": "RUN"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "IDLE_B"
+      },
+      {
+       "t": 18,
+       "wp": "cover",
+       "clip": "STEP_OUT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 20,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "HIGH_ANGLE"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mystery_interval_01",
+   "title": "Following the clue",
+   "cardId": "MYSTERY",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 22,
+       "wp": "exit",
+       "clip": "RUN"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "IDLE_B"
+      },
+      {
+       "t": 18,
+       "wp": "cover",
+       "clip": "STEP_OUT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 20,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "HIGH_ANGLE"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mystery_second_half_01",
+   "title": "Following the clue",
+   "cardId": "MYSTERY",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 22,
+       "wp": "exit",
+       "clip": "RUN"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "IDLE_B"
+      },
+      {
+       "t": 18,
+       "wp": "cover",
+       "clip": "STEP_OUT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 20,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "HIGH_ANGLE"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mystery_climax_01",
+   "title": "Following the clue",
+   "cardId": "MYSTERY",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "SNEAK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TENSE"
+      },
+      {
+       "t": 16,
+       "wp": "markB",
+       "clip": "SURPRISE"
+      },
+      {
+       "t": 22,
+       "wp": "exit",
+       "clip": "RUN"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "IDLE_B"
+      },
+      {
+       "t": 18,
+       "wp": "cover",
+       "clip": "STEP_OUT"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1
+     },
+     {
+      "id": "m3",
+      "t": 20,
+      "w": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "OVER_SHOULDER"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "HIGH_ANGLE"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mass_moment_intro_01",
+   "title": "Hero entry",
+   "cardId": "MASS_MOMENT",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_C"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 10,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 24,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mass_moment_first_half_01",
+   "title": "Hero entry",
+   "cardId": "MASS_MOMENT",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_C"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 10,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 24,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mass_moment_interval_01",
+   "title": "Hero entry",
+   "cardId": "MASS_MOMENT",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_C"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 10,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 24,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mass_moment_second_half_01",
+   "title": "Hero entry",
+   "cardId": "MASS_MOMENT",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_C"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 10,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 24,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "mass_moment_climax_01",
+   "title": "Hero entry",
+   "cardId": "MASS_MOMENT",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 26,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "HERO_SLOWWALK"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      },
+      {
+       "t": 18,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 10,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_C"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 4,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 10,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 18,
+      "w": 1
+     },
+     {
+      "id": "m4",
+      "t": 24,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 14,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     },
+     {
+      "t": 20,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "sacrifice_intro_01",
+   "title": "The last stand",
+   "cardId": "SACRIFICE",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TALK_C"
+      },
+      {
+       "t": 18,
+       "wp": "markA",
+       "clip": "BOW"
+      },
+      {
+       "t": 24,
+       "wp": "exit",
+       "clip": "WALK"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "SAD"
+      },
+      {
+       "t": 8,
+       "wp": "markB",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CRY"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 25,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 25,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "sacrifice_first_half_01",
+   "title": "The last stand",
+   "cardId": "SACRIFICE",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TALK_C"
+      },
+      {
+       "t": 18,
+       "wp": "markA",
+       "clip": "BOW"
+      },
+      {
+       "t": 24,
+       "wp": "exit",
+       "clip": "WALK"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "SAD"
+      },
+      {
+       "t": 8,
+       "wp": "markB",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CRY"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 25,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 25,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "sacrifice_interval_01",
+   "title": "The last stand",
+   "cardId": "SACRIFICE",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TALK_C"
+      },
+      {
+       "t": 18,
+       "wp": "markA",
+       "clip": "BOW"
+      },
+      {
+       "t": 24,
+       "wp": "exit",
+       "clip": "WALK"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "SAD"
+      },
+      {
+       "t": 8,
+       "wp": "markB",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CRY"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 25,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 25,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "sacrifice_second_half_01",
+   "title": "The last stand",
+   "cardId": "SACRIFICE",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TALK_C"
+      },
+      {
+       "t": 18,
+       "wp": "markA",
+       "clip": "BOW"
+      },
+      {
+       "t": 24,
+       "wp": "exit",
+       "clip": "WALK"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "SAD"
+      },
+      {
+       "t": 8,
+       "wp": "markB",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CRY"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 25,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 25,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "sacrifice_climax_01",
+   "title": "The last stand",
+   "cardId": "SACRIFICE",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "HEROINE"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 30,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "WALK"
+      },
+      {
+       "t": 8,
+       "wp": "markA",
+       "clip": "TALK_C"
+      },
+      {
+       "t": 18,
+       "wp": "markA",
+       "clip": "BOW"
+      },
+      {
+       "t": 24,
+       "wp": "exit",
+       "clip": "WALK"
+      }
+     ],
+     "HEROINE": [
+      {
+       "t": 0,
+       "wp": "markB",
+       "clip": "SAD"
+      },
+      {
+       "t": 8,
+       "wp": "markB",
+       "clip": "LISTEN_A"
+      },
+      {
+       "t": 18,
+       "wp": "markB",
+       "clip": "CRY"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 5,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 15,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 25,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "MEDIUM"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 10,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 18,
+      "best": [
+       "CLOSE_UP"
+      ],
+      "ok": [
+       "OVER_SHOULDER"
+      ]
+     },
+     {
+      "t": 25,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "victory_intro_01",
+   "title": "Triumph",
+   "cardId": "VICTORY",
+   "stage": "INTRO",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.35,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      },
+      {
+       "t": 20,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      },
+      {
+       "t": 12,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 20,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "victory_first_half_01",
+   "title": "Triumph",
+   "cardId": "VICTORY",
+   "stage": "FIRST_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.45,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      },
+      {
+       "t": 20,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      },
+      {
+       "t": 12,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 20,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "victory_interval_01",
+   "title": "Triumph",
+   "cardId": "VICTORY",
+   "stage": "INTERVAL",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.5,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      },
+      {
+       "t": 20,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      },
+      {
+       "t": 12,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 20,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "victory_second_half_01",
+   "title": "Triumph",
+   "cardId": "VICTORY",
+   "stage": "SECOND_HALF",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.55,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      },
+      {
+       "t": 20,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      },
+      {
+       "t": 12,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 20,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "sceneId": "victory_climax_01",
+   "title": "Triumph",
+   "cardId": "VICTORY",
+   "stage": "CLIMAX",
+   "roles": [
+    "HERO",
+    "EXTRA"
+   ],
+   "difficulty": 0.65,
+   "choreography": {
+    "durationSec": 28,
+    "tracks": {
+     "HERO": [
+      {
+       "t": 0,
+       "wp": "entryA",
+       "clip": "RUN"
+      },
+      {
+       "t": 10,
+       "wp": "centre",
+       "clip": "TRIUMPHANT"
+      },
+      {
+       "t": 20,
+       "wp": "centre",
+       "clip": "MASS_POSE"
+      }
+     ],
+     "EXTRA": [
+      {
+       "t": 4,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_A"
+      },
+      {
+       "t": 12,
+       "wp": "markB",
+       "clip": "CROWD_CHEER_B"
+      },
+      {
+       "t": 20,
+       "wp": "markB",
+       "clip": "CLAP"
+      }
+     ]
+    },
+    "marks": [
+     {
+      "id": "m1",
+      "t": 3,
+      "w": 1
+     },
+     {
+      "id": "m2",
+      "t": 12,
+      "w": 1.5
+     },
+     {
+      "id": "m3",
+      "t": 22,
+      "w": 1
+     }
+    ],
+    "beats": [
+     {
+      "t": 0,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "TRACKING"
+      ]
+     },
+     {
+      "t": 8,
+      "best": [
+       "LOW_ANGLE"
+      ],
+      "ok": [
+       "MEDIUM"
+      ]
+     },
+     {
+      "t": 16,
+      "best": [
+       "TRACKING"
+      ],
+      "ok": [
+       "WIDE"
+      ]
+     },
+     {
+      "t": 22,
+      "best": [
+       "WIDE"
+      ],
+      "ok": [
+       "LOW_ANGLE"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

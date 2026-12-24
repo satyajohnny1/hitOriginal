@@ -1,4 +1,4 @@
 // request
 {"protocolVersion":2,"type":"CREATE_FILM","requestId":"create-film","filmId":"m1","title":"Nela Raju","genre":"ACTION","budget":40000000,"seed":7}
 // response
-{"protocolVersion":2,"type":"CREATE_FILM_OK","requestId":"create-film","ok":true,"film":{"id":"m1","title":"Nela Raju","genre":"ACTION","state":"DEVELOPING","budget":40000000,"castCost":0,"spend":0,"stagesPrinted":[],"takes":{},"sceneCosts":[],"verdict":null,"finalRate":0.0,"relCentres":0,"releaseDay":0,"releasedDay":0,"centresFinal":0,"buzz":0.0,"profit":0}}
+{"protocolVersion":2,"type":"CREATE_FILM_OK","requestId":"create-film","ok":true,"film":{"id":"m1","title":"Nela Raju","genre":"ACTION","state":"DEVELOPING","budget":40000000,"castCost":0,"spend":0,"stagesPrinted":[],"takes":{},"sceneCosts":[],"verdict":null,"finalRate":0.0,"relCentres":0,"releaseDay":0,"releasedDay":0,"cards":{},"environments":{},"centresFinal":0,"buzz":0.0,"profit":0}}
