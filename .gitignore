@@ -37,3 +37,8 @@ unity-project/.vs/
 
 # private mappings (decision A3: real-name mapping is never committed)
 v2-app/tools/legacy-extractor/private/
+
+# build outputs copied into the Unity package (rebuild with v2-app/tools/build-android-plugin.sh)
+v2-app/unity-packages/**/Plugins/Android/*.aar
+v2-app/unity-packages/**/Plugins/Android/*.jar
+v2-app/android-plugin/local.properties
