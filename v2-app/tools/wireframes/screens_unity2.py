@@ -178,7 +178,7 @@ cal += '</table>'
 b = scene(rect(0, 0, 800, 360, '#141922') + rect(0, 0, 800, 200, 'url(#gWall)') + rect(0, 200, 800, 160, 'url(#gFloor)'))
 b += hud('Premiere Hall · Release Planner')
 b += at(8, 40, '<div class="card" style="width:262px"><h4>RELEASE DATE · March, Year 1</h4>' + cal + '<div style="margin-top:3px"><span class="tag" style="background:#7c3aed">Festival (+10 % opening)</span><span class="tag" style="background:#ef4444">Rival clash</span><span class="tag on">Your slot</span></div></div>')
-b += at(284, 40, '<div class="card" style="width:262px"><h4>CENTRES</h4>Base (from spend) <b>240</b><br>Buzz 46 bonus <b class="grn">+17 (+7 %)</b><br>Add / pull-out: <b>+10</b> ' + meter(52, 'g') + '<span class="mut">−500 … +1500 · ₹ 4 L each (pull-out refunds ≤ 50 %)</span><br>Total <b>267</b> · Cost <b class="gold">₹ 0.4 Cr</b><br>Wallet after ₹ 12.0 Cr</div>')
+b += at(284, 40, '<div class="card" style="width:262px"><h4>CENTRES</h4>Base (from spend) <b>240</b><br>Buzz 46 bonus <b class="grn">+6 (+2 %)</b><br>Add / pull-out: <b>+10</b> ' + meter(52, 'g') + '<span class="mut">−500 … +1500 · ₹ 4 L each (pull-out refunds ≤ 50 %)</span><br>Total <b>256</b> · Cost <b class="gold">₹ 0.4 Cr</b><br>Wallet after ₹ 12.0 Cr</div>')
 b += at(284, 190, '<div class="card" style="width:262px"><h4>PROJECTION</h4>Verdict HIT · Max run ≈ 120–175 days<br>Run ends ≈ Day 305 (≈ 2 h 50 m real)</div>')
 b += at(560, 40, '<div class="card" style="width:232px"><h4>DISTRIBUTORS <span class="mut">(Lv 10)</span></h4>Sell territories for upfront cash — <i>locked</i></div>')
 b += at(560, 240, '<div class="col"><span class="btn">Schedule · Fri Mar 28</span><span class="btn g">Release now (no festival)</span></div>')
@@ -196,7 +196,7 @@ b = scene(rect(0, 0, 800, 360, '#06080d') + rect(200, 10, 400, 60, '#1a1f2b', '#
           ''.join(f'<path d="M{x},{y} l4,10 l10,2 l-8,6 l2,10 l-8,-6 l-8,6 l2,-10 l-8,-6 l10,-2 z" fill="#fff" opacity=".8"/>' for x, y in [(90, 250), (700, 240), (140, 300), (650, 300)]) +
           person(400, 150, .7, '#f6b93b', 'walk') + person(370, 210, 1.1, '#4b8bd6', 'walk') + person(430, 212, 1.1, '#d65b8b', 'walk') + person(400, 300, 1.8, '#f6b93b', 'walk'))
 b += at(8, 6, '<span class="pill">Day 1 · Release</span>') + at(700, 6, '<span class="pill">Skip ▸▸</span>')
-b += at(250, 322, '<span class="pill gold">Opening in 267 centres · Buzz 46 → +7 % centres, +4.6 % week-1 rate</span>')
+b += at(250, 322, '<span class="pill gold">Opening in 256 centres · Buzz 46 → +2 % centres, +1.4 % week-1 rate</span>')
 b += co(1, 400, 8) + co(2, 392, 316) + co(3, 694, 4) + co(4, 76, 238)
 reg('U25', 'Premiere Night (Release Cinematic)', 'U', 'Premiere Hall · Red carpet', 'E · Market & release',
     'Short celebratory cutscene on the actual release day: the producer and the film\'s cast walk the red carpet; the marquee lights up with the title.',

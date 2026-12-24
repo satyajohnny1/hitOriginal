@@ -250,7 +250,7 @@ With 60–70 % of the experience in 3D and the world map *being* the home screen
 | Release day → run end | U24–U28 | 7–600 (tier dependent) | **Passive** |
 | **Time to first release (fast path)** | | **≈ 20–25 minutes of play** | |
 
-*Run lengths are driven by the extracted legacy tiers (`max_days` = first milestone with < 1 centre). Indicative targets: DISASTER/UTTER FLOP 7–25 d (7–25 min) · FLOP/BELOW AVG 25–75 d · AVERAGE/ABOVE AVG 50–100 d · HIT 100–175 d (1 h 40 m–2 h 55 m) · SUPER HIT/BLOCKBUSTER 150–365 d · INDUSTRY HIT up to 600 d (10 h). Final values come from the tier extractor (task P1-3 in §20).*
+*Run lengths come from the extracted legacy tiers (`max_days` = first milestone with < 1 centre). **Measured in P4** (mean, 5 000 runs each; see `docs/parity/economy-report.md` §G): DISASTER ≈ 31 d (31 min) · FLOP ≈ 37 d · BELOW AVERAGE ≈ 62 d (1 h 2 m) · AVERAGE ≈ 78 d · ABOVE AVERAGE ≈ 98 d (1 h 38 m) · HIT ≈ 113 d (1 h 53 m) · SUPER HIT ≈ 161 d (2 h 41 m) · BLOCKBUSTER ≈ 187 d (3 h 7 m) · INDUSTRY HIT ≈ 382 d (6 h 22 m).*
 
 ### 6.4 Time-driven UI
 
@@ -1538,8 +1538,8 @@ Promotion builds **Buzz** (0–100) before release; it affects opening centres a
 
 ```
 Buzz   = min(100, (web + tv + poster) · synergy)         synergy = 1.00 (1 channel) · 1.10 (2) · 1.20 (3)
-centres' = min(4000, round((base + manual) · (1 + 0.15·Buzz/100)))
-week1Rate' = week1Rate · (1 + 0.10·Buzz/100)
+centres' = min(4000, round((base + manual) · (1 + 0.05·Buzz/100)))
+week1Rate' = week1Rate · (1 + 0.03·Buzz/100)
 hypeGap  = max(0, Buzz − 20·rating)                         // rating on 0–5 → 0–100
 week2Centres' = week2Centres · (1 − 0.10·hypeGap/100)
 ```
@@ -1559,7 +1559,7 @@ Legacy: `unit = (budget − castCost)/9`; five stage rows are used, **four rows 
 
 ### 13.2 Release planning (U24)
 
-`centresFinal = min(4000, round((rel_cent + addCentres)·(1 + 0.15·Buzz/100)))` — `addCentres ∈ [−500, +1500]`, **₹4,00,000 per added centre**; pull-out refunds ≤ 50 % (replaces the legacy refund quirk, G9). Festival window: collection factor ×1.10; rival clash ×0.85–0.95. Release may be **now** or **scheduled** up to 28 game days ahead; the film waits in `SCHEDULED` and the premiere fires when the clock reaches the day.
+`centresFinal = min(4000, round((rel_cent + addCentres)·(1 + 0.05·Buzz/100)))` — `addCentres ∈ [−500, +1500]`, **₹4,00,000 per added centre**; pull-out refunds ≤ 50 % (replaces the legacy refund quirk, G9). Festival window: collection factor ×1.10; rival clash ×0.85–0.95. Release may be **now** or **scheduled** up to 28 game days ahead; the film waits in `SCHEDULED` and the premiere fires when the clock reaches the day.
 
 ### 13.3 The run (U26)
 
@@ -1640,7 +1640,7 @@ First 3 films run in **Guided mode** (auto-walk, highlighted next door, tooltip 
 | Centre cost | ₹4,00,000; range −500…+1500; max 4000 | 🟢 (pull-out refund ≤ 50 % 🔵) |
 | Opening centres | bracket table by production spend | 🟢 |
 | Post-production modifier | `P = −0.10 + 0.30E` | 🔵 |
-| Buzz | cap 100; +15 % centres, +10 % week-1 rate | 🔵 |
+| Buzz | cap 100; +5 % centres, +3 % week-1 rate at Buzz 100 | 🔵 calibrated v1 (P4) |
 | Settlement | weekly | 🔵 |
 | Non-theatrical cap | 18 % | 🔵 |
 | Slots | 1/2/3/4 at Lv 1/3/6/10 | 🔵 |
@@ -1661,6 +1661,19 @@ All 🔵 constants live in `economy.json`; the **economy simulator** (§20, P1-6
 | Real time | | Develop→release ≈ 24 min of play; run 120–175 d ≈ 2–3 h passive |
 
 *(Stage bests in the example differ slightly from the wireframe dailies; values are illustrative. Centre bracket and week-1 constants are the legacy HIT-tier values documented in the base design.)*
+
+### 15.3 Calibration results (Phase 4 — `docs/parity/economy-report.md`, decisions D13–D16)
+
+Skill profiles are modelling assumptions; the rules below were tuned so the *rules* are balanced, and are re-checked with real play-test data in Phase 8.
+
+| Item | Result | Status |
+|---|---|---|
+| **D13 timing difficulty** | One global shift of **−0.15** on mean timing accuracy hits both targets: competent 3.38 (target 3.3), skilled 4.04 (target 4.1). Design the sweet-spot so a competent player averages ≈ 0.57 and a skilled player ≈ 0.73. | applied as target |
+| **D15 Auto-Direct accuracy** | Fixed **0.58** (`scoring.autoDirectTimingAccuracy`) → mean 3.15, between Classic first takes (2.89) and Classic with paid re-shoots (3.33). Without it Auto-Direct would average 2.7 and bankrupt casual players. | applied |
+| **Promotion** | Original Buzz coefficients (+15 % centres, +10 % week-1) returned 5–7× the spend — a no-brainer. Calibrated to **+5 % / +3 %**: Web ≈ 2.3×, all channels ≈ 1.6×, maxed ≈ 1.4×; promoting a FLOP at Buzz 70 now *loses* money. | applied (`economy.json`) |
+| **Rights** | Music + TV/OTT ≈ 8–10 % of theatrical (cap 18 % never hit). | unchanged |
+| **Careers** (full engine, 50 h) | Level 3 ≈ 2 h, level 6 ≈ 3–3.5 h, level 10 ≈ 6–8 h of wall time. Wealth saturates (≈ ₹900–1,000 Cr) because opening-centre brackets cap and ROI falls with budget (legacy). | **D16 — your call:** scale XP thresholds ×2 for slower progression? |
+| **D14 variance** | After calibration a skilled, well-cast player gets a hit in ≈ 99.6 % of films (luck weight is only 5 %). | **D14 — your call:** luck 0.10 / timing 0.35? |
 
 ---
 
