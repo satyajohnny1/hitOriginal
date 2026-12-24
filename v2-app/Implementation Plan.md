@@ -41,23 +41,23 @@ flowchart LR
 
 **Parallel tracks:** P1–P4 (engine, fully autonomous) can run while you install Unity and decide art (P0). P11 (native Data Hub) can run alongside P5–P10 once P3 is done.
 
-| Phase | Name | Mostly | Est. effort (Claude time) | Gate to start |
-|---|---|---|---|---|
-| P0 | Setup + decisions | 🤖/👤 | 0.5 d | — |
-| P1 | Legacy extractor + content data | 🤖 | 2–3 d | P0 |
-| P2 | Kotlin engine (parity) | 🤖 | 3–4 d | P1 |
-| P3 | Clock, ledger, Room, state machine | 🤖 | 3–4 d | P2 |
-| P4 | Economy simulator + calibration | 🤖 | 2 d | P3 |
-| P5 | Unity bootstrap + bridge + spikes | 🤝 | 2–3 d + your testing | Unity installed |
-| P6 | Vertical slice (one scene, end to end) | 🤝 | 4–5 d + testing | P5 pass |
-| P7 | Studio Lot + develop rooms | 🤝 | 1–2 wk | P6 + art decision |
-| P8 | Shooting complete (5 stages, 3 modes) | 🤝 | 1–2 wk | P7 |
-| P9 | Post-production | 🤝 | 1 wk | P8 |
-| P10 | Marketing, release, run, vault | 🤝 | 1–2 wk | P9 |
-| P11 | Native Data Hub (N01–N19) | 🤖 | 1–2 wk | P3 |
-| P12 | Sync, notifications, widget | 🤝 | 1 wk | P11 |
-| P13 | Art integration + quality tiers | 👤/🤝 | art-bound | P8 |
-| P14 | QA + store release | 👤/🤝 | 2–4 wk | P10, P12, P13 |
+| Phase | Name | Mostly | Est. effort (Claude time) | Gate to start | Status | Comments |
+|---|---|---|---|---|---|---|
+| P0 | Setup + decisions | 🤖/👤 | 0.5 d | — | ✅ Done | Skeleton + Gradle project created; offline build and JUnit run verified (`./gradlew --offline :engine:test` passes). **You still need to:** install Unity (D2) and approve Git LFS install. Package `com.hitandfut.producer`. |
+| P1 | Legacy extractor + content data | 🤖 | 2–3 d | P0 | ⏳ Not started | |
+| P2 | Kotlin engine (parity) | 🤖 | 3–4 d | P1 | ⏳ Not started | |
+| P3 | Clock, ledger, Room, state machine | 🤖 | 3–4 d | P2 | ⏳ Not started | |
+| P4 | Economy simulator + calibration | 🤖 | 2 d | P3 | ⏳ Not started | |
+| P5 | Unity bootstrap + bridge + spikes | 🤝 | 2–3 d + your testing | Unity installed | ⏳ Not started | |
+| P6 | Vertical slice (one scene, end to end) | 🤝 | 4–5 d + testing | P5 pass | ⏳ Not started | |
+| P7 | Studio Lot + develop rooms | 🤝 | 1–2 wk | P6 + art decision | ⏳ Not started | |
+| P8 | Shooting complete (5 stages, 3 modes) | 🤝 | 1–2 wk | P7 | ⏳ Not started | |
+| P9 | Post-production | 🤝 | 1 wk | P8 | ⏳ Not started | |
+| P10 | Marketing, release, run, vault | 🤝 | 1–2 wk | P9 | ⏳ Not started | |
+| P11 | Native Data Hub (N01–N19) | 🤖 | 1–2 wk | P3 | ⏳ Not started | |
+| P12 | Sync, notifications, widget | 🤝 | 1 wk | P11 | ⏳ Not started | |
+| P13 | Art integration + quality tiers | 👤/🤝 | art-bound | P8 | ⏳ Not started | |
+| P14 | QA + store release | 👤/🤝 | 2–4 wk | P10, P12, P13 | ⏳ Not started | |
 
 *Estimates are Claude working time, excluding your review/play-test turnaround and art/audio production, which dominate P7–P13.*
 
