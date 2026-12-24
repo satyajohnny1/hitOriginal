@@ -12,9 +12,10 @@ OUT="$ROOT/unity-packages/com.hitandfut.core/Plugins/Android"
 run() { "$GRADLE" --offline "$@" 2>/dev/null || { echo "(offline failed, retrying online)"; "$GRADLE" "$@"; }; }
 
 echo "== desktop core (Editor play mode)"; run -p "$ROOT/android-core" :bridge:installDist -q
-echo "== Android plugin AAR";               run -p "$ROOT/android-plugin" :plugin:assembleRelease -q
+echo "== Android plugin AAR + Compose Data Hub AAR"; run -p "$ROOT/android-plugin" :plugin:assembleRelease :hub:assembleRelease -q
 mkdir -p "$OUT"
 cp "$ROOT/android-plugin/plugin/build/outputs/aar/plugin-release.aar" "$OUT/hitandfut-plugin.aar"
+cp "$ROOT/android-plugin/hub/build/outputs/aar/hub-release.aar" "$OUT/hitandfut-datahub.aar"
 
 echo "== Kotlin runtime jars for the AAR"
 CACHE="$HOME/.gradle/caches/modules-2/files-2.1"

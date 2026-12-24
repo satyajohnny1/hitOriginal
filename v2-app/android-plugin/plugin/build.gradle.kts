@@ -8,7 +8,7 @@ android {
     defaultConfig { minSdk = 26; consumerProguardFiles("consumer-rules.pro") }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
-    sourceSets["main"].java.srcDirs("../../android-core/engine/src/main/kotlin", "../../android-core/bridge/src/main/kotlin")
+    sourceSets["main"].java.srcDirs("../../android-core/engine/src/main/kotlin", "../../android-core/bridge/src/main/kotlin", "../../android-core/hubmodel/src/main/kotlin")
     sourceSets["main"].assets.srcDir(layout.buildDirectory.dir("generated/content-assets"))
     buildTypes { release { isMinifyEnabled = false } }
 }

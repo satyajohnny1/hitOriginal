@@ -29,6 +29,10 @@ Error codes: `BAD_JSON, BAD_REQUEST, UNSUPPORTED_VERSION, UNKNOWN_TYPE, UNKNOWN_
 | `GET_RUN_STATE` | `filmId` | `runDay, maxDays, collection, centres, ended, nextSettlementInDays, credited` | – |
 | `FORCE_OUT` | `filmId` | `film, wallet` | ✔ |
 | `BUY_UPGRADE` | `upgrade` | `level, wallet` | ✔ |
+| `CLAIM_DAILY` | – | `amount, streak, tickets, wallet` (0 if already claimed today) | ✔ |
+| `CLAIM_SHARE` | – | `amount, wallet` (3-day cooldown → RULE_VIOLATION) | ✔ |
+| `SET_PROFILE` | `name, banner, avatarBody, outfit, bannerColor` | `name, banner` | ✔ |
+| `SET_PAYOUT` | `mode` (WEEKLY/AT_END) | `mode` | ✔ |
 | `START_SHOOTING` / `TAKE_COMPLETED` | – | `NOT_IMPLEMENTED` until Phase 6 (Direct mode scoring) | – |
 
 Persistence: after every mutating call the Kotlin side writes the snapshot (schema 4) atomically (`save.json`, previous kept as `save.prev.json`).

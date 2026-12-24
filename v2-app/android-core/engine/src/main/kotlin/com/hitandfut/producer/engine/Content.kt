@@ -29,7 +29,7 @@ data class SceneRules(val unitDivisor: Int, val bMultiplier: Double, val cMultip
                       val rollA: IntRange, val rollB: IntRange, val rollC: IntRange, val rollDivisor: Int)
 
 data class CrewMember(val id: String, val role: String, val name: String, val grade: String, val baseRate: Long, val baseRating: Double)
-data class Theatre(val id: Int, val city: String, val capacity: Int)
+data class Theatre(val id: Int, val city: String, val capacity: Int, val name: String = "", val code: String = "")
 
 class GameContent(
     val verdicts: List<VerdictBand>, val crewPoints: List<PointRow>, val ratingCapIfAbove: Double, val ratingCapTo: Double,
@@ -86,7 +86,7 @@ class GameContent(
             val scene = SceneRules(sr["unitDivisor"].int(), sr["bMultiplier"].dbl(), sr["cMultiplier"].dbl(), sr["jitterPct"].arr()[0].int(), sr["jitterPct"].arr()[1].int(),
                 rng("a"), rng("b"), rng("c"), rolls["divisor"].int())
             val crew = j("crew.json")["crew"].arr().map { it.obj().let { m -> CrewMember(m["id"] as String, m["role"] as String, m["name"] as String, m["grade"] as String, m["baseRate"].lng(), m["baseRating"].dbl()) } }
-            val th = j("theatres.json")["theatres"].arr().map { it.obj().let { m -> Theatre(m["id"].int(), m["city"] as String, m["capacity"].int()) } }
+            val th = j("theatres.json")["theatres"].arr().map { it.obj().let { m -> Theatre(m["id"].int(), m["city"] as String, m["capacity"].int(), m["name"] as? String ?: "", m["code"] as? String ?: "") } }
             return GameContent(verdicts, points, cap["ifAbove"].dbl(), cap["setTo"].dbl(), br, slots, box, playback, scene, crew, th, j("economy.json"))
         }
     }

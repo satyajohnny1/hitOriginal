@@ -13,6 +13,8 @@ enum class Role(val maxPick: Int, val slots: List<String>) {
     MUSIC(3, listOf("music:mid", "music:m2", "music:m3")), CINE(1, listOf("cine:cid")), EDITOR(1, listOf("editor:eid"))
 }
 
+data class StudioProfile(var name: String = "Producer", var banner: String = "My Studio", var avatarBody: Int = 0, var outfit: Int = 0, var bannerColor: Int = 0)
+
 class RuleViolation(msg: String) : IllegalStateException(msg)
 
 data class CastCredit(val role: Role, val crewId: String, val primary: Boolean = false)
@@ -60,6 +62,8 @@ class Studio(val content: GameContent, val parity: ParityConfig = ParityConfig.L
     val upgrades = Upgrade.values().associateWith { 0 }.toMutableMap()
     val events = ArrayList<GameEvent>()
     var xp = 0
+    var profile = StudioProfile()
+    var lastDailyIndex = -1; var streak = 0; var tickets = 0; var lastShareDay = -999     // rewards (N14)
     private val crewById = content.crew.associateBy { it.id }
     private val festivals by lazy { f.festivals() }
     private val calendar = GameClock(0)
@@ -306,6 +310,30 @@ class Studio(val content: GameContent, val parity: ParityConfig = ParityConfig.L
         ledger.post(LedgerEntry("UPGRADE:${u.name}:${lvl + 1}", day, TxType.UPGRADE, -f.upgradeCost(lvl)))
         upgrades[u] = lvl + 1
         return lvl + 1
+    }
+
+
+    // =============================================================== rewards (replaces the legacy unlimited "earn")
+    /** One real day = 1440 game days. */
+    fun dailyIndex(day: Int) = (day - 1) / 1440
+    fun canClaimDaily(day: Int) = dailyIndex(day) > lastDailyIndex
+    fun dailyRewardPreview(day: Int): Long = 500_000L * (if (dailyIndex(day) == lastDailyIndex + 1) minOf(streak + 1, 7) else 1)
+
+    /** Streak 1..7 pays ₹5 L × streak; also earns one fast-forward ticket (max 3). Idempotent per real day (returns 0 when already claimed). */
+    fun claimDaily(day: Int): Long {
+        val idx = dailyIndex(day); if (idx <= lastDailyIndex) return 0
+        val amount = dailyRewardPreview(day)
+        streak = if (idx == lastDailyIndex + 1) minOf(streak + 1, 7) else 1
+        ledger.post(LedgerEntry("REWARD:daily:$idx", day, TxType.REWARD, amount))
+        lastDailyIndex = idx; tickets = minOf(3, tickets + 1); log(day, "REWARD", null, "daily bonus ₹$amount (streak $streak)")
+        return amount
+    }
+
+    fun shareCooldownDays(day: Int) = maxOf(0, 3 - (day - lastShareDay))
+    /** ₹10 L, at most once per 3 game days. */
+    fun claimShare(day: Int): Long {
+        need(shareCooldownDays(day) == 0) { "share bonus available again in ${shareCooldownDays(day)} days" }
+        ledger.post(LedgerEntry("REWARD:share:$day", day, TxType.REWARD, 1_000_000L)); lastShareDay = day; return 1_000_000L
     }
 
     fun profitOf(filmId: String) = ledger.sumFor(filmId)

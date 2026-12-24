@@ -16,6 +16,8 @@ object Snapshot {
         "clock" to (anchor?.let { obj("wall" to it.lastWallMs.toString(), "elapsed" to it.lastElapsedMs.toString(), "trusted" to it.lastTrustedMs.toString()) } ?: "null"),
         "ledger" to arr(s.ledger.entries) { obj("id" to q(it.id), "d" to it.day.toString(), "t" to q(it.type.name), "a" to it.amount.toString(), "m" to (it.movieId?.let(::q) ?: "null")) },
         "crew" to arr(s.crew.entries.sortedBy { it.key }) { obj("id" to q(it.key), "rate" to d(it.value.rate), "rating" to d(it.value.rating), "films" to it.value.films.toString(), "pl" to it.value.plTotal.toString(), "booked" to it.value.bookedUntilDay.toString()) },
+        "rewards" to obj("lastDaily" to s.lastDailyIndex.toString(), "streak" to s.streak.toString(), "tickets" to s.tickets.toString(), "lastShare" to s.lastShareDay.toString()),
+        "profile" to obj("name" to q(s.profile.name), "banner" to q(s.profile.banner), "body" to s.profile.avatarBody.toString(), "outfit" to s.profile.outfit.toString(), "color" to s.profile.bannerColor.toString()),
         "upgrades" to obj(*s.upgrades.map { it.key.name to it.value.toString() }.toTypedArray()),
         "events" to arr(s.events) { obj("d" to it.day.toString(), "t" to q(it.type), "f" to (it.filmId?.let(::q) ?: "null"), "x" to q(it.text)) },
         "films" to arr(s.films.values) { film(it) },
@@ -46,6 +48,8 @@ object Snapshot {
         r["crew"].arr().forEach { e -> e.obj().let { s.crew[it["id"] as String] = CrewRuntime(it["rate"].dbl(), it["rating"].dbl(), it["films"].int(), it["pl"].lng(), it["booked"].int()) } }
         r["upgrades"].obj().forEach { (k, v) -> s.upgrades[Upgrade.valueOf(k)] = v.int() }
         s.xp = r["xp"].int()
+        (r["rewards"] as Map<*, *>?)?.let { m -> val x = m.obj(); s.lastDailyIndex = x["lastDaily"].int(); s.streak = x["streak"].int(); s.tickets = x["tickets"].int(); s.lastShareDay = x["lastShare"].int() }
+        (r["profile"] as Map<*, *>?)?.let { m -> val x = m.obj(); s.profile = StudioProfile(x["name"] as String, x["banner"] as String, x["body"].int(), x["outfit"].int(), x["color"].int()) }
         r["events"].arr().forEach { e -> e.obj().let { s.events += GameEvent(it["d"].int(), it["t"] as String, it["f"] as String?, it["x"] as String) } }
         r["films"].arr().forEach { fo -> val o = fo.obj()
             val f = Film(o["id"] as String, o["title"] as String, o["genre"] as String, o["budget"].lng(), o["seed"].lng(), o["created"].int())

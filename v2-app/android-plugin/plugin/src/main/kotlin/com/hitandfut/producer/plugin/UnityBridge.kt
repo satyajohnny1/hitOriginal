@@ -47,8 +47,13 @@ object UnityBridge {
 
     /** Opens a native screen on top of Unity (Unity is paused by the OS lifecycle). `screenId` e.g. DATA_HUB. */
     @JvmStatic fun openNative(activity: Activity, screenId: String, argsJson: String) {
-        activity.startActivity(Intent(activity, DataHubActivity::class.java).putExtra("screenId", screenId).putExtra("args", argsJson))
+        val hub = Intent().setClassName(activity, "com.hitandfut.producer.hub.HubActivity").putExtra("screenId", screenId).putExtra("args", argsJson)
+        val intent = if (hub.resolveActivity(activity.packageManager) != null) hub else Intent(activity, DataHubActivity::class.java).putExtra("screenId", screenId).putExtra("args", argsJson)   // placeholder when the hub AAR is absent
+        activity.startActivity(intent)
     }
+
+    /** `{"roomId":"EDITING","filmId":"m1"}` if the Data Hub asked Unity to walk to a room, else `{}`. Call after Unity resumes. */
+    @JvmStatic fun consumePendingRoom(): String = GameCoreBridgeHost.consumePendingRoom()
 
     private fun atomicWrite(target: File, text: String) {
         val tmp = File(target.parentFile, target.name + ".tmp")

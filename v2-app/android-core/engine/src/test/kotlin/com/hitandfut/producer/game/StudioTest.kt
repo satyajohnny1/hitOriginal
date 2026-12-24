@@ -152,4 +152,24 @@ class StudioTest {
         s.xp = 600; val b0 = s.balance(); s.buyUpgrade(Upgrade.SCRIPT_ROOM, 1); val c1 = b0 - s.balance(); val b1 = s.balance(); s.buyUpgrade(Upgrade.SCRIPT_ROOM, 1); val c2 = b1 - s.balance()
         assertEquals(600_000, c1); assertEquals(1_080_000, c2)
     }
+
+    @Test fun dailyRewardStreakAndTicketsAreIdempotent() {
+        val s = Sim.newStudio(); val b0 = s.balance()
+        assertEquals(500_000, s.claimDaily(1)); assertEquals(0, s.claimDaily(700)); assertEquals(b0 + 500_000, s.balance())          // same real day
+        assertEquals(1_000_000, s.claimDaily(1441)); assertEquals(1_500_000, s.claimDaily(2881)); assertEquals(3, s.streak); assertEquals(3, s.tickets)
+        assertEquals(500_000, s.claimDaily(2881 + 3 * 1440)); assertEquals(1, s.streak)                                              // missed days reset the streak
+        assertEquals(3, s.tickets)                                                                                                  // capped
+        assertEquals(1, s.ledger.entries.count { it.id == "REWARD:daily:0" })
+    }
+
+    @Test fun shareBonusHasACooldown() {
+        val s = Sim.newStudio(); assertEquals(1_000_000, s.claimShare(10)); assertThrows<RuleViolation> { s.claimShare(11) }; assertEquals(1_000_000, s.claimShare(13))
+    }
+
+    @Test fun rewardsAndProfileSurviveSnapshot() {
+        val s = Sim.newStudio(); s.claimDaily(1); s.claimShare(5); s.profile = StudioProfile("Sri Krishna", "Sri Vigneswara Arts", 2, 1, 3)
+        val t = Snapshot.import(content = TestSupport.content, json = Snapshot.export(s))
+        assertEquals(s.profile, t.profile); assertEquals(s.streak, t.streak); assertEquals(s.tickets, t.tickets); assertEquals(s.lastShareDay, t.lastShareDay); assertEquals(s.balance(), t.balance())
+        assertEquals(Snapshot.export(s), Snapshot.export(t))
+    }
 }

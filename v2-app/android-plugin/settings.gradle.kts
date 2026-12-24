@@ -1,2 +1,2 @@
 rootProject.name = "hitandfut-android-plugin"
-include(":plugin", ":data")
+include(":plugin", ":data", ":hub", ":hub-app")
