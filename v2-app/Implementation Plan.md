@@ -44,7 +44,7 @@ flowchart LR
 | Phase | Name | Mostly | Est. effort (Claude time) | Gate to start | Status | Comments |
 |---|---|---|---|---|---|---|
 | P0 | Setup + decisions | 🤖/👤 | 0.5 d | — | ✅ Done | Skeleton + Gradle project created; offline build and JUnit run verified (`./gradlew --offline :engine:test` passes). **You still need to:** install Unity (D2) and approve Git LFS install. Package `com.hitandfut.producer`. |
-| P1 | Legacy extractor + content data | 🤖 | 2–3 d | P0 | ⏳ Not started | |
+| P1 | Legacy extractor + content data | 🤖 | 2–3 d | P0 | ✅ Done | Extracted from `old/` by parser: 415 crew, 1,346 theatres, 10 verdict tiers × 18 milestones, 18 opening brackets, 17 re-pricing slots, run playback, scene rules. Parser fails on any unrecognised line (this caught INDUSTRY HIT's `1+round(` form). `addcenters.php` tiers are identical to `shootout.php`. Authoritative values differ slightly from the design doc's Appendix A (e.g. 2nd actor ×0.05, music/cine ×0.0143) — see `docs/parity/extraction-report.md`. 120 environments, scene cards, music/VFX metadata and `economy.json` generated. **Please review** the derived names (real↔derived map is local only: `tools/legacy-extractor/private/real-names.json`). Validator + 10 extractor tests pass. |
 | P2 | Kotlin engine (parity) | 🤖 | 3–4 d | P1 | ⏳ Not started | |
 | P3 | Clock, ledger, Room, state machine | 🤖 | 3–4 d | P2 | ⏳ Not started | |
 | P4 | Economy simulator + calibration | 🤖 | 2 d | P3 | ⏳ Not started | |

@@ -1,0 +1,129 @@
+{
+ "source": "old/shootout.php",
+ "formula": "rate = rate * (1 + point * multiplier); floor per slot; rating = min(rating,16 if >15.9) + point, floor 0",
+ "slots": [
+  {
+   "table": "actor",
+   "idVar": "aid",
+   "divisor": 1,
+   "multiplier": 0.1,
+   "floor": 100000
+  },
+  {
+   "table": "actress",
+   "idVar": "acid",
+   "divisor": 10,
+   "multiplier": 0.01,
+   "floor": 100000
+  },
+  {
+   "table": "director",
+   "idVar": "did",
+   "divisor": 1,
+   "multiplier": 0.1,
+   "floor": 100000
+  },
+  {
+   "table": "writer",
+   "idVar": "wid",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 100000
+  },
+  {
+   "table": "music",
+   "idVar": "mid",
+   "divisor": 7,
+   "multiplier": 0.014286,
+   "floor": 100000
+  },
+  {
+   "table": "cine",
+   "idVar": "cid",
+   "divisor": 7,
+   "multiplier": 0.014286,
+   "floor": 100000
+  },
+  {
+   "table": "editor",
+   "idVar": "eid",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 100000
+  },
+  {
+   "table": "actress",
+   "idVar": "ac2",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 100000
+  },
+  {
+   "table": "actor",
+   "idVar": "a2",
+   "divisor": 2,
+   "multiplier": 0.05,
+   "floor": 100000
+  },
+  {
+   "table": "actor",
+   "idVar": "a3",
+   "divisor": 3,
+   "multiplier": 0.033333,
+   "floor": 100000
+  },
+  {
+   "table": "actress",
+   "idVar": "ac3",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 100000
+  },
+  {
+   "table": "music",
+   "idVar": "m2",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 100000
+  },
+  {
+   "table": "music",
+   "idVar": "m3",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 100000
+  },
+  {
+   "table": "writer",
+   "idVar": "w2",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 70000
+  },
+  {
+   "table": "writer",
+   "idVar": "w3",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 70000
+  },
+  {
+   "table": "director",
+   "idVar": "d2",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 70000
+  },
+  {
+   "table": "director",
+   "idVar": "d3",
+   "divisor": 8,
+   "multiplier": 0.0125,
+   "floor": 70000
+  }
+ ],
+ "ratingCap": {
+  "ifAbove": 15.9,
+  "setTo": 16
+ }
+}

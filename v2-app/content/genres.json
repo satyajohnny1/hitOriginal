@@ -1,0 +1,36 @@
+{
+ "genres": [
+  "ACTION",
+  "DRAMA",
+  "ROMANCE",
+  "COMEDY",
+  "HISTORICAL",
+  "HORROR",
+  "SCIFI",
+  "FANTASY",
+  "ADVENTURE",
+  "SPORTS",
+  "MUSICAL",
+  "CRIME",
+  "FAMILY",
+  "POLITICAL",
+  "MYSTERY"
+ ],
+ "primarySelectable": [
+  "ACTION",
+  "DRAMA",
+  "ROMANCE",
+  "COMEDY",
+  "HISTORICAL",
+  "HORROR",
+  "SCIFI",
+  "FANTASY",
+  "ADVENTURE",
+  "SPORTS",
+  "MUSICAL",
+  "CRIME",
+  "FAMILY",
+  "POLITICAL",
+  "MYSTERY"
+ ]
+}

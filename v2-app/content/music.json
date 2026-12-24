@@ -1,0 +1,674 @@
+{
+ "moods": [
+  "EMOTIONAL",
+  "MASS",
+  "ROMANTIC",
+  "COMEDY",
+  "SUSPENSE",
+  "DEVOTIONAL",
+  "FOLK",
+  "DANCE",
+  "PATRIOTIC",
+  "SAD"
+ ],
+ "bgm": [
+  {
+   "trackId": "bgm_emotional_1",
+   "mood": "EMOTIONAL",
+   "title": "Emotional 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_emotional_2",
+   "mood": "EMOTIONAL",
+   "title": "Emotional 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_emotional_3",
+   "mood": "EMOTIONAL",
+   "title": "Emotional 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_emotional_4",
+   "mood": "EMOTIONAL",
+   "title": "Emotional 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_mass_1",
+   "mood": "MASS",
+   "title": "Mass 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_mass_2",
+   "mood": "MASS",
+   "title": "Mass 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_mass_3",
+   "mood": "MASS",
+   "title": "Mass 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_mass_4",
+   "mood": "MASS",
+   "title": "Mass 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_romantic_1",
+   "mood": "ROMANTIC",
+   "title": "Romantic 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_romantic_2",
+   "mood": "ROMANTIC",
+   "title": "Romantic 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_romantic_3",
+   "mood": "ROMANTIC",
+   "title": "Romantic 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_romantic_4",
+   "mood": "ROMANTIC",
+   "title": "Romantic 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_comedy_1",
+   "mood": "COMEDY",
+   "title": "Comedy 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_comedy_2",
+   "mood": "COMEDY",
+   "title": "Comedy 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_comedy_3",
+   "mood": "COMEDY",
+   "title": "Comedy 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_comedy_4",
+   "mood": "COMEDY",
+   "title": "Comedy 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_suspense_1",
+   "mood": "SUSPENSE",
+   "title": "Suspense 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_suspense_2",
+   "mood": "SUSPENSE",
+   "title": "Suspense 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_suspense_3",
+   "mood": "SUSPENSE",
+   "title": "Suspense 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_suspense_4",
+   "mood": "SUSPENSE",
+   "title": "Suspense 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_devotional_1",
+   "mood": "DEVOTIONAL",
+   "title": "Devotional 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_devotional_2",
+   "mood": "DEVOTIONAL",
+   "title": "Devotional 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_devotional_3",
+   "mood": "DEVOTIONAL",
+   "title": "Devotional 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_devotional_4",
+   "mood": "DEVOTIONAL",
+   "title": "Devotional 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_folk_1",
+   "mood": "FOLK",
+   "title": "Folk 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_folk_2",
+   "mood": "FOLK",
+   "title": "Folk 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_folk_3",
+   "mood": "FOLK",
+   "title": "Folk 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_folk_4",
+   "mood": "FOLK",
+   "title": "Folk 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_dance_1",
+   "mood": "DANCE",
+   "title": "Dance 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_dance_2",
+   "mood": "DANCE",
+   "title": "Dance 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_dance_3",
+   "mood": "DANCE",
+   "title": "Dance 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_dance_4",
+   "mood": "DANCE",
+   "title": "Dance 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_patriotic_1",
+   "mood": "PATRIOTIC",
+   "title": "Patriotic 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_patriotic_2",
+   "mood": "PATRIOTIC",
+   "title": "Patriotic 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_patriotic_3",
+   "mood": "PATRIOTIC",
+   "title": "Patriotic 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_patriotic_4",
+   "mood": "PATRIOTIC",
+   "title": "Patriotic 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_sad_1",
+   "mood": "SAD",
+   "title": "Sad 1",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_sad_2",
+   "mood": "SAD",
+   "title": "Sad 2",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_sad_3",
+   "mood": "SAD",
+   "title": "Sad 3",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "bgm_sad_4",
+   "mood": "SAD",
+   "title": "Sad 4",
+   "stems": [
+    "drums",
+    "bass",
+    "melody",
+    "strings"
+   ],
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  }
+ ],
+ "titleSongs": [
+  {
+   "trackId": "title_action",
+   "genreFamily": "ACTION",
+   "title": "Title Song (Action)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_drama",
+   "genreFamily": "DRAMA",
+   "title": "Title Song (Drama)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_romance",
+   "genreFamily": "ROMANCE",
+   "title": "Title Song (Romance)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_comedy",
+   "genreFamily": "COMEDY",
+   "title": "Title Song (Comedy)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_historical",
+   "genreFamily": "HISTORICAL",
+   "title": "Title Song (Historical)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_horror",
+   "genreFamily": "HORROR",
+   "title": "Title Song (Horror)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_scifi",
+   "genreFamily": "SCIFI",
+   "title": "Title Song (Scifi)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_fantasy",
+   "genreFamily": "FANTASY",
+   "title": "Title Song (Fantasy)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_adventure",
+   "genreFamily": "ADVENTURE",
+   "title": "Title Song (Adventure)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_sports",
+   "genreFamily": "SPORTS",
+   "title": "Title Song (Sports)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_musical",
+   "genreFamily": "MUSICAL",
+   "title": "Title Song (Musical)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  },
+  {
+   "trackId": "title_crime",
+   "genreFamily": "CRIME",
+   "title": "Title Song (Crime)",
+   "file": null,
+   "licence": "TBD",
+   "status": "placeholder"
+  }
+ ]
+}

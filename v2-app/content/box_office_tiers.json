@@ -1,0 +1,5218 @@
+{
+ "source": "old/shootout.php function centers()",
+ "milestones": [
+  "wk1",
+  "wk2",
+  "d25",
+  "d50",
+  "d75",
+  "d100",
+  "d125",
+  "d150",
+  "d175",
+  "d200",
+  "d250",
+  "d300",
+  "d350",
+  "d365",
+  "d400",
+  "d450",
+  "d500",
+  "d600"
+ ],
+ "randSemantics": "PHP rand(a,b): uniform integer in [min(a,b), max(a,b)]",
+ "roundSemantics": "PHP round(): half away from zero",
+ "maxDays": {
+  "chain": [
+   {
+    "whenZero": "wk1",
+    "rand": [
+     0,
+     7
+    ]
+   },
+   {
+    "whenZero": "wk2",
+    "rand": [
+     7,
+     14
+    ]
+   },
+   {
+    "whenZero": "d25",
+    "rand": [
+     15,
+     24
+    ]
+   },
+   {
+    "whenZero": "d50",
+    "rand": [
+     26,
+     49
+    ]
+   },
+   {
+    "whenZero": "d75",
+    "rand": [
+     51,
+     74
+    ]
+   },
+   {
+    "whenZero": "d100",
+    "rand": [
+     76,
+     99
+    ]
+   },
+   {
+    "whenZero": "d125",
+    "rand": [
+     101,
+     124
+    ]
+   },
+   {
+    "whenZero": "d150",
+    "rand": [
+     125,
+     150
+    ]
+   },
+   {
+    "whenZero": "d175",
+    "rand": [
+     150,
+     174
+    ]
+   },
+   {
+    "whenZero": "d200",
+    "rand": [
+     175,
+     199
+    ]
+   },
+   {
+    "whenZero": "d250",
+    "rand": [
+     202,
+     249
+    ]
+   },
+   {
+    "whenZero": "d300",
+    "rand": [
+     250,
+     299
+    ]
+   },
+   {
+    "whenZero": "d350",
+    "rand": [
+     300,
+     347
+    ]
+   },
+   {
+    "whenZero": "d365",
+    "rand": [
+     350,
+     364
+    ]
+   },
+   {
+    "whenZero": "d400",
+    "rand": [
+     366,
+     397
+    ]
+   },
+   {
+    "whenZero": "d450",
+    "rand": [
+     400,
+     447
+    ]
+   },
+   {
+    "whenZero": "d500",
+    "rand": [
+     450,
+     497
+    ]
+   }
+  ],
+  "default": 25
+ },
+ "tiers": [
+  {
+   "name": "DISASTER",
+   "lo": null,
+   "hi": 1.5,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      8.5,
+      8.4,
+      7.75
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      9.5,
+      3.25
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      13.8,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       500
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      19.0,
+      8.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">",
+     "value": 0,
+     "set": {
+      "const": 0
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      19.5,
+      8.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      11.2,
+      9.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      18.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      17.7,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      18.8,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      19.9,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      17.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      16.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      17.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      16.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      17.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        20000,
+        60000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        10000,
+        36000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        5000,
+        7600
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        1000,
+        3000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        1000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        900,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        400,
+        1100
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        500,
+        800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        100,
+        500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        100,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "d50 forced to 0 whenever it is > 0 (always zero)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "UTTER FLOP",
+   "lo": 1.5,
+   "hi": 1.75,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      5.5,
+      4.4,
+      2.75
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      5.5,
+      3.25
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      13.8,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       500
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      15.0,
+      8.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">",
+     "value": 0,
+     "set": {
+      "const": 0
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      9.5,
+      8.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      11.2,
+      9.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      18.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      17.7,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      18.8,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      19.9,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      17.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      16.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      17.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      16.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      17.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        20000,
+        90000
+       ],
+       "days": 6
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        25000,
+        85000
+       ],
+       "days": 1
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        10000,
+        20000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        5000,
+        7600
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        1000,
+        3000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        1000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        900,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        400,
+        1100
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        500,
+        800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        100,
+        500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        100,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "d50 forced to 0 whenever it is > 0 (always zero)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "FLOP",
+   "lo": 1.75,
+   "hi": 2.75,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      4.5,
+      4.4,
+      2.75
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      8.5,
+      3.25
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      9.8,
+      5.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       500
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      17.0,
+      6.0
+     ],
+     "avgOver": 2,
+     "minus": 1
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": "<",
+     "value": 0,
+     "set": {
+      "const": 0
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      8.5,
+      8.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      9.2,
+      9.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      18.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      17.7,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      18.8,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      19.9,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      17.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      16.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      17.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      16.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      17.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      17.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        20000,
+        50000
+       ],
+       "days": 4
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        25000,
+        45000
+       ],
+       "days": 3
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        15000,
+        20000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        7000,
+        8600
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        2000,
+        5000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        1000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        1900,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        1400,
+        1100
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        500,
+        800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        100,
+        500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        100,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d100: rand(1900,1500) has min > max (PHP rand() swaps)",
+    "d125: rand(1400,1100) has min > max (PHP rand() swaps)",
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "BELOW AVERAGE",
+   "lo": 2.75,
+   "hi": 3,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      2.5,
+      2.4,
+      2.75
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      2.5,
+      2.25
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      3.8,
+      3.0
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       500
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      5.0,
+      4.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      6.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      7.2,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      8.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      7.7,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      8.8,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      9.9,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        30000,
+        45000
+       ],
+       "days": 5
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        45000,
+        75000
+       ],
+       "days": 2
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        20000,
+        45000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        10000,
+        15600
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        5000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        3000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        2000,
+        4500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        1000,
+        1700
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        1500,
+        1800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        1100,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "AVERAGE",
+   "lo": 3,
+   "hi": 3.25,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      2.25,
+      2.0,
+      2.25
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      3.95,
+      2.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      3.8,
+      3.0
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       500
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      6.7,
+      3.25
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      7.0,
+      4.5
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      5.2,
+      4.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      8.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      7.7,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      8.8,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      9.9,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        30000,
+        45000
+       ],
+       "days": 3
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        35000,
+        75000
+       ],
+       "days": 4
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        25000,
+        41000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        13000,
+        25600
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        5000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        3000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        2000,
+        4500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        1000,
+        1700
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        1500,
+        1800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        1100,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "ABOVE AVERAGE",
+   "lo": 3.25,
+   "hi": 3.65,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      2.25,
+      1.75,
+      1.85
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      1.75,
+      1.65
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      2.55,
+      2.55
+     ],
+     "avgOver": 2,
+     "plus": 2
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       500
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      3.0,
+      2.75
+     ],
+     "avgOver": 2,
+     "plus": 0
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      4.25,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      4.2,
+      4.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      6.7,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      7.8,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      7.9,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        30000,
+        60000
+       ],
+       "days": 2
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        35000,
+        75000
+       ],
+       "days": 5
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        25000,
+        40000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        13000,
+        28000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        6000,
+        9000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        4000,
+        9000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        2000,
+        4500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        1000,
+        1700
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        1500,
+        1800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        1100,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "HIT",
+   "lo": 3.65,
+   "hi": 4,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      1.25,
+      1.35,
+      1.65
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      1.25,
+      1.35
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      2.35,
+      1.75
+     ],
+     "avgOver": 2,
+     "plus": 4
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       600
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      3.0,
+      1.75
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       299
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      5.5,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      3.0,
+      2.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        43000,
+        65000
+       ],
+       "days": 2
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        45000,
+        75000
+       ],
+       "days": 5
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        28000,
+        42000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        18000,
+        35000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        6000,
+        14000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        4000,
+        9000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        2000,
+        14500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        1000,
+        11700
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        1500,
+        10800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        1100,
+        10500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        11400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        11100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        1700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        1300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        1400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "SUPER HIT",
+   "lo": 4,
+   "hi": 4.2,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      1.15,
+      1.2,
+      1.35
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      1.1,
+      1.2,
+      1.3
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      2.25,
+      1.55
+     ],
+     "avgOver": 2,
+     "plus": 15
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       700
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      2.85,
+      1.55
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       90,
+       310
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      3.25,
+      3.5
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      2.0,
+      2.0
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      4.35,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      4.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      4.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      7.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        45000,
+        68000
+       ],
+       "days": 5
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        45000,
+        60000
+       ],
+       "days": 2
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        30000,
+        57000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        20000,
+        37000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        9000,
+        16000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        6000,
+        9000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        2000,
+        4500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        1000,
+        1700
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        1500,
+        1800
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        1100,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "BLOCKBUSTER",
+   "lo": 4.2,
+   "hi": 4.4,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      1.15,
+      1.2,
+      1.35
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      1.1,
+      1.2,
+      1.3
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      2.15,
+      1.25
+     ],
+     "avgOver": 2,
+     "plus": 20
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       800
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      2.5,
+      1.35
+     ],
+     "avgOver": 2,
+     "plus": 15
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       100,
+       335
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      3.0,
+      3.25
+     ],
+     "avgOver": 2,
+     "plus": 4
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      2.0,
+      1.0
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      3.35,
+      2.75
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      2.65,
+      2.75
+     ],
+     "avgOver": 2,
+     "plus": 0
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      2.8,
+      4.25
+     ],
+     "avgOver": 2,
+     "plus": 0
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      5.0,
+      3.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      5.35,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      5.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      6.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      5.0,
+      3.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      6.0,
+      5.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      7.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      7.0,
+      7.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        50000,
+        80000
+       ],
+       "days": 5
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        60000,
+        95000
+       ],
+       "days": 2
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        45000,
+        60000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        40000,
+        50000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        15000,
+        18000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        10000,
+        15000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        8000,
+        10000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        5000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        3500,
+        5000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        2800,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d175: rand(2800,1500) has min > max (PHP rand() swaps)",
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0"
+   ]
+  },
+  {
+   "name": "INDUSTRY HIT",
+   "lo": 4.4,
+   "hi": null,
+   "statements": [
+    {
+     "op": "decay",
+     "target": "wk1",
+     "base": "rel_cent",
+     "divisors": [
+      1.1,
+      1.2,
+      1.25
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "wk2",
+     "base": "wk1_cent",
+     "divisors": [
+      1.1,
+      1.2,
+      1.2
+     ],
+     "avgOver": 3
+    },
+    {
+     "op": "decay",
+     "target": "d25",
+     "base": "wk2_cent",
+     "divisors": [
+      2.15,
+      1.15
+     ],
+     "avgOver": 2,
+     "plus": 25
+    },
+    {
+     "op": "override",
+     "target": "d25",
+     "cmp": ">=",
+     "value": 1000,
+     "set": {
+      "rand": [
+       250,
+       900
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d50",
+     "base": "d25_cent",
+     "divisors": [
+      2.0,
+      1.25
+     ],
+     "avgOver": 2,
+     "plus": 18
+    },
+    {
+     "op": "override",
+     "target": "d50",
+     "cmp": ">=",
+     "value": 300,
+     "set": {
+      "rand": [
+       30,
+       350
+      ]
+     }
+    },
+    {
+     "op": "decay",
+     "target": "d75",
+     "base": "d50_cent",
+     "divisors": [
+      2.5,
+      3.25
+     ],
+     "avgOver": 2,
+     "plus": 26
+    },
+    {
+     "op": "decay",
+     "target": "d100",
+     "base": "d75_cent",
+     "divisors": [
+      1.0,
+      2.0
+     ],
+     "avgOver": 2,
+     "plus": 10
+    },
+    {
+     "op": "decay",
+     "target": "d125",
+     "base": "d100_cent",
+     "divisors": [
+      1.35,
+      2.75
+     ],
+     "avgOver": 2,
+     "plus": 5
+    },
+    {
+     "op": "decay",
+     "target": "d150",
+     "base": "d125_cent",
+     "divisors": [
+      1.65,
+      3.75
+     ],
+     "avgOver": 2,
+     "plus": 3
+    },
+    {
+     "op": "decay",
+     "target": "d175",
+     "base": "d150_cent",
+     "divisors": [
+      1.8,
+      4.25
+     ],
+     "avgOver": 2,
+     "plus": 2
+    },
+    {
+     "op": "decay",
+     "target": "d200",
+     "base": "d175_cent",
+     "divisors": [
+      2.0,
+      3.0
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d250",
+     "base": "d200_cent",
+     "divisors": [
+      3.35,
+      5.75
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d300",
+     "base": "d250_cent",
+     "divisors": [
+      3.0,
+      2.75
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d350",
+     "base": "d300_cent",
+     "divisors": [
+      4.0,
+      3.75
+     ],
+     "avgOver": 2,
+     "plus": 1
+    },
+    {
+     "op": "decay",
+     "target": "d365",
+     "base": "d350_cent",
+     "divisors": [
+      5.0,
+      3.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d400",
+     "base": "d365_cent",
+     "divisors": [
+      4.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d450",
+     "base": "d400_cent",
+     "divisors": [
+      4.0,
+      3.75
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d500",
+     "base": "d450_cent",
+     "divisors": [
+      4.0,
+      5.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "decay",
+     "target": "d600",
+     "base": "d500_cent",
+     "divisors": [
+      4.0,
+      3.0
+     ],
+     "avgOver": 2
+    },
+    {
+     "op": "collection",
+     "target": "wk1",
+     "terms": [
+      {
+       "factor": "wk1_coll",
+       "rand": [
+        890000,
+        100000
+       ],
+       "days": 5
+      },
+      {
+       "factor": "rel_cent",
+       "rand": [
+        90000,
+        1000000
+       ],
+       "days": 2
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "wk2",
+     "terms": [
+      {
+       "factor": "wk2_cent",
+       "rand": [
+        70000,
+        85000
+       ],
+       "days": 7
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d25",
+     "terms": [
+      {
+       "factor": "d25_cent",
+       "rand": [
+        55000,
+        70000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d50",
+     "terms": [
+      {
+       "factor": "d50_cent",
+       "rand": [
+        25000,
+        40000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d75",
+     "terms": [
+      {
+       "factor": "d75_cent",
+       "rand": [
+        10000,
+        20000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d100",
+     "terms": [
+      {
+       "factor": "d100_cent",
+       "rand": [
+        8000,
+        15000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d125",
+     "terms": [
+      {
+       "factor": "d125_cent",
+       "rand": [
+        5000,
+        7000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d150",
+     "terms": [
+      {
+       "factor": "d150_cent",
+       "rand": [
+        3500,
+        5000
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d175",
+     "terms": [
+      {
+       "factor": "d175_cent",
+       "rand": [
+        2800,
+        1500
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d200",
+     "terms": [
+      {
+       "factor": "d200_cent",
+       "rand": [
+        1000,
+        1400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d250",
+     "terms": [
+      {
+       "factor": "d250_cent",
+       "rand": [
+        700,
+        1100
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d300",
+     "terms": [
+      {
+       "factor": "d300_cent",
+       "rand": [
+        500,
+        700
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d350",
+     "terms": [
+      {
+       "factor": "d350_cent",
+       "rand": [
+        400,
+        300
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d365",
+     "terms": [
+      {
+       "factor": "d365_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 15
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d400",
+     "terms": [
+      {
+       "factor": "d400_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 25
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d450",
+     "terms": [
+      {
+       "factor": "d450_cent",
+       "rand": [
+        300,
+        4000
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d500",
+     "terms": [
+      {
+       "factor": "d500_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 50
+      }
+     ]
+    },
+    {
+     "op": "collection",
+     "target": "d600",
+     "terms": [
+      {
+       "factor": "d600_cent",
+       "rand": [
+        300,
+        400
+       ],
+       "days": 100
+      }
+     ]
+    },
+    {
+     "op": "sum",
+     "target": "max",
+     "of": [
+      "max",
+      "wk1",
+      "wk2",
+      "d25",
+      "d50",
+      "d75",
+      "d100",
+      "d125",
+      "d150",
+      "d175",
+      "d200",
+      "d250",
+      "d300",
+      "d350",
+      "d365",
+      "d400",
+      "d450",
+      "d500",
+      "d600"
+     ]
+    }
+   ],
+   "phpQuirks": [
+    "d175: rand(2800,1500) has min > max (PHP rand() swaps)",
+    "d350: rand(400,300) has min > max (PHP rand() swaps)",
+    "wk1 term multiplies wk1_coll which is always 0",
+    "wk1: rand(890000,100000) has min > max (PHP rand() swaps)"
+   ]
+  }
+ ]
+}

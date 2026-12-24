@@ -1,0 +1,348 @@
+{
+ "status": "PROPOSED baseline (tune in P4)",
+ "beats": [
+  "INTRO",
+  "FIRST_HALF",
+  "INTERVAL",
+  "SECOND_HALF",
+  "CLIMAX"
+ ],
+ "cards": [
+  {
+   "id": "ACTION",
+   "name": "Action",
+   "risk": "bold",
+   "beatFit": {
+    "INTRO": 0.6,
+    "FIRST_HALF": 0.6,
+    "INTERVAL": 0.65,
+    "SECOND_HALF": 0.8,
+    "CLIMAX": 0.85
+   }
+  },
+  {
+   "id": "EMOTION",
+   "name": "Emotion",
+   "risk": "safe",
+   "beatFit": {
+    "INTRO": 0.9,
+    "FIRST_HALF": 0.65,
+    "INTERVAL": 0.5,
+    "SECOND_HALF": 0.85,
+    "CLIMAX": 0.8
+   }
+  },
+  {
+   "id": "COMEDY",
+   "name": "Comedy",
+   "risk": "safe",
+   "beatFit": {
+    "INTRO": 0.7,
+    "FIRST_HALF": 0.85,
+    "INTERVAL": 0.45,
+    "SECOND_HALF": 0.45,
+    "CLIMAX": 0.25
+   }
+  },
+  {
+   "id": "ROMANCE",
+   "name": "Romance",
+   "risk": "balanced",
+   "beatFit": {
+    "INTRO": 0.55,
+    "FIRST_HALF": 0.9,
+    "INTERVAL": 0.45,
+    "SECOND_HALF": 0.55,
+    "CLIMAX": 0.4
+   }
+  },
+  {
+   "id": "TWIST",
+   "name": "Twist",
+   "risk": "balanced",
+   "beatFit": {
+    "INTRO": 0.35,
+    "FIRST_HALF": 0.5,
+    "INTERVAL": 0.95,
+    "SECOND_HALF": 0.6,
+    "CLIMAX": 0.55
+   }
+  },
+  {
+   "id": "REVENGE",
+   "name": "Revenge",
+   "risk": "bold",
+   "beatFit": {
+    "INTRO": 0.25,
+    "FIRST_HALF": 0.55,
+    "INTERVAL": 0.75,
+    "SECOND_HALF": 0.9,
+    "CLIMAX": 0.8
+   }
+  },
+  {
+   "id": "MYSTERY",
+   "name": "Mystery",
+   "risk": "balanced",
+   "beatFit": {
+    "INTRO": 0.8,
+    "FIRST_HALF": 0.65,
+    "INTERVAL": 0.85,
+    "SECOND_HALF": 0.55,
+    "CLIMAX": 0.45
+   }
+  },
+  {
+   "id": "MASS_MOMENT",
+   "name": "Mass Moment",
+   "risk": "bold",
+   "beatFit": {
+    "INTRO": 0.65,
+    "FIRST_HALF": 0.6,
+    "INTERVAL": 0.65,
+    "SECOND_HALF": 0.75,
+    "CLIMAX": 0.95
+   }
+  },
+  {
+   "id": "SACRIFICE",
+   "name": "Sacrifice",
+   "risk": "balanced",
+   "beatFit": {
+    "INTRO": 0.25,
+    "FIRST_HALF": 0.35,
+    "INTERVAL": 0.55,
+    "SECOND_HALF": 0.75,
+    "CLIMAX": 0.95
+   }
+  },
+  {
+   "id": "VICTORY",
+   "name": "Victory",
+   "risk": "safe",
+   "beatFit": {
+    "INTRO": 0.15,
+    "FIRST_HALF": 0.25,
+    "INTERVAL": 0.35,
+    "SECOND_HALF": 0.6,
+    "CLIMAX": 0.95
+   }
+  }
+ ],
+ "riskProfiles": {
+  "safe": {
+   "costMod": -0.1,
+   "variance": 0.7
+  },
+  "balanced": {
+   "costMod": 0.0,
+   "variance": 1.0
+  },
+  "bold": {
+   "costMod": 0.15,
+   "variance": 1.4
+  }
+ },
+ "goodFlows": [
+  [
+   "EMOTION",
+   "ROMANCE",
+   "TWIST",
+   "REVENGE",
+   "SACRIFICE"
+  ],
+  [
+   "EMOTION",
+   "COMEDY",
+   "TWIST",
+   "ACTION",
+   "VICTORY"
+  ],
+  [
+   "MYSTERY",
+   "ROMANCE",
+   "TWIST",
+   "ACTION",
+   "MASS_MOMENT"
+  ],
+  [
+   "EMOTION",
+   "ROMANCE",
+   "TWIST",
+   "REVENGE",
+   "VICTORY"
+  ]
+ ],
+ "genreFit": {
+  "ACTION": {
+   "ACTION": 0.9,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.55,
+   "SCIFI": 0.9,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.9,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.55,
+   "CRIME": 0.55,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.55
+  },
+  "EMOTION": {
+   "ACTION": 0.55,
+   "DRAMA": 0.9,
+   "ROMANCE": 0.9,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.55,
+   "SCIFI": 0.55,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.9,
+   "MUSICAL": 0.9,
+   "CRIME": 0.55,
+   "FAMILY": 0.9,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.9
+  },
+  "COMEDY": {
+   "ACTION": 0.55,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.9,
+   "COMEDY": 0.9,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.55,
+   "SCIFI": 0.55,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.9,
+   "CRIME": 0.55,
+   "FAMILY": 0.9,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.55
+  },
+  "ROMANCE": {
+   "ACTION": 0.55,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.9,
+   "COMEDY": 0.9,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.55,
+   "SCIFI": 0.55,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.9,
+   "CRIME": 0.55,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.55
+  },
+  "TWIST": {
+   "ACTION": 0.55,
+   "DRAMA": 0.9,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.9,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.9,
+   "SCIFI": 0.9,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.55,
+   "CRIME": 0.9,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.9,
+   "MYSTERY": 0.9
+  },
+  "REVENGE": {
+   "ACTION": 0.9,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.9,
+   "HORROR": 0.9,
+   "SCIFI": 0.55,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.55,
+   "CRIME": 0.9,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.9,
+   "MYSTERY": 0.55
+  },
+  "MYSTERY": {
+   "ACTION": 0.55,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.9,
+   "SCIFI": 0.9,
+   "FANTASY": 0.9,
+   "ADVENTURE": 0.9,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.55,
+   "CRIME": 0.9,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.9
+  },
+  "MASS_MOMENT": {
+   "ACTION": 0.9,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.55,
+   "HORROR": 0.55,
+   "SCIFI": 0.55,
+   "FANTASY": 0.55,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.9,
+   "MUSICAL": 0.55,
+   "CRIME": 0.55,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.9,
+   "MYSTERY": 0.55
+  },
+  "SACRIFICE": {
+   "ACTION": 0.55,
+   "DRAMA": 0.9,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.9,
+   "HORROR": 0.55,
+   "SCIFI": 0.55,
+   "FANTASY": 0.9,
+   "ADVENTURE": 0.55,
+   "SPORTS": 0.55,
+   "MUSICAL": 0.55,
+   "CRIME": 0.55,
+   "FAMILY": 0.9,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.55
+  },
+  "VICTORY": {
+   "ACTION": 0.9,
+   "DRAMA": 0.55,
+   "ROMANCE": 0.55,
+   "COMEDY": 0.55,
+   "HISTORICAL": 0.9,
+   "HORROR": 0.55,
+   "SCIFI": 0.55,
+   "FANTASY": 0.9,
+   "ADVENTURE": 0.9,
+   "SPORTS": 0.9,
+   "MUSICAL": 0.55,
+   "CRIME": 0.55,
+   "FAMILY": 0.55,
+   "POLITICAL": 0.55,
+   "MYSTERY": 0.55
+  }
+ }
+}

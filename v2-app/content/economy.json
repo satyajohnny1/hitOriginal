@@ -1,0 +1,259 @@
+{
+ "status": "PROPOSED baselines (Design §15); calibrated in P4",
+ "legacy": {
+  "centreCostRupees": 400000,
+  "addCentreRange": [
+   -500,
+   1500
+  ],
+  "maxCentres": 4000,
+  "earnLegacyRange": [
+   100000,
+   10000000
+  ],
+  "startingBalance": 50000000,
+  "legacyDayMs": 10000
+ },
+ "time": {
+  "gameDayMs": 60000,
+  "daysPerYear": 365,
+  "festivals": {
+   "SANKRANTI": [
+    "01-12",
+    "01-16"
+   ],
+   "UGADI": [
+    "03-28",
+    "04-02"
+   ],
+   "SUMMER": [
+    "05-01",
+    "05-31"
+   ],
+   "DASARA": [
+    "10-01",
+    "10-08"
+   ],
+   "DIWALI": [
+    "10-28",
+    "11-02"
+   ],
+   "XMAS_NEWYEAR": [
+    "12-24",
+    "01-01"
+   ]
+  },
+  "festivalCollectionFactor": 1.1,
+  "rivalClashFactor": [
+   0.85,
+   0.95
+  ],
+  "offlineClockClampDays": 43200
+ },
+ "scoring": {
+  "weights": {
+   "timing": 0.4,
+   "crewFit": 0.25,
+   "camera": 0.15,
+   "performance": 0.1,
+   "investment": 0.05,
+   "luck": 0.05
+  },
+  "sceneRatingFormula": "1 + 9 * raw clamp 1..10",
+  "timing": {
+   "action": 0.5,
+   "marks": 0.5
+  },
+  "cameraMatch": {
+   "best": 1.0,
+   "ok": 0.6,
+   "other": 0.2
+  },
+  "performance": {
+   "cardFit": 0.5,
+   "continuity": 0.3,
+   "genreFit": 0.2
+  },
+  "efficientShootBonusRateavg": 0.1
+ },
+ "post": {
+  "E": {
+   "cut": 0.5,
+   "sound": 0.3,
+   "vfx": 0.2
+  },
+  "P": {
+   "base": -0.1,
+   "slope": 0.3
+  },
+  "cut": {
+   "runtimeFit": 0.55,
+   "paceFit": 0.3,
+   "editorSkill": 0.15,
+   "runtimeToleranceMin": 25
+  },
+  "sound": {
+   "mood": 0.4,
+   "director": 0.25,
+   "genre": 0.2,
+   "titleSong": 0.15
+  },
+  "vfx": {
+   "packFit": 0.5,
+   "climax": 0.3,
+   "tier": 0.2
+  }
+ },
+ "promo": {
+  "channels": {
+   "WEB": {
+    "unlock": 1,
+    "cap": 25,
+    "costPct": [
+     0.3,
+     2
+    ],
+    "days": [
+     3,
+     7
+    ]
+   },
+   "POSTER": {
+    "unlock": 2,
+    "cap": 25,
+    "costPct": [
+     0.5,
+     3
+    ],
+    "days": [
+     7,
+     7
+    ]
+   },
+   "TV": {
+    "unlock": 3,
+    "cap": 40,
+    "costPct": [
+     1,
+     6
+    ],
+    "days": [
+     5,
+     10
+    ]
+   }
+  },
+  "synergy": {
+   "1": 1.0,
+   "2": 1.1,
+   "3": 1.2
+  },
+  "centresPerBuzz": 0.15,
+  "week1RatePerBuzz": 0.1,
+  "hypeGapWeek2Penalty": 0.1,
+  "hypeGapRatingScale": 20,
+  "repeatDiminish": 0.5,
+  "campaignSlotsBase": 2
+ },
+ "revenue": {
+  "payout": "WEEKLY",
+  "musicRights": {
+   "budgetPct": 0.03,
+   "base": 0.5,
+   "delayDays": 14
+  },
+  "tvOttRights": {
+   "DISASTER": 0.02,
+   "UTTER FLOP": 0.02,
+   "FLOP": 0.03,
+   "BELOW AVERAGE": 0.04,
+   "AVERAGE": 0.05,
+   "ABOVE AVERAGE": 0.06,
+   "HIT": 0.07,
+   "SUPER HIT": 0.08,
+   "BLOCKBUSTER": 0.09,
+   "INDUSTRY HIT": 0.1
+  },
+  "forceOutRightsFactor": 0.98,
+  "nonTheatricalCap": 0.18,
+  "pullOutRefundMax": 0.5
+ },
+ "progression": {
+  "verdictXp": {
+   "DISASTER": 10,
+   "UTTER FLOP": 20,
+   "FLOP": 40,
+   "BELOW AVERAGE": 70,
+   "AVERAGE": 100,
+   "ABOVE AVERAGE": 150,
+   "HIT": 250,
+   "SUPER HIT": 400,
+   "BLOCKBUSTER": 600,
+   "INDUSTRY HIT": 900
+  },
+  "jubileeXp": {
+   "25": 60,
+   "50": 100,
+   "100": 200
+  },
+  "levelThresholds": [
+   0,
+   100,
+   300,
+   600,
+   1000,
+   1500,
+   2200,
+   3200,
+   4600,
+   6500,
+   9000,
+   12500
+  ],
+  "productionSlots": {
+   "1": 1,
+   "3": 2,
+   "6": 3,
+   "10": 4
+  }
+ },
+ "upgrades": {
+  "SCRIPT_ROOM": {
+   "maxLevel": 5,
+   "effect": "reshootCost -2%/lv"
+  },
+  "SOUND_STAGE": {
+   "maxLevel": 5,
+   "effect": "timingWindow +1.2%/lv"
+  },
+  "VFX_UNIT": {
+   "maxLevel": 5,
+   "effect": "tier unlock"
+  },
+  "MARKETING_DEPT": {
+   "maxLevel": 5,
+   "effect": "slot +1 at lv3/5, buzz +1%/lv"
+  },
+  "SCREENING_ROOM": {
+   "maxLevel": 5,
+   "effect": "audience test cost"
+  },
+  "CASTING_AGENCY": {
+   "maxLevel": 5,
+   "effect": "screen tests"
+  },
+  "baseCostRange": [
+   600000,
+   2000000
+  ],
+  "costGrowth": 1.8
+ },
+ "reserve": {
+  "units": 4,
+  "split": {
+   "editSound": 1,
+   "vfx": 1,
+   "marketing": 2
+  }
+ }
+}

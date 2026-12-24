@@ -1,0 +1,10795 @@
+{
+ "source": "old/db/Data.sql; names derived (decision A3)",
+ "crew": [
+  {
+   "id": "director_2",
+   "legacyId": 2,
+   "role": "DIRECTOR",
+   "name": "Sipririprivivi",
+   "grade": "A",
+   "baseRate": 400000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 4,
+    "outfit": 83,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "DRAMA": 0.85,
+    "COMEDY": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_3",
+   "legacyId": 3,
+   "role": "DIRECTOR",
+   "name": "Tepasuraj",
+   "grade": "A",
+   "baseRate": 250000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 22,
+    "outfit": 60,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.86,
+    "COMEDY": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_4",
+   "legacyId": 4,
+   "role": "DIRECTOR",
+   "name": "Peka Jikrind",
+   "grade": "A",
+   "baseRate": 120000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 35,
+    "outfit": 85,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.82,
+    "MYSTERY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_5",
+   "legacyId": 5,
+   "role": "DIRECTOR",
+   "name": "Soni Vana",
+   "grade": "B",
+   "baseRate": 1000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 11,
+    "outfit": 34,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "COMEDY": 0.88,
+    "HORROR": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_6",
+   "legacyId": 6,
+   "role": "DIRECTOR",
+   "name": "Siram Kojaya",
+   "grade": "A",
+   "baseRate": 100000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 13,
+    "outfit": 64,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.83,
+    "FANTASY": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_7",
+   "legacyId": 7,
+   "role": "DIRECTOR",
+   "name": "Vonaritatit",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 11,
+    "outfit": 98,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.8,
+    "COMEDY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_8",
+   "legacyId": 8,
+   "role": "DIRECTOR",
+   "name": "Sidatan",
+   "grade": "A",
+   "baseRate": 280000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 29,
+    "outfit": 5,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.88,
+    "POLITICAL": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_9",
+   "legacyId": 9,
+   "role": "DIRECTOR",
+   "name": "Sinijan Rirash",
+   "grade": "B",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 3,
+    "outfit": 108,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.91,
+    "HISTORICAL": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_10",
+   "legacyId": 10,
+   "role": "DIRECTOR",
+   "name": "Vunivi Perobhabhaka",
+   "grade": "B",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 25,
+    "outfit": 7,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.93,
+    "SCIFI": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_11",
+   "legacyId": 11,
+   "role": "DIRECTOR",
+   "name": "Ramemar Voya",
+   "grade": "C",
+   "baseRate": 5000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 6,
+    "hair": 4,
+    "outfit": 35,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "SPORTS": 0.82,
+    "HORROR": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_12",
+   "legacyId": 12,
+   "role": "DIRECTOR",
+   "name": "Kidhata Vula",
+   "grade": "C",
+   "baseRate": 5000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 15,
+    "outfit": 72,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.86,
+    "HISTORICAL": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_13",
+   "legacyId": 13,
+   "role": "DIRECTOR",
+   "name": "Rina Bira",
+   "grade": "C",
+   "baseRate": 2000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 3,
+    "hair": 36,
+    "outfit": 35,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.81,
+    "HORROR": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_14",
+   "legacyId": 14,
+   "role": "DIRECTOR",
+   "name": "Sani Kishara",
+   "grade": "A",
+   "baseRate": 150000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 9,
+    "outfit": 40,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HORROR": 0.76,
+    "HISTORICAL": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_15",
+   "legacyId": 15,
+   "role": "DIRECTOR",
+   "name": "Sinunumar Akakalata",
+   "grade": "C",
+   "baseRate": 3000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 5,
+    "outfit": 14,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "DRAMA": 0.89,
+    "HISTORICAL": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_16",
+   "legacyId": 16,
+   "role": "DIRECTOR",
+   "name": "Tosha",
+   "grade": "B",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 26,
+    "outfit": 73,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.9,
+    "DRAMA": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_18",
+   "legacyId": 18,
+   "role": "DIRECTOR",
+   "name": "Siyahan Akera",
+   "grade": "B",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 37,
+    "outfit": 35,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ACTION": 0.81,
+    "POLITICAL": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_19",
+   "legacyId": 19,
+   "role": "DIRECTOR",
+   "name": "Binalala Bayapat",
+   "grade": "C",
+   "baseRate": 3000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 13,
+    "outfit": 87,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "SCIFI": 0.93,
+    "HISTORICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_20",
+   "legacyId": 20,
+   "role": "DIRECTOR",
+   "name": "Y V S Corilot",
+   "grade": "C",
+   "baseRate": 2000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 23,
+    "outfit": 97,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.84,
+    "SPORTS": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_21",
+   "legacyId": 21,
+   "role": "DIRECTOR",
+   "name": "Gamesunath",
+   "grade": "B",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 28,
+    "outfit": 114,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.87,
+    "DRAMA": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_22",
+   "legacyId": 22,
+   "role": "DIRECTOR",
+   "name": "Miyaya",
+   "grade": "A",
+   "baseRate": 50000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 6,
+    "hair": 25,
+    "outfit": 78,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.75,
+    "ROMANCE": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_23",
+   "legacyId": 23,
+   "role": "DIRECTOR",
+   "name": "Baram",
+   "grade": "B",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 13,
+    "outfit": 73,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "ACTION": 0.93,
+    "DRAMA": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_25",
+   "legacyId": 25,
+   "role": "DIRECTOR",
+   "name": "A. Kaprirayat",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 38,
+    "outfit": 74,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "CRIME": 0.83,
+    "MUSICAL": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_26",
+   "legacyId": 26,
+   "role": "DIRECTOR",
+   "name": "Dasha Kora",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 7,
+    "outfit": 55,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "FAMILY": 0.88,
+    "SCIFI": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_27",
+   "legacyId": 27,
+   "role": "DIRECTOR",
+   "name": "Vuraj C Kosun",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 2,
+    "outfit": 9,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FANTASY": 0.86,
+    "SPORTS": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_28",
+   "legacyId": 28,
+   "role": "DIRECTOR",
+   "name": "R. Namasha Mera",
+   "grade": "C",
+   "baseRate": 600000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 26,
+    "outfit": 3,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.86,
+    "FAMILY": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_29",
+   "legacyId": 29,
+   "role": "DIRECTOR",
+   "name": "K. Ralamesarana Risha",
+   "grade": "C",
+   "baseRate": 3000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 22,
+    "outfit": 48,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "CRIME": 0.86,
+    "FAMILY": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_32",
+   "legacyId": 32,
+   "role": "DIRECTOR",
+   "name": "Kaya Rivi Kalana",
+   "grade": "B",
+   "baseRate": 6000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 2,
+    "hair": 1,
+    "outfit": 29,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "DRAMA": 0.79,
+    "ADVENTURE": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_34",
+   "legacyId": 34,
+   "role": "DIRECTOR",
+   "name": "Vavi Paya",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 10,
+    "outfit": 88,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "CRIME": 0.8,
+    "FAMILY": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_35",
+   "legacyId": 35,
+   "role": "DIRECTOR",
+   "name": "Ravi Liprinana",
+   "grade": "B",
+   "baseRate": 4000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 39,
+    "outfit": 24,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "SPORTS": 0.83,
+    "FANTASY": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_36",
+   "legacyId": 36,
+   "role": "DIRECTOR",
+   "name": "Musun Resadev",
+   "grade": "C",
+   "baseRate": 3000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 36,
+    "outfit": 100,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "FAMILY": 0.77,
+    "MUSICAL": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_37",
+   "legacyId": 37,
+   "role": "DIRECTOR",
+   "name": "Bubhasha Suviloni Rika",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 2,
+    "hair": 8,
+    "outfit": 117,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.9,
+    "ACTION": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_39",
+   "legacyId": 39,
+   "role": "DIRECTOR",
+   "name": "Siyashayaka Ramar",
+   "grade": "C",
+   "baseRate": 4000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 7,
+    "hair": 39,
+    "outfit": 109,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "COMEDY": 0.91,
+    "ACTION": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_41",
+   "legacyId": 41,
+   "role": "DIRECTOR",
+   "name": "S. Somind",
+   "grade": "A",
+   "baseRate": 300000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 30,
+    "outfit": 106,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.88,
+    "ACTION": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_42",
+   "legacyId": 42,
+   "role": "DIRECTOR",
+   "name": "Sujamavit Samar",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 1,
+    "outfit": 42,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "CRIME": 0.79,
+    "ROMANCE": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_43",
+   "legacyId": 43,
+   "role": "DIRECTOR",
+   "name": "Vika Vakaka",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 35,
+    "outfit": 37,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.8,
+    "ACTION": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_44",
+   "legacyId": 44,
+   "role": "DIRECTOR",
+   "name": "Sivenath",
+   "grade": "B",
+   "baseRate": 3000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 3,
+    "outfit": 31,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.84,
+    "CRIME": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_45",
+   "legacyId": 45,
+   "role": "DIRECTOR",
+   "name": "Sish Valona",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 0,
+    "outfit": 46,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.91,
+    "CRIME": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_46",
+   "legacyId": 46,
+   "role": "DIRECTOR",
+   "name": "Vush",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 9,
+    "outfit": 30,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.85,
+    "ACTION": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_47",
+   "legacyId": 47,
+   "role": "DIRECTOR",
+   "name": "K. Vonusukrinun",
+   "grade": "B",
+   "baseRate": 2500000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 25,
+    "outfit": 58,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "ACTION": 0.78,
+    "POLITICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_48",
+   "legacyId": 48,
+   "role": "DIRECTOR",
+   "name": "Cujahanumar Yasha",
+   "grade": "B",
+   "baseRate": 5000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 16,
+    "outfit": 91,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "FANTASY": 0.91,
+    "CRIME": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_49",
+   "legacyId": 49,
+   "role": "DIRECTOR",
+   "name": "Humaram Sihanath",
+   "grade": "A",
+   "baseRate": 60000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 0,
+    "outfit": 51,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.84,
+    "COMEDY": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_50",
+   "legacyId": 50,
+   "role": "DIRECTOR",
+   "name": "Bedaravi Sesha",
+   "grade": "A",
+   "baseRate": 150000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 0,
+    "outfit": 113,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ACTION": 0.94,
+    "DRAMA": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_51",
+   "legacyId": 51,
+   "role": "DIRECTOR",
+   "name": "Sesha Koyasha",
+   "grade": "A",
+   "baseRate": 1000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 29,
+    "outfit": 50,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "SPORTS": 0.75,
+    "POLITICAL": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_53",
+   "legacyId": 53,
+   "role": "DIRECTOR",
+   "name": "Muka Raromat",
+   "grade": "A",
+   "baseRate": 100000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 7,
+    "hair": 9,
+    "outfit": 56,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.76,
+    "FANTASY": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_55",
+   "legacyId": 55,
+   "role": "DIRECTOR",
+   "name": "Nulan Kameka",
+   "grade": "A",
+   "baseRate": 1000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 23,
+    "outfit": 31,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "DRAMA": 0.79,
+    "HORROR": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_57",
+   "legacyId": 57,
+   "role": "DIRECTOR",
+   "name": "Abhamar Retakrika",
+   "grade": "A",
+   "baseRate": 100000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 25,
+    "outfit": 111,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "DRAMA": 0.8,
+    "CRIME": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_58",
+   "legacyId": 58,
+   "role": "DIRECTOR",
+   "name": "Vuka Sisha Rumar",
+   "grade": "A",
+   "baseRate": 30000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 4,
+    "outfit": 79,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.84,
+    "ADVENTURE": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_59",
+   "legacyId": 59,
+   "role": "DIRECTOR",
+   "name": "Sinath Raram Vora",
+   "grade": "A",
+   "baseRate": 80000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 18,
+    "outfit": 116,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "DRAMA": 0.83,
+    "SPORTS": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_60",
+   "legacyId": 60,
+   "role": "DIRECTOR",
+   "name": "Naraj Arikar",
+   "grade": "A",
+   "baseRate": 70000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 32,
+    "outfit": 21,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "CRIME": 0.9,
+    "ADVENTURE": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_61",
+   "legacyId": 61,
+   "role": "DIRECTOR",
+   "name": "Sidhand Reraj",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 18,
+    "outfit": 23,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "HORROR": 0.82,
+    "SCIFI": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_62",
+   "legacyId": 62,
+   "role": "DIRECTOR",
+   "name": "Paronuraj Vula",
+   "grade": "B",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 6,
+    "outfit": 35,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.82,
+    "FAMILY": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_63",
+   "legacyId": 63,
+   "role": "DIRECTOR",
+   "name": "Comani Miloni",
+   "grade": "C",
+   "baseRate": 4000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 3,
+    "hair": 15,
+    "outfit": 57,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ACTION": 0.81,
+    "POLITICAL": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_64",
+   "legacyId": 64,
+   "role": "DIRECTOR",
+   "name": "Sina Kadev Akrina",
+   "grade": "C",
+   "baseRate": 500000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 1,
+    "hair": 28,
+    "outfit": 75,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "DRAMA": 0.81,
+    "ROMANCE": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_65",
+   "legacyId": 65,
+   "role": "DIRECTOR",
+   "name": "G. Akakar",
+   "grade": "B",
+   "baseRate": 4000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 22,
+    "outfit": 11,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "COMEDY": 0.93,
+    "ADVENTURE": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_66",
+   "legacyId": 66,
+   "role": "DIRECTOR",
+   "name": "Vash Adala",
+   "grade": "B",
+   "baseRate": 12000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 10,
+    "outfit": 62,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "CRIME": 0.9,
+    "ROMANCE": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_67",
+   "legacyId": 67,
+   "role": "DIRECTOR",
+   "name": "Valan Arasudhararit",
+   "grade": "B",
+   "baseRate": 5000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 12,
+    "outfit": 105,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.93,
+    "ADVENTURE": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_68",
+   "legacyId": 68,
+   "role": "DIRECTOR",
+   "name": "Ayamar Basutani",
+   "grade": "B",
+   "baseRate": 7000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 3,
+    "outfit": 53,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "CRIME": 0.87,
+    "ACTION": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_69",
+   "legacyId": 69,
+   "role": "DIRECTOR",
+   "name": "Kakesha Cakriravi",
+   "grade": "B",
+   "baseRate": 2500000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 11,
+    "outfit": 60,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "CRIME": 0.76,
+    "SPORTS": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_70",
+   "legacyId": 70,
+   "role": "DIRECTOR",
+   "name": "Ranash Ekrika",
+   "grade": "B",
+   "baseRate": 6000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 14,
+    "outfit": 34,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "SPORTS": 0.84,
+    "COMEDY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_71",
+   "legacyId": 71,
+   "role": "DIRECTOR",
+   "name": "Mujanunita Gusha",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 20,
+    "outfit": 5,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "HORROR": 0.83,
+    "ACTION": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_72",
+   "legacyId": 72,
+   "role": "DIRECTOR",
+   "name": "Kajand Gebharani",
+   "grade": "B",
+   "baseRate": 17500000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 36,
+    "outfit": 86,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.93,
+    "MYSTERY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_73",
+   "legacyId": 73,
+   "role": "DIRECTOR",
+   "name": "Moveya Koshasha Itigushaya",
+   "grade": "B",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 11,
+    "outfit": 80,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.94,
+    "FAMILY": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_74",
+   "legacyId": 74,
+   "role": "DIRECTOR",
+   "name": "Kuya Koram",
+   "grade": "C",
+   "baseRate": 700000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 22,
+    "outfit": 99,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "COMEDY": 0.88,
+    "ADVENTURE": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_75",
+   "legacyId": 75,
+   "role": "DIRECTOR",
+   "name": "Kimar Komina",
+   "grade": "C",
+   "baseRate": 2800000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 3,
+    "hair": 7,
+    "outfit": 26,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "CRIME": 0.84,
+    "ROMANCE": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_76",
+   "legacyId": 76,
+   "role": "DIRECTOR",
+   "name": "Vunath Kokara",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 38,
+    "outfit": 1,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "CRIME": 0.93,
+    "ACTION": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_77",
+   "legacyId": 77,
+   "role": "DIRECTOR",
+   "name": "Roya Kalata Kund",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 10,
+    "outfit": 1,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "CRIME": 0.79,
+    "ACTION": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_78",
+   "legacyId": 78,
+   "role": "DIRECTOR",
+   "name": "Vikrikar Mini",
+   "grade": "C",
+   "baseRate": 2000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 34,
+    "outfit": 78,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "SCIFI": 0.81,
+    "MYSTERY": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_79",
+   "legacyId": 79,
+   "role": "DIRECTOR",
+   "name": "Gakabhadev Misuvi",
+   "grade": "A",
+   "baseRate": 60000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 32,
+    "outfit": 118,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.83,
+    "POLITICAL": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_80",
+   "legacyId": 80,
+   "role": "DIRECTOR",
+   "name": "Timata Resha Nanuvi",
+   "grade": "B",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 1,
+    "outfit": 113,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.91,
+    "SCIFI": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_81",
+   "legacyId": 81,
+   "role": "DIRECTOR",
+   "name": "Sidev Notivi",
+   "grade": "B",
+   "baseRate": 40000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 1,
+    "hair": 8,
+    "outfit": 7,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FAMILY": 0.75,
+    "MUSICAL": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_82",
+   "legacyId": 82,
+   "role": "DIRECTOR",
+   "name": "Sovivi Navesha",
+   "grade": "C",
+   "baseRate": 6000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 4,
+    "hair": 6,
+    "outfit": 6,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.93,
+    "POLITICAL": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_83",
+   "legacyId": 83,
+   "role": "DIRECTOR",
+   "name": "Jonukar C. Pakeniya",
+   "grade": "B",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 23,
+    "outfit": 5,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "FANTASY": 0.92,
+    "ADVENTURE": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_84",
+   "legacyId": 84,
+   "role": "DIRECTOR",
+   "name": "Pavesha Sela Piram",
+   "grade": "C",
+   "baseRate": 5000000,
+   "baseRating": 9,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 4,
+    "outfit": 101,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.93,
+    "DRAMA": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_85",
+   "legacyId": 85,
+   "role": "DIRECTOR",
+   "name": "Mira V Riraj",
+   "grade": "B",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 23,
+    "outfit": 91,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.81,
+    "MUSICAL": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_86",
+   "legacyId": 86,
+   "role": "DIRECTOR",
+   "name": "Husha Renihanuna",
+   "grade": "A",
+   "baseRate": 35000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 15,
+    "outfit": 61,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ACTION": 0.86,
+    "MUSICAL": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_87",
+   "legacyId": 87,
+   "role": "DIRECTOR",
+   "name": "Bivi Bivi Sevi",
+   "grade": "A",
+   "baseRate": 50000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 11,
+    "outfit": 58,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.9,
+    "CRIME": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_88",
+   "legacyId": 88,
+   "role": "DIRECTOR",
+   "name": "Manini Vipadana",
+   "grade": "A",
+   "baseRate": 45000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 13,
+    "outfit": 99,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.76,
+    "FAMILY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_89",
+   "legacyId": 89,
+   "role": "DIRECTOR",
+   "name": "Kasuram Sagumar",
+   "grade": "B",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 4,
+    "hair": 5,
+    "outfit": 61,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "COMEDY": 0.89,
+    "HORROR": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_90",
+   "legacyId": 90,
+   "role": "DIRECTOR",
+   "name": "Sagund Kakasha",
+   "grade": "A",
+   "baseRate": 35000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 21,
+    "outfit": 52,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SCIFI": 0.82,
+    "ADVENTURE": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_91",
+   "legacyId": 91,
+   "role": "DIRECTOR",
+   "name": "Soyara Kadev Tariya",
+   "grade": "A",
+   "baseRate": 40000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 21,
+    "outfit": 117,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ACTION": 0.84,
+    "HISTORICAL": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_92",
+   "legacyId": 92,
+   "role": "DIRECTOR",
+   "name": "Gikrit Tosuguya",
+   "grade": "A",
+   "baseRate": 70000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 39,
+    "outfit": 82,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "FAMILY": 0.91,
+    "FANTASY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_93",
+   "legacyId": 93,
+   "role": "DIRECTOR",
+   "name": "Roken Risha",
+   "grade": "B",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 12,
+    "outfit": 31,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.82,
+    "MUSICAL": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_94",
+   "legacyId": 94,
+   "role": "DIRECTOR",
+   "name": "Hiyakar Gaya",
+   "grade": "B",
+   "baseRate": 18000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 1,
+    "outfit": 69,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "SCIFI": 0.76,
+    "FAMILY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_95",
+   "legacyId": 95,
+   "role": "DIRECTOR",
+   "name": "Roraj Akasha",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 1,
+    "hair": 21,
+    "outfit": 26,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.86,
+    "FANTASY": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_96",
+   "legacyId": 96,
+   "role": "DIRECTOR",
+   "name": "Sojanish",
+   "grade": "B",
+   "baseRate": 18000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 2,
+    "outfit": 3,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.82,
+    "ROMANCE": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_97",
+   "legacyId": 97,
+   "role": "DIRECTOR",
+   "name": "K. P. Rilaraj",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 22,
+    "outfit": 73,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.92,
+    "MUSICAL": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_98",
+   "legacyId": 98,
+   "role": "DIRECTOR",
+   "name": "Cishanath Rosha",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 18,
+    "outfit": 101,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.91,
+    "FAMILY": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_99",
+   "legacyId": 99,
+   "role": "DIRECTOR",
+   "name": "Apriraj Raram Kutavi",
+   "grade": "B",
+   "baseRate": 12000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 7,
+    "hair": 17,
+    "outfit": 39,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.79,
+    "ROMANCE": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_100",
+   "legacyId": 100,
+   "role": "DIRECTOR",
+   "name": "Adash Binariyashata",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 5,
+    "outfit": 114,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.87,
+    "SCIFI": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_101",
+   "legacyId": 101,
+   "role": "DIRECTOR",
+   "name": "Yara Vika",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 11,
+    "outfit": 68,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ACTION": 0.94,
+    "FAMILY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_102",
+   "legacyId": 102,
+   "role": "DIRECTOR",
+   "name": "Sihanind Okrika",
+   "grade": "A",
+   "baseRate": 60000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 7,
+    "hair": 34,
+    "outfit": 106,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ACTION": 0.95,
+    "ROMANCE": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_103",
+   "legacyId": 103,
+   "role": "DIRECTOR",
+   "name": "Viya Yukekrita",
+   "grade": "A",
+   "baseRate": 50000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 2,
+    "hair": 15,
+    "outfit": 87,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "DRAMA": 0.89,
+    "FANTASY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_104",
+   "legacyId": 104,
+   "role": "DIRECTOR",
+   "name": "Rukaguni Vinath",
+   "grade": "B",
+   "baseRate": 12000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 31,
+    "outfit": 28,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "DRAMA": 0.77,
+    "CRIME": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_105",
+   "legacyId": 105,
+   "role": "DIRECTOR",
+   "name": "Mila Kiram Alavi",
+   "grade": "B",
+   "baseRate": 18000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 23,
+    "outfit": 118,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "FANTASY": 0.82,
+    "HISTORICAL": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_106",
+   "legacyId": 106,
+   "role": "DIRECTOR",
+   "name": "Sika Ranath Nadhand",
+   "grade": "A",
+   "baseRate": 35000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 36,
+    "outfit": 68,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "SPORTS": 0.84,
+    "ROMANCE": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_107",
+   "legacyId": 107,
+   "role": "DIRECTOR",
+   "name": "Pashaguya Nisuya",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 16,
+    "outfit": 100,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "DRAMA": 0.83,
+    "MUSICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_108",
+   "legacyId": 108,
+   "role": "DIRECTOR",
+   "name": "Kanath Dika",
+   "grade": "A",
+   "baseRate": 30000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 32,
+    "outfit": 31,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "SPORTS": 0.76,
+    "HORROR": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_109",
+   "legacyId": 109,
+   "role": "DIRECTOR",
+   "name": "Akash K. V.",
+   "grade": "A",
+   "baseRate": 35000000,
+   "baseRating": 12,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 18,
+    "outfit": 11,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "FANTASY": 0.83,
+    "DRAMA": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_110",
+   "legacyId": 110,
+   "role": "DIRECTOR",
+   "name": "B. V. Nimevi Radev",
+   "grade": "B",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 4,
+    "hair": 3,
+    "outfit": 106,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.93,
+    "POLITICAL": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_111",
+   "legacyId": 111,
+   "role": "DIRECTOR",
+   "name": "Asamar Giralaka",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 37,
+    "outfit": 103,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.75,
+    "ACTION": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_112",
+   "legacyId": 112,
+   "role": "DIRECTOR",
+   "name": "Joram Rumar",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 2,
+    "hair": 16,
+    "outfit": 116,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "SCIFI": 0.87,
+    "CRIME": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_113",
+   "legacyId": 113,
+   "role": "DIRECTOR",
+   "name": "Pahamat Milaka",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 24,
+    "outfit": 46,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.88,
+    "SCIFI": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_114",
+   "legacyId": 114,
+   "role": "DIRECTOR",
+   "name": "Rumar Kadaka",
+   "grade": "B",
+   "baseRate": 12000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 20,
+    "outfit": 78,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "COMEDY": 0.9,
+    "SPORTS": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_115",
+   "legacyId": 115,
+   "role": "DIRECTOR",
+   "name": "R. S. Nolara",
+   "grade": "B",
+   "baseRate": 15000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 6,
+    "outfit": 66,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.95,
+    "MUSICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "director_116",
+   "legacyId": 116,
+   "role": "DIRECTOR",
+   "name": "Kedev Camirodhakar",
+   "grade": "B",
+   "baseRate": 10000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 36,
+    "outfit": 14,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.81,
+    "FAMILY": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_1",
+   "legacyId": 1,
+   "role": "ACTOR",
+   "name": "Cameprisha",
+   "grade": " A",
+   "baseRate": 500000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 1,
+    "outfit": 70,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "COMEDY": 0.77,
+    "ACTION": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_2",
+   "legacyId": 2,
+   "role": "ACTOR",
+   "name": "Bulodhahana",
+   "grade": " A",
+   "baseRate": 350000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 32,
+    "outfit": 6,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.78,
+    "SCIFI": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_3",
+   "legacyId": 3,
+   "role": "ACTOR",
+   "name": "Verakash",
+   "grade": " A",
+   "baseRate": 180000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 7,
+    "hair": 19,
+    "outfit": 107,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "DRAMA": 0.95,
+    "SPORTS": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_4",
+   "legacyId": 4,
+   "role": "ACTOR",
+   "name": "Norayala",
+   "grade": " A",
+   "baseRate": 150000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 15,
+    "outfit": 9,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "SCIFI": 0.78,
+    "ROMANCE": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_5",
+   "legacyId": 5,
+   "role": "ACTOR",
+   "name": "Potakeshamar",
+   "grade": " A",
+   "baseRate": 700000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 1,
+    "outfit": 67,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "SCIFI": 0.94,
+    "HISTORICAL": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_6",
+   "legacyId": 6,
+   "role": "ACTOR",
+   "name": "Mabhavela",
+   "grade": " A",
+   "baseRate": 1000000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 23,
+    "outfit": 109,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "CRIME": 0.79,
+    "ROMANCE": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_7",
+   "legacyId": 7,
+   "role": "ACTOR",
+   "name": "Roguni",
+   "grade": " A",
+   "baseRate": 200000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 21,
+    "outfit": 81,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.79,
+    "ADVENTURE": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_8",
+   "legacyId": 8,
+   "role": "ACTOR",
+   "name": "Pidev",
+   "grade": " A",
+   "baseRate": 1500000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 1,
+    "outfit": 100,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "DRAMA": 0.83,
+    "POLITICAL": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_9",
+   "legacyId": 9,
+   "role": "ACTOR",
+   "name": "Ametavidev",
+   "grade": " A",
+   "baseRate": 1500000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 4,
+    "hair": 17,
+    "outfit": 57,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.84,
+    "COMEDY": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_10",
+   "legacyId": 10,
+   "role": "ACTOR",
+   "name": "Rinukemar",
+   "grade": " A",
+   "baseRate": 1000000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 37,
+    "outfit": 82,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "FAMILY": 0.9,
+    "ROMANCE": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_11",
+   "legacyId": 11,
+   "role": "ACTOR",
+   "name": "Nund",
+   "grade": " A",
+   "baseRate": 1000000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 39,
+    "outfit": 50,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "COMEDY": 0.8,
+    "SPORTS": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_12",
+   "legacyId": 12,
+   "role": "ACTOR",
+   "name": "Nakar",
+   "grade": " B",
+   "baseRate": 120000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 10,
+    "outfit": 85,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.78,
+    "MUSICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_13",
+   "legacyId": 13,
+   "role": "ACTOR",
+   "name": "Nesha",
+   "grade": " B",
+   "baseRate": 250000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 12,
+    "outfit": 79,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ACTION": 0.89,
+    "FANTASY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_14",
+   "legacyId": 14,
+   "role": "ACTOR",
+   "name": "Gatakridev",
+   "grade": " B",
+   "baseRate": 60000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 2,
+    "hair": 11,
+    "outfit": 10,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "DRAMA": 0.9,
+    "CRIME": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_15",
+   "legacyId": 15,
+   "role": "ACTOR",
+   "name": "Rivi",
+   "grade": " B",
+   "baseRate": 100000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 16,
+    "outfit": 31,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.91,
+    "HORROR": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_16",
+   "legacyId": 16,
+   "role": "ACTOR",
+   "name": "Nutitadamejaya",
+   "grade": " B",
+   "baseRate": 120000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 30,
+    "outfit": 49,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.93,
+    "CRIME": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_17",
+   "legacyId": 17,
+   "role": "ACTOR",
+   "name": "Asukaloprila",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 4,
+    "hair": 14,
+    "outfit": 3,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.8,
+    "ADVENTURE": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_18",
+   "legacyId": 18,
+   "role": "ACTOR",
+   "name": "Nijayamata",
+   "grade": " B",
+   "baseRate": 40000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 9,
+    "outfit": 97,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.93,
+    "ROMANCE": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_19",
+   "legacyId": 19,
+   "role": "ACTOR",
+   "name": "Sutamar",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 1,
+    "outfit": 6,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "HORROR": 0.83,
+    "SCIFI": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_20",
+   "legacyId": 20,
+   "role": "ACTOR",
+   "name": "Melonutisha",
+   "grade": " C",
+   "baseRate": 25000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 12,
+    "outfit": 95,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.83,
+    "POLITICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_21",
+   "legacyId": 21,
+   "role": "ACTOR",
+   "name": "Motanidev",
+   "grade": " C",
+   "baseRate": 20000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 7,
+    "outfit": 106,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.79,
+    "FANTASY": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_22",
+   "legacyId": 22,
+   "role": "ACTOR",
+   "name": "Samit",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 21,
+    "outfit": 26,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.8,
+    "FANTASY": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_23",
+   "legacyId": 23,
+   "role": "ACTOR",
+   "name": "Nutin",
+   "grade": " B",
+   "baseRate": 120000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 14,
+    "outfit": 109,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.79,
+    "ADVENTURE": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_24",
+   "legacyId": 24,
+   "role": "ACTOR",
+   "name": "Vaveyatavit",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 9,
+    "outfit": 67,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "DRAMA": 0.94,
+    "SPORTS": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_25",
+   "legacyId": 25,
+   "role": "ACTOR",
+   "name": "Nevekar",
+   "grade": " C",
+   "baseRate": 7500000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 12,
+    "outfit": 6,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "SCIFI": 0.89,
+    "SPORTS": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_28",
+   "legacyId": 28,
+   "role": "ACTOR",
+   "name": "Kirigudev",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 34,
+    "outfit": 22,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.84,
+    "HORROR": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_30",
+   "legacyId": 30,
+   "role": "ACTOR",
+   "name": "Siprinath",
+   "grade": " B",
+   "baseRate": 50000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 36,
+    "outfit": 110,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "FANTASY": 0.91,
+    "MYSTERY": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_32",
+   "legacyId": 32,
+   "role": "ACTOR",
+   "name": "Sirameyaniramena",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 7,
+    "outfit": 7,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ACTION": 0.87,
+    "MUSICAL": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_33",
+   "legacyId": 33,
+   "role": "ACTOR",
+   "name": "Ramayat",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 25,
+    "outfit": 47,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.8,
+    "MUSICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_34",
+   "legacyId": 34,
+   "role": "ACTOR",
+   "name": "Akasuvekrish",
+   "grade": " B",
+   "baseRate": 50000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 23,
+    "outfit": 12,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.91,
+    "MUSICAL": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_36",
+   "legacyId": 36,
+   "role": "ACTOR",
+   "name": "Naronind",
+   "grade": " B",
+   "baseRate": 40000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 6,
+    "outfit": 48,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.75,
+    "DRAMA": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_38",
+   "legacyId": 38,
+   "role": "ACTOR",
+   "name": "Avedharaj",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 27,
+    "outfit": 25,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HORROR": 0.89,
+    "ROMANCE": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_39",
+   "legacyId": 39,
+   "role": "ACTOR",
+   "name": "Sehasulavimar",
+   "grade": " C",
+   "baseRate": 40000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 13,
+    "outfit": 5,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "FAMILY": 0.82,
+    "CRIME": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_40",
+   "legacyId": 40,
+   "role": "ACTOR",
+   "name": "Sisatash",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 29,
+    "outfit": 27,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "CRIME": 0.91,
+    "MYSTERY": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_41",
+   "legacyId": 41,
+   "role": "ACTOR",
+   "name": "Ashanash",
+   "grade": " B",
+   "baseRate": 120000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 3,
+    "outfit": 23,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HORROR": 0.85,
+    "HISTORICAL": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_42",
+   "legacyId": 42,
+   "role": "ACTOR",
+   "name": "Abhanarind",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 16,
+    "outfit": 8,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "HORROR": 0.9,
+    "ADVENTURE": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_43",
+   "legacyId": 43,
+   "role": "ACTOR",
+   "name": "Vulameyavikeyaka",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 14,
+    "outfit": 114,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.94,
+    "ADVENTURE": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_45",
+   "legacyId": 45,
+   "role": "ACTOR",
+   "name": "Baminiprimar",
+   "grade": " C",
+   "baseRate": 20000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 15,
+    "outfit": 58,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "CRIME": 0.92,
+    "DRAMA": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_46",
+   "legacyId": 46,
+   "role": "ACTOR",
+   "name": "Jonanavikavi",
+   "grade": " C",
+   "baseRate": 40000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 14,
+    "outfit": 15,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "CRIME": 0.79,
+    "DRAMA": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_47",
+   "legacyId": 47,
+   "role": "ACTOR",
+   "name": "Velosh",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 13,
+    "outfit": 103,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SPORTS": 0.85,
+    "SCIFI": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_48",
+   "legacyId": 48,
+   "role": "ACTOR",
+   "name": "Sasaprilakar",
+   "grade": " B",
+   "baseRate": 100000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 30,
+    "outfit": 39,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "FAMILY": 0.84,
+    "SCIFI": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_49",
+   "legacyId": 49,
+   "role": "ACTOR",
+   "name": "Sikrijata",
+   "grade": " B",
+   "baseRate": 40000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 32,
+    "outfit": 39,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "DRAMA": 0.82,
+    "SCIFI": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_50",
+   "legacyId": 50,
+   "role": "ACTOR",
+   "name": "Raroyapaka",
+   "grade": " B",
+   "baseRate": 150000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 23,
+    "outfit": 87,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.91,
+    "ADVENTURE": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_51",
+   "legacyId": 51,
+   "role": "ACTOR",
+   "name": "Rojakakenath",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 16,
+    "outfit": 39,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.8,
+    "HORROR": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_52",
+   "legacyId": 52,
+   "role": "ACTOR",
+   "name": "Rirodhaloram",
+   "grade": " A",
+   "baseRate": 1000000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 8,
+    "outfit": 55,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "COMEDY": 0.87,
+    "MUSICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_56",
+   "legacyId": 56,
+   "role": "ACTOR",
+   "name": "Sika",
+   "grade": " A",
+   "baseRate": 300000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 36,
+    "outfit": 29,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FAMILY": 0.87,
+    "CRIME": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_57",
+   "legacyId": 57,
+   "role": "ACTOR",
+   "name": "Aharaj",
+   "grade": " A",
+   "baseRate": 800000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 6,
+    "hair": 38,
+    "outfit": 83,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.89,
+    "CRIME": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_58",
+   "legacyId": 58,
+   "role": "ACTOR",
+   "name": "Vobhan",
+   "grade": " B",
+   "baseRate": 1500000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 2,
+    "hair": 15,
+    "outfit": 118,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.91,
+    "SCIFI": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_59",
+   "legacyId": 59,
+   "role": "ACTOR",
+   "name": "Kanakriken",
+   "grade": " B",
+   "baseRate": 500000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 35,
+    "outfit": 4,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.87,
+    "POLITICAL": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_60",
+   "legacyId": 60,
+   "role": "ACTOR",
+   "name": "Kiyala",
+   "grade": " B",
+   "baseRate": 180000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 33,
+    "outfit": 29,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "CRIME": 0.87,
+    "SCIFI": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_64",
+   "legacyId": 64,
+   "role": "ACTOR",
+   "name": "Dishavet",
+   "grade": " B",
+   "baseRate": 350000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 26,
+    "outfit": 66,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "DRAMA": 0.84,
+    "SCIFI": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_65",
+   "legacyId": 65,
+   "role": "ACTOR",
+   "name": "Samina",
+   "grade": " B",
+   "baseRate": 100000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 37,
+    "outfit": 53,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SCIFI": 0.92,
+    "HORROR": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_66",
+   "legacyId": 66,
+   "role": "ACTOR",
+   "name": "Daridhasamar",
+   "grade": " B",
+   "baseRate": 100000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 15,
+    "outfit": 47,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.86,
+    "HORROR": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_67",
+   "legacyId": 67,
+   "role": "ACTOR",
+   "name": "Cashakrikar",
+   "grade": " A",
+   "baseRate": 180000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 21,
+    "outfit": 67,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "FANTASY": 0.92,
+    "ROMANCE": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_68",
+   "legacyId": 68,
+   "role": "ACTOR",
+   "name": "Vukakar",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 31,
+    "outfit": 30,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "FANTASY": 0.94,
+    "HORROR": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_69",
+   "legacyId": 69,
+   "role": "ACTOR",
+   "name": "Vinasasuniguta",
+   "grade": " A",
+   "baseRate": 300000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 6,
+    "outfit": 54,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.82,
+    "CRIME": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_70",
+   "legacyId": 70,
+   "role": "ACTOR",
+   "name": "Neritarirodaraj",
+   "grade": " B",
+   "baseRate": 100000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 7,
+    "hair": 19,
+    "outfit": 27,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.76,
+    "SPORTS": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_71",
+   "legacyId": 71,
+   "role": "ACTOR",
+   "name": "Volahadev",
+   "grade": " B",
+   "baseRate": 70000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 2,
+    "outfit": 102,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.8,
+    "DRAMA": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_72",
+   "legacyId": 72,
+   "role": "ACTOR",
+   "name": "Viyanumegukaka",
+   "grade": " A",
+   "baseRate": 250000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 28,
+    "outfit": 5,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.89,
+    "DRAMA": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_73",
+   "legacyId": 73,
+   "role": "ACTOR",
+   "name": "Batadhaveratapand",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 4,
+    "outfit": 95,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.83,
+    "SPORTS": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_74",
+   "legacyId": 74,
+   "role": "ACTOR",
+   "name": "Satiraj",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 37,
+    "outfit": 79,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.79,
+    "COMEDY": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_76",
+   "legacyId": 76,
+   "role": "ACTOR",
+   "name": "Vubhakekar",
+   "grade": " B",
+   "baseRate": 50000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 7,
+    "outfit": 38,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.93,
+    "POLITICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_77",
+   "legacyId": 77,
+   "role": "ACTOR",
+   "name": "Tipakrika",
+   "grade": " B",
+   "baseRate": 120000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 33,
+    "outfit": 18,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ACTION": 0.91,
+    "ROMANCE": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_80",
+   "legacyId": 80,
+   "role": "ACTOR",
+   "name": "Saridev",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 1,
+    "hair": 5,
+    "outfit": 89,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.89,
+    "SPORTS": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_81",
+   "legacyId": 81,
+   "role": "ACTOR",
+   "name": "Kiprimera",
+   "grade": " B",
+   "baseRate": 40000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 2,
+    "outfit": 18,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "HORROR": 0.88,
+    "FAMILY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_82",
+   "legacyId": 82,
+   "role": "ACTOR",
+   "name": "Nanamenujakena",
+   "grade": " C",
+   "baseRate": 20000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 36,
+    "outfit": 104,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.8,
+    "CRIME": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_83",
+   "legacyId": 83,
+   "role": "ACTOR",
+   "name": "Alaniravisuvilaka",
+   "grade": " C",
+   "baseRate": 30000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 30,
+    "outfit": 10,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.91,
+    "MYSTERY": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_84",
+   "legacyId": 84,
+   "role": "ACTOR",
+   "name": "Silohapatidajanula",
+   "grade": " B",
+   "baseRate": 150000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 9,
+    "outfit": 53,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "CRIME": 0.9,
+    "HISTORICAL": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_85",
+   "legacyId": 85,
+   "role": "ACTOR",
+   "name": "Sihatind",
+   "grade": " C",
+   "baseRate": 35000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 30,
+    "outfit": 24,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "COMEDY": 0.83,
+    "FAMILY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_86",
+   "legacyId": 86,
+   "role": "ACTOR",
+   "name": "Kusatanabhakar",
+   "grade": " B",
+   "baseRate": 40000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 34,
+    "outfit": 107,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.8,
+    "MYSTERY": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_88",
+   "legacyId": 88,
+   "role": "ACTOR",
+   "name": "Pasuguyanihakrila",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 20,
+    "outfit": 18,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.86,
+    "HORROR": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_90",
+   "legacyId": 90,
+   "role": "ACTOR",
+   "name": "Satitilaya",
+   "grade": " B",
+   "baseRate": 70000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 0,
+    "outfit": 94,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.88,
+    "SCIFI": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_91",
+   "legacyId": 91,
+   "role": "ACTOR",
+   "name": "Sidadarodasurat",
+   "grade": " C",
+   "baseRate": 25000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 24,
+    "outfit": 11,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.9,
+    "COMEDY": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_92",
+   "legacyId": 92,
+   "role": "ACTOR",
+   "name": "Simar",
+   "grade": " B",
+   "baseRate": 40000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 12,
+    "outfit": 32,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "FANTASY": 0.8,
+    "SCIFI": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_93",
+   "legacyId": 93,
+   "role": "ACTOR",
+   "name": "Piyagudaroya",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 7,
+    "hair": 22,
+    "outfit": 12,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.78,
+    "SPORTS": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_94",
+   "legacyId": 94,
+   "role": "ACTOR",
+   "name": "Sodapadhamar",
+   "grade": " C",
+   "baseRate": 20000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 6,
+    "hair": 39,
+    "outfit": 10,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.93,
+    "SCIFI": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_95",
+   "legacyId": 95,
+   "role": "ACTOR",
+   "name": "Tinisharam",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 3,
+    "outfit": 32,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "CRIME": 0.92,
+    "DRAMA": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_96",
+   "legacyId": 96,
+   "role": "ACTOR",
+   "name": "Rasaritiya",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 37,
+    "outfit": 68,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "SCIFI": 0.86,
+    "ADVENTURE": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_103",
+   "legacyId": 103,
+   "role": "ACTOR",
+   "name": "Sihadadhakrikar",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 7,
+    "hair": 37,
+    "outfit": 5,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ACTION": 0.82,
+    "CRIME": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_105",
+   "legacyId": 105,
+   "role": "ACTOR",
+   "name": "Ruyaprimanuni",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 10,
+    "outfit": 117,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SPORTS": 0.94,
+    "CRIME": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_106",
+   "legacyId": 106,
+   "role": "ACTOR",
+   "name": "Yimin",
+   "grade": " A",
+   "baseRate": 1000000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 38,
+    "outfit": 73,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.93,
+    "POLITICAL": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_107",
+   "legacyId": 107,
+   "role": "ACTOR",
+   "name": "Rusutiviram",
+   "grade": " A",
+   "baseRate": 300000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 28,
+    "outfit": 119,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.77,
+    "HISTORICAL": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_108",
+   "legacyId": 108,
+   "role": "ACTOR",
+   "name": "Sahapagupadhand",
+   "grade": " B",
+   "baseRate": 350000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 39,
+    "outfit": 62,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "FANTASY": 0.93,
+    "POLITICAL": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_109",
+   "legacyId": 109,
+   "role": "ACTOR",
+   "name": "Fesuvirishan",
+   "grade": " B",
+   "baseRate": 70000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 13,
+    "outfit": 10,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "FAMILY": 0.81,
+    "COMEDY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_110",
+   "legacyId": 110,
+   "role": "ACTOR",
+   "name": "Pesunupanadhaprirond",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 34,
+    "outfit": 39,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.93,
+    "FANTASY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_111",
+   "legacyId": 111,
+   "role": "ACTOR",
+   "name": "Sakrikar",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 2,
+    "hair": 2,
+    "outfit": 54,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.82,
+    "FANTASY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actor_112",
+   "legacyId": 112,
+   "role": "ACTOR",
+   "name": "Tupriprimar",
+   "grade": " C",
+   "baseRate": 40000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 16,
+    "outfit": 102,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "SPORTS": 0.95,
+    "FAMILY": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_1",
+   "legacyId": 1,
+   "role": "ACTRESS",
+   "name": "Sakenasha",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 4,
+    "outfit": 10,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "COMEDY": 0.9,
+    "HORROR": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_2",
+   "legacyId": 2,
+   "role": "ACTRESS",
+   "name": "Kokar Akrinath",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 12,
+    "outfit": 17,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.94,
+    "HORROR": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_3",
+   "legacyId": 3,
+   "role": "ACTRESS",
+   "name": "Rimar Piraj Sidev",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 1,
+    "hair": 20,
+    "outfit": 76,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.88,
+    "HISTORICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_4",
+   "legacyId": 4,
+   "role": "ACTRESS",
+   "name": "Akrimira Sinath",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 31,
+    "outfit": 29,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "DRAMA": 0.91,
+    "MUSICAL": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_5",
+   "legacyId": 5,
+   "role": "ACTRESS",
+   "name": "Tosadev Bisha",
+   "grade": " B",
+   "baseRate": 35000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 31,
+    "outfit": 0,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "HORROR": 0.92,
+    "POLITICAL": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_6",
+   "legacyId": 6,
+   "role": "ACTRESS",
+   "name": "Tivina Kanurikar",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 39,
+    "outfit": 111,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.92,
+    "CRIME": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_7",
+   "legacyId": 7,
+   "role": "ACTRESS",
+   "name": "Soya Sitin",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 26,
+    "outfit": 5,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ACTION": 0.77,
+    "FANTASY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_8",
+   "legacyId": 8,
+   "role": "ACTRESS",
+   "name": "Nokasaka",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 12,
+    "outfit": 0,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "HORROR": 0.76,
+    "HISTORICAL": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_9",
+   "legacyId": 9,
+   "role": "ACTRESS",
+   "name": "Nasuta Momar",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 1,
+    "outfit": 21,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.93,
+    "POLITICAL": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_10",
+   "legacyId": 10,
+   "role": "ACTRESS",
+   "name": "Sevi Hakrin",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 4,
+    "hair": 9,
+    "outfit": 94,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "SCIFI": 0.76,
+    "COMEDY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_11",
+   "legacyId": 11,
+   "role": "ACTRESS",
+   "name": "Aritaya",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 35,
+    "outfit": 39,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "COMEDY": 0.93,
+    "MYSTERY": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_12",
+   "legacyId": 12,
+   "role": "ACTRESS",
+   "name": "Sikerola",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 34,
+    "outfit": 39,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "COMEDY": 0.88,
+    "POLITICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_13",
+   "legacyId": 13,
+   "role": "ACTRESS",
+   "name": "Irina Dosh",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 10,
+    "outfit": 69,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "CRIME": 0.86,
+    "ADVENTURE": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_14",
+   "legacyId": 14,
+   "role": "ACTRESS",
+   "name": "Mugumar Todand",
+   "grade": " A",
+   "baseRate": 40000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 9,
+    "outfit": 11,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HORROR": 0.84,
+    "SPORTS": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_15",
+   "legacyId": 15,
+   "role": "ACTRESS",
+   "name": "Hasata Mayani",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 3,
+    "outfit": 66,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.94,
+    "POLITICAL": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_16",
+   "legacyId": 16,
+   "role": "ACTRESS",
+   "name": "Sokala",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 6,
+    "outfit": 28,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.89,
+    "HORROR": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_17",
+   "legacyId": 17,
+   "role": "ACTRESS",
+   "name": "Reka Vetara",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 16,
+    "outfit": 32,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "SPORTS": 0.77,
+    "COMEDY": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_18",
+   "legacyId": 18,
+   "role": "ACTRESS",
+   "name": "Lopaka Teyameni",
+   "grade": " C",
+   "baseRate": 12000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 4,
+    "outfit": 54,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.83,
+    "SCIFI": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_19",
+   "legacyId": 19,
+   "role": "ACTRESS",
+   "name": "Nebhavi Araram",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 34,
+    "outfit": 73,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.8,
+    "FANTASY": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_20",
+   "legacyId": 20,
+   "role": "ACTRESS",
+   "name": "Egula Rusha",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 10,
+    "outfit": 68,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "FAMILY": 0.87,
+    "COMEDY": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_21",
+   "legacyId": 21,
+   "role": "ACTRESS",
+   "name": "Kunath Sinath",
+   "grade": " B",
+   "baseRate": 35000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 22,
+    "outfit": 89,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.88,
+    "SPORTS": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_22",
+   "legacyId": 22,
+   "role": "ACTRESS",
+   "name": "Anuloya Pakanuridamet",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 6,
+    "hair": 12,
+    "outfit": 8,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.84,
+    "CRIME": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_23",
+   "legacyId": 23,
+   "role": "ACTRESS",
+   "name": "Hinath Pedev",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 3,
+    "hair": 10,
+    "outfit": 14,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ACTION": 0.84,
+    "ADVENTURE": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_24",
+   "legacyId": 24,
+   "role": "ACTRESS",
+   "name": "Nuya Notimar",
+   "grade": " B",
+   "baseRate": 12000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 7,
+    "outfit": 40,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.86,
+    "DRAMA": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_25",
+   "legacyId": 25,
+   "role": "ACTRESS",
+   "name": "Somivenila Rulasaveram",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 3,
+    "hair": 2,
+    "outfit": 50,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ACTION": 0.93,
+    "HISTORICAL": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_26",
+   "legacyId": 26,
+   "role": "ACTRESS",
+   "name": "Puram Roram",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 4,
+    "hair": 1,
+    "outfit": 101,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "FANTASY": 0.84,
+    "MUSICAL": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_27",
+   "legacyId": 27,
+   "role": "ACTRESS",
+   "name": "Pisha Hana",
+   "grade": " B",
+   "baseRate": 35000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 8,
+    "outfit": 55,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SPORTS": 0.95,
+    "CRIME": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_28",
+   "legacyId": 28,
+   "role": "ACTRESS",
+   "name": "Rumaka Mekrita",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 34,
+    "outfit": 36,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "CRIME": 0.76,
+    "HORROR": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_29",
+   "legacyId": 29,
+   "role": "ACTRESS",
+   "name": "Maguram Perapavi",
+   "grade": " C",
+   "baseRate": 12000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 25,
+    "outfit": 38,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "ACTION": 0.85,
+    "MUSICAL": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_30",
+   "legacyId": 30,
+   "role": "ACTRESS",
+   "name": "Najaguka Tinath",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 6,
+    "outfit": 114,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "DRAMA": 0.76,
+    "MYSTERY": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_31",
+   "legacyId": 31,
+   "role": "ACTRESS",
+   "name": "Ranaka Kapaka",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 11,
+    "outfit": 111,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.79,
+    "DRAMA": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_32",
+   "legacyId": 32,
+   "role": "ACTRESS",
+   "name": "Sesha Podhaya",
+   "grade": " A",
+   "baseRate": 60000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 25,
+    "outfit": 113,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "CRIME": 0.89,
+    "HISTORICAL": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_33",
+   "legacyId": 33,
+   "role": "ACTRESS",
+   "name": "Kasha Asavi",
+   "grade": " A",
+   "baseRate": 70000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 33,
+    "outfit": 71,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "CRIME": 0.77,
+    "FANTASY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_34",
+   "legacyId": 34,
+   "role": "ACTRESS",
+   "name": "Ahana Ekriprit",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 3,
+    "hair": 11,
+    "outfit": 0,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FAMILY": 0.76,
+    "MUSICAL": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_35",
+   "legacyId": 35,
+   "role": "ACTRESS",
+   "name": "Cisununa Tishana",
+   "grade": " C",
+   "baseRate": 12000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 39,
+    "outfit": 113,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.81,
+    "POLITICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_36",
+   "legacyId": 36,
+   "role": "ACTRESS",
+   "name": "Amiprini Bimesharam",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 14,
+    "outfit": 99,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "DRAMA": 0.87,
+    "FANTASY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_37",
+   "legacyId": 37,
+   "role": "ACTRESS",
+   "name": "Rulota Garaj",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 25,
+    "outfit": 49,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "SCIFI": 0.8,
+    "FANTASY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_38",
+   "legacyId": 38,
+   "role": "ACTRESS",
+   "name": "Mula Aramar",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 20,
+    "outfit": 110,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "FANTASY": 0.95,
+    "FAMILY": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_39",
+   "legacyId": 39,
+   "role": "ACTRESS",
+   "name": "Pijakara Abharam Madev",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 4,
+    "hair": 33,
+    "outfit": 18,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "COMEDY": 0.81,
+    "HORROR": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_40",
+   "legacyId": 40,
+   "role": "ACTRESS",
+   "name": "Anaka Bilan",
+   "grade": " A",
+   "baseRate": 150000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 33,
+    "outfit": 2,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "FAMILY": 0.89,
+    "FANTASY": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_41",
+   "legacyId": 41,
+   "role": "ACTRESS",
+   "name": "Mahalovi Canumaraj",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 12,
+    "outfit": 112,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FANTASY": 0.85,
+    "ACTION": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_42",
+   "legacyId": 42,
+   "role": "ACTRESS",
+   "name": "Suram Ceraj",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 5,
+    "outfit": 24,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "COMEDY": 0.9,
+    "HORROR": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_43",
+   "legacyId": 43,
+   "role": "ACTRESS",
+   "name": "Vevemani Civikera",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 11,
+    "outfit": 83,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "CRIME": 0.85,
+    "ACTION": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_44",
+   "legacyId": 44,
+   "role": "ACTRESS",
+   "name": "Ayana Gemit",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 19,
+    "outfit": 36,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.76,
+    "DRAMA": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_45",
+   "legacyId": 45,
+   "role": "ACTRESS",
+   "name": "Apara Rasha Heraya",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 16,
+    "outfit": 46,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.87,
+    "FANTASY": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_46",
+   "legacyId": 46,
+   "role": "ACTRESS",
+   "name": "Sidhanala Manath",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 1,
+    "hair": 31,
+    "outfit": 2,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "FANTASY": 0.95,
+    "SCIFI": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_47",
+   "legacyId": 47,
+   "role": "ACTRESS",
+   "name": "Beraradhata Bara",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 33,
+    "outfit": 27,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.79,
+    "ADVENTURE": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_48",
+   "legacyId": 48,
+   "role": "ACTRESS",
+   "name": "Renaka Vekar",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 3,
+    "hair": 38,
+    "outfit": 61,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "CRIME": 0.88,
+    "MUSICAL": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_49",
+   "legacyId": 49,
+   "role": "ACTRESS",
+   "name": "Apriya Pekaram",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 27,
+    "outfit": 110,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "COMEDY": 0.76,
+    "POLITICAL": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_50",
+   "legacyId": 50,
+   "role": "ACTRESS",
+   "name": "Viravetila Sayarasayat",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 31,
+    "outfit": 107,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "CRIME": 0.8,
+    "ROMANCE": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_51",
+   "legacyId": 51,
+   "role": "ACTRESS",
+   "name": "Dirosana Pukarana",
+   "grade": " A",
+   "baseRate": 200000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 2,
+    "hair": 7,
+    "outfit": 73,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "COMEDY": 0.78,
+    "DRAMA": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_52",
+   "legacyId": 52,
+   "role": "ACTRESS",
+   "name": "Kamela Sayat",
+   "grade": " A",
+   "baseRate": 80000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 7,
+    "outfit": 74,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.87,
+    "POLITICAL": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_53",
+   "legacyId": 53,
+   "role": "ACTRESS",
+   "name": "Kubhaya Sashadev",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 25,
+    "outfit": 33,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "DRAMA": 0.81,
+    "ACTION": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_54",
+   "legacyId": 54,
+   "role": "ACTRESS",
+   "name": "Nuni Sapaman",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 15,
+    "outfit": 21,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "FAMILY": 0.79,
+    "MUSICAL": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_55",
+   "legacyId": 55,
+   "role": "ACTRESS",
+   "name": "Fehata Analakar",
+   "grade": " B",
+   "baseRate": 12000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 10,
+    "outfit": 105,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "FAMILY": 0.88,
+    "ROMANCE": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_56",
+   "legacyId": 56,
+   "role": "ACTRESS",
+   "name": "Diveni Hagurivi",
+   "grade": " C",
+   "baseRate": 12000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 13,
+    "outfit": 71,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.83,
+    "ROMANCE": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_57",
+   "legacyId": 57,
+   "role": "ACTRESS",
+   "name": "Kumani Kinimeraj",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 2,
+    "hair": 35,
+    "outfit": 3,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "CRIME": 0.93,
+    "SCIFI": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_58",
+   "legacyId": 58,
+   "role": "ACTRESS",
+   "name": "Samena Kiprish",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 17,
+    "outfit": 20,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "HORROR": 0.8,
+    "FANTASY": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_59",
+   "legacyId": 59,
+   "role": "ACTRESS",
+   "name": "Monini Bona",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 4,
+    "hair": 4,
+    "outfit": 99,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "SCIFI": 0.87,
+    "COMEDY": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_60",
+   "legacyId": 60,
+   "role": "ACTRESS",
+   "name": "Doka Para",
+   "grade": " B",
+   "baseRate": 50000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 8,
+    "outfit": 13,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.85,
+    "HISTORICAL": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_61",
+   "legacyId": 61,
+   "role": "ACTRESS",
+   "name": "Jiveka Kibhat",
+   "grade": " A",
+   "baseRate": 60000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 2,
+    "hair": 24,
+    "outfit": 5,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.82,
+    "POLITICAL": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_62",
+   "legacyId": 62,
+   "role": "ACTRESS",
+   "name": "Megusaya Menind",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 39,
+    "outfit": 104,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "COMEDY": 0.92,
+    "MUSICAL": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_63",
+   "legacyId": 63,
+   "role": "ACTRESS",
+   "name": "Tenala Dasha",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 8,
+    "outfit": 87,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.92,
+    "SPORTS": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_64",
+   "legacyId": 64,
+   "role": "ACTRESS",
+   "name": "Samina Sinath",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 6,
+    "hair": 20,
+    "outfit": 52,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.8,
+    "FANTASY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_65",
+   "legacyId": 65,
+   "role": "ACTRESS",
+   "name": "Anini Rasadabhat",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 1,
+    "hair": 30,
+    "outfit": 53,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SCIFI": 0.88,
+    "SPORTS": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_66",
+   "legacyId": 66,
+   "role": "ACTRESS",
+   "name": "Kotata Pivivekelokar",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 3,
+    "hair": 32,
+    "outfit": 21,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HORROR": 0.8,
+    "HISTORICAL": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "actress_67",
+   "legacyId": 67,
+   "role": "ACTRESS",
+   "name": "Aninirisha Lativi",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 4,
+    "hair": 28,
+    "outfit": 6,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.77,
+    "SPORTS": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_2",
+   "legacyId": 2,
+   "role": "WRITER",
+   "name": "Kivi Viparaj",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 35,
+    "outfit": 7,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FANTASY": 0.9,
+    "CRIME": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_3",
+   "legacyId": 3,
+   "role": "WRITER",
+   "name": "Visayadhan Vira",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 5,
+    "outfit": 8,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "HORROR": 0.93,
+    "FANTASY": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_4",
+   "legacyId": 4,
+   "role": "WRITER",
+   "name": "Bend Risha",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 15,
+    "outfit": 5,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "HORROR": 0.84,
+    "MYSTERY": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_6",
+   "legacyId": 6,
+   "role": "WRITER",
+   "name": "Asund Ripara",
+   "grade": " A",
+   "baseRate": 250000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 17,
+    "outfit": 76,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "DRAMA": 0.78,
+    "CRIME": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_7",
+   "legacyId": 7,
+   "role": "WRITER",
+   "name": "Tilanash Sobhamar",
+   "grade": " A",
+   "baseRate": 800000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 28,
+    "outfit": 48,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "FAMILY": 0.89,
+    "SPORTS": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_11",
+   "legacyId": 11,
+   "role": "WRITER",
+   "name": "Alokar Seyamar",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 21,
+    "outfit": 35,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "SPORTS": 0.91,
+    "HORROR": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_13",
+   "legacyId": 13,
+   "role": "WRITER",
+   "name": "Gata Miyat",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 38,
+    "outfit": 105,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ACTION": 0.86,
+    "DRAMA": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_16",
+   "legacyId": 16,
+   "role": "WRITER",
+   "name": "Redev Gukar Vesha",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 31,
+    "outfit": 1,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.88,
+    "SPORTS": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_20",
+   "legacyId": 20,
+   "role": "WRITER",
+   "name": "Kakelala Sesha",
+   "grade": " A",
+   "baseRate": 300000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 4,
+    "hair": 0,
+    "outfit": 13,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "SPORTS": 0.83,
+    "SCIFI": 0.8
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_21",
+   "legacyId": 21,
+   "role": "WRITER",
+   "name": "Sosumar Ajamarina",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 10,
+    "outfit": 60,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "FANTASY": 0.85,
+    "FAMILY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_23",
+   "legacyId": 23,
+   "role": "WRITER",
+   "name": "Tamikar Boshanath",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 12,
+    "outfit": 56,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "FAMILY": 0.82,
+    "MUSICAL": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_24",
+   "legacyId": 24,
+   "role": "WRITER",
+   "name": "Koridhaka Cekenula",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 2,
+    "hair": 34,
+    "outfit": 59,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.79,
+    "COMEDY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_25",
+   "legacyId": 25,
+   "role": "WRITER",
+   "name": "Pona Javirikar",
+   "grade": " B",
+   "baseRate": 150000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 7,
+    "outfit": 64,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "FANTASY": 0.88,
+    "SPORTS": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_26",
+   "legacyId": 26,
+   "role": "WRITER",
+   "name": "Pevi Kilana Masha",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 2,
+    "hair": 38,
+    "outfit": 5,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "FANTASY": 0.85,
+    "MUSICAL": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_30",
+   "legacyId": 30,
+   "role": "WRITER",
+   "name": "V. Vasasuyaka Pudev",
+   "grade": " A",
+   "baseRate": 200000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 10,
+    "outfit": 87,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "DRAMA": 0.89,
+    "CRIME": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_31",
+   "legacyId": 31,
+   "role": "WRITER",
+   "name": "Bavira Sila Mamar",
+   "grade": " A",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 32,
+    "outfit": 44,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.87,
+    "FAMILY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_34",
+   "legacyId": 34,
+   "role": "WRITER",
+   "name": "K. S. Rikanaya (anupan",
+   "grade": " B",
+   "baseRate": 150000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 3,
+    "outfit": 34,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.82,
+    "DRAMA": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_35",
+   "legacyId": 35,
+   "role": "WRITER",
+   "name": "Huveraj Seharaj",
+   "grade": " B",
+   "baseRate": 150000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 4,
+    "outfit": 77,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.94,
+    "SPORTS": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_36",
+   "legacyId": 36,
+   "role": "WRITER",
+   "name": "Manilajana Genini",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 17,
+    "outfit": 49,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.86,
+    "FAMILY": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_37",
+   "legacyId": 37,
+   "role": "WRITER",
+   "name": "Gesharakrind",
+   "grade": " C",
+   "baseRate": 20000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 2,
+    "hair": 15,
+    "outfit": 31,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "CRIME": 0.88,
+    "ROMANCE": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_38",
+   "legacyId": 38,
+   "role": "WRITER",
+   "name": "Kand Jerakrivina",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 6,
+    "hair": 12,
+    "outfit": 21,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.8,
+    "ACTION": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_39",
+   "legacyId": 39,
+   "role": "WRITER",
+   "name": "Satala Jomepaviguni",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 16,
+    "outfit": 72,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "SCIFI": 0.91,
+    "ACTION": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_40",
+   "legacyId": 40,
+   "role": "WRITER",
+   "name": "Podev Kiyand",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 20,
+    "outfit": 93,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "SCIFI": 0.94,
+    "ACTION": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_41",
+   "legacyId": 41,
+   "role": "WRITER",
+   "name": "Sind Kivini",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 11,
+    "outfit": 63,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "FAMILY": 0.94,
+    "ADVENTURE": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_44",
+   "legacyId": 44,
+   "role": "WRITER",
+   "name": "Dusha Kikana",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 28,
+    "outfit": 36,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.75,
+    "ADVENTURE": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_46",
+   "legacyId": 46,
+   "role": "WRITER",
+   "name": "Ruka Kadev Kisha",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 14,
+    "outfit": 114,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.88,
+    "FAMILY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_48",
+   "legacyId": 48,
+   "role": "WRITER",
+   "name": "Rinuta Kumimaya Kash",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 6,
+    "hair": 1,
+    "outfit": 17,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "FAMILY": 0.75,
+    "HISTORICAL": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_49",
+   "legacyId": 49,
+   "role": "WRITER",
+   "name": "Vimamiram Meni",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 28,
+    "outfit": 15,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "HORROR": 0.92,
+    "FAMILY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_50",
+   "legacyId": 50,
+   "role": "WRITER",
+   "name": "Citimivi Moyana",
+   "grade": " A",
+   "baseRate": 80000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 36,
+    "outfit": 31,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ACTION": 0.89,
+    "HISTORICAL": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_51",
+   "legacyId": 51,
+   "role": "WRITER",
+   "name": "Sivikar Nuta",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 23,
+    "outfit": 7,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.79,
+    "CRIME": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_52",
+   "legacyId": 52,
+   "role": "WRITER",
+   "name": "Pidhabhan Nasut",
+   "grade": " A",
+   "baseRate": 500000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 2,
+    "hair": 36,
+    "outfit": 26,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.88,
+    "ACTION": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_53",
+   "legacyId": 53,
+   "role": "WRITER",
+   "name": "Vabhaya Pekrimar",
+   "grade": " B",
+   "baseRate": 100000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 17,
+    "outfit": 33,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "CRIME": 0.94,
+    "FAMILY": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_54",
+   "legacyId": 54,
+   "role": "WRITER",
+   "name": "Pilalon",
+   "grade": " B",
+   "baseRate": 80000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 9,
+    "outfit": 27,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.81,
+    "ROMANCE": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_55",
+   "legacyId": 55,
+   "role": "WRITER",
+   "name": "Mina V Rajamet",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 18,
+    "outfit": 5,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "HORROR": 0.86,
+    "POLITICAL": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_56",
+   "legacyId": 56,
+   "role": "WRITER",
+   "name": "Mula Rugun",
+   "grade": " A",
+   "baseRate": 200000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 37,
+    "outfit": 119,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "CRIME": 0.93,
+    "FANTASY": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_57",
+   "legacyId": 57,
+   "role": "WRITER",
+   "name": "Ramar Rejadev",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 37,
+    "outfit": 26,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "SCIFI": 0.76,
+    "MYSTERY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_59",
+   "legacyId": 59,
+   "role": "WRITER",
+   "name": "Sikadhat K Ceshasha",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 15,
+    "outfit": 15,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SPORTS": 0.8,
+    "SCIFI": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_60",
+   "legacyId": 60,
+   "role": "WRITER",
+   "name": "Salat Kirini",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 6,
+    "hair": 6,
+    "outfit": 58,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.8,
+    "MYSTERY": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_61",
+   "legacyId": 61,
+   "role": "WRITER",
+   "name": "Ritarashasha Serolat",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 36,
+    "outfit": 41,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "FAMILY": 0.93,
+    "CRIME": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_62",
+   "legacyId": 62,
+   "role": "WRITER",
+   "name": "Bajamara Semevi",
+   "grade": " A",
+   "baseRate": 350000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 5,
+    "hair": 5,
+    "outfit": 41,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "ACTION": 0.84,
+    "HORROR": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_63",
+   "legacyId": 63,
+   "role": "WRITER",
+   "name": "Sitat Abhani",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 14,
+    "outfit": 111,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ACTION": 0.83,
+    "FAMILY": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_65",
+   "legacyId": 65,
+   "role": "WRITER",
+   "name": "Vusha Sedev",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 2,
+    "hair": 1,
+    "outfit": 68,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "CRIME": 0.94,
+    "SPORTS": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_66",
+   "legacyId": 66,
+   "role": "WRITER",
+   "name": "Saraj",
+   "grade": " A",
+   "baseRate": 800000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 6,
+    "hair": 13,
+    "outfit": 84,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.91,
+    "ACTION": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_68",
+   "legacyId": 68,
+   "role": "WRITER",
+   "name": "Gashadev Tayashani",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 26,
+    "outfit": 112,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.94,
+    "HISTORICAL": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_69",
+   "legacyId": 69,
+   "role": "WRITER",
+   "name": "Sikriraj Runath Vila",
+   "grade": " A",
+   "baseRate": 600000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 2,
+    "outfit": 64,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "CRIME": 0.86,
+    "SCIFI": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_71",
+   "legacyId": 71,
+   "role": "WRITER",
+   "name": "Simend Vula",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 3,
+    "hair": 38,
+    "outfit": 104,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "COMEDY": 0.82,
+    "SCIFI": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_72",
+   "legacyId": 72,
+   "role": "WRITER",
+   "name": "Cesani Sedhand Yaprina",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 22,
+    "outfit": 16,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "CRIME": 0.89,
+    "HORROR": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_73",
+   "legacyId": 73,
+   "role": "WRITER",
+   "name": "Nuram Adhash",
+   "grade": " A",
+   "baseRate": 400000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 6,
+    "hair": 37,
+    "outfit": 75,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "COMEDY": 0.91,
+    "FANTASY": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_74",
+   "legacyId": 74,
+   "role": "WRITER",
+   "name": "Aparam KV",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 24,
+    "outfit": 55,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.84,
+    "MUSICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_75",
+   "legacyId": 75,
+   "role": "WRITER",
+   "name": "Vedev Akajara",
+   "grade": " A",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 37,
+    "outfit": 4,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.85,
+    "SPORTS": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_76",
+   "legacyId": 76,
+   "role": "WRITER",
+   "name": "Nind Karona",
+   "grade": " B",
+   "baseRate": 3000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 5,
+    "outfit": 100,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "CRIME": 0.87,
+    "ACTION": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_77",
+   "legacyId": 77,
+   "role": "WRITER",
+   "name": "Celavi Kalana",
+   "grade": " B",
+   "baseRate": 1000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 3,
+    "outfit": 52,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.84,
+    "ROMANCE": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_78",
+   "legacyId": 78,
+   "role": "WRITER",
+   "name": "Naram Kavela Kura",
+   "grade": " A",
+   "baseRate": 3000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 4,
+    "outfit": 36,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "FANTASY": 0.89,
+    "HORROR": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "writer_79",
+   "legacyId": 79,
+   "role": "WRITER",
+   "name": "Vaka Yosuvi",
+   "grade": " A",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 7,
+    "outfit": 14,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.79,
+    "DRAMA": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_4",
+   "legacyId": 4,
+   "role": "MUSIC",
+   "name": "Rota Gidara",
+   "grade": "B",
+   "baseRate": 1000000,
+   "baseRating": 9.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 17,
+    "outfit": 112,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.87,
+    "FAMILY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_5",
+   "legacyId": 5,
+   "role": "MUSIC",
+   "name": "Sota Pevesh",
+   "grade": "C",
+   "baseRate": 500000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 35,
+    "outfit": 93,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "ACTION": 0.92,
+    "HISTORICAL": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_6",
+   "legacyId": 6,
+   "role": "MUSIC",
+   "name": "Seka Karit",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 29,
+    "outfit": 64,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "COMEDY": 0.84,
+    "ACTION": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_7",
+   "legacyId": 7,
+   "role": "MUSIC",
+   "name": "Ciya",
+   "grade": "C",
+   "baseRate": 100000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 3,
+    "hair": 34,
+    "outfit": 52,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "SCIFI": 0.76,
+    "ADVENTURE": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_8",
+   "legacyId": 8,
+   "role": "MUSIC",
+   "name": "Ruminuka",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 38,
+    "outfit": 26,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.82,
+    "HORROR": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_9",
+   "legacyId": 9,
+   "role": "MUSIC",
+   "name": "Iradhadhana",
+   "grade": "A",
+   "baseRate": 50000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 13,
+    "outfit": 14,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "HORROR": 0.92,
+    "COMEDY": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_10",
+   "legacyId": 10,
+   "role": "MUSIC",
+   "name": "Dasha",
+   "grade": "B",
+   "baseRate": 1000000,
+   "baseRating": 9.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 27,
+    "outfit": 94,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.79,
+    "MUSICAL": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_11",
+   "legacyId": 11,
+   "role": "MUSIC",
+   "name": "Kedev Kishavi",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 5,
+    "hair": 36,
+    "outfit": 71,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "CRIME": 0.79,
+    "HISTORICAL": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_12",
+   "legacyId": 12,
+   "role": "MUSIC",
+   "name": "Mm Saprisha",
+   "grade": "C",
+   "baseRate": 100000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 39,
+    "outfit": 12,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.82,
+    "ADVENTURE": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_13",
+   "legacyId": 13,
+   "role": "MUSIC",
+   "name": "Reka Kavi",
+   "grade": "C",
+   "baseRate": 100000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 4,
+    "hair": 26,
+    "outfit": 30,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.94,
+    "FAMILY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_14",
+   "legacyId": 14,
+   "role": "MUSIC",
+   "name": "Hidayanini",
+   "grade": "C",
+   "baseRate": 100000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 37,
+    "outfit": 94,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "FANTASY": 0.81,
+    "DRAMA": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_15",
+   "legacyId": 15,
+   "role": "MUSIC",
+   "name": "Sa Radatit",
+   "grade": "C",
+   "baseRate": 500000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 9,
+    "outfit": 119,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.83,
+    "MYSTERY": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_16",
+   "legacyId": 16,
+   "role": "MUSIC",
+   "name": "Sodev Cerosha",
+   "grade": "C",
+   "baseRate": 800000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 19,
+    "outfit": 44,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "CRIME": 0.86,
+    "HORROR": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_17",
+   "legacyId": 17,
+   "role": "MUSIC",
+   "name": "Sukar Keraj",
+   "grade": "C",
+   "baseRate": 600000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 37,
+    "outfit": 116,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FANTASY": 0.89,
+    "FAMILY": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_19",
+   "legacyId": 19,
+   "role": "MUSIC",
+   "name": "Duka Sota Push",
+   "grade": "A",
+   "baseRate": 120000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 4,
+    "hair": 28,
+    "outfit": 93,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "SCIFI": 0.9,
+    "MUSICAL": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_20",
+   "legacyId": 20,
+   "role": "MUSIC",
+   "name": "MM Kajaraya",
+   "grade": "A",
+   "baseRate": 125000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 28,
+    "outfit": 2,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "HORROR": 0.89,
+    "FANTASY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_21",
+   "legacyId": 21,
+   "role": "MUSIC",
+   "name": "Tigund S",
+   "grade": "A",
+   "baseRate": 100000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 8,
+    "outfit": 92,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "SPORTS": 0.94,
+    "ACTION": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_22",
+   "legacyId": 22,
+   "role": "MUSIC",
+   "name": "Misha Samena",
+   "grade": "A",
+   "baseRate": 70000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 7,
+    "hair": 20,
+    "outfit": 30,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.92,
+    "HORROR": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_23",
+   "legacyId": 23,
+   "role": "MUSIC",
+   "name": "Meraj J. Miram",
+   "grade": "A",
+   "baseRate": 50000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 8,
+    "outfit": 107,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.92,
+    "ROMANCE": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_24",
+   "legacyId": 24,
+   "role": "MUSIC",
+   "name": "Ranasharaj",
+   "grade": "B",
+   "baseRate": 2500000,
+   "baseRating": 9.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 27,
+    "outfit": 6,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.85,
+    "FANTASY": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_25",
+   "legacyId": 25,
+   "role": "MUSIC",
+   "name": "Hukar Juna Renath",
+   "grade": "A",
+   "baseRate": 20000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 35,
+    "outfit": 5,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.86,
+    "DRAMA": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_26",
+   "legacyId": 26,
+   "role": "MUSIC",
+   "name": "A. R. Rikar",
+   "grade": "A",
+   "baseRate": 200000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 7,
+    "hair": 39,
+    "outfit": 98,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "FAMILY": 0.86,
+    "POLITICAL": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_27",
+   "legacyId": 27,
+   "role": "MUSIC",
+   "name": "Yumar Sonath Rivi",
+   "grade": "A",
+   "baseRate": 150000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 6,
+    "outfit": 35,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "SCIFI": 0.79,
+    "HORROR": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_28",
+   "legacyId": 28,
+   "role": "MUSIC",
+   "name": "Samar Coprivi",
+   "grade": "C",
+   "baseRate": 600000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 26,
+    "outfit": 88,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "FANTASY": 0.76,
+    "MUSICAL": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_29",
+   "legacyId": 29,
+   "role": "MUSIC",
+   "name": "Vigudev Catitiguhanath",
+   "grade": "C",
+   "baseRate": 800000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 17,
+    "outfit": 101,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.87,
+    "FAMILY": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_30",
+   "legacyId": 30,
+   "role": "MUSIC",
+   "name": "Gikar",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 1,
+    "outfit": 16,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "CRIME": 0.86,
+    "SCIFI": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_31",
+   "legacyId": 31,
+   "role": "MUSIC",
+   "name": "Kitana Bajanina",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 6,
+    "hair": 13,
+    "outfit": 20,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HORROR": 0.86,
+    "SCIFI": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_32",
+   "legacyId": 32,
+   "role": "MUSIC",
+   "name": "G. V. Piraj Kenath",
+   "grade": "B",
+   "baseRate": 4000000,
+   "baseRating": 9.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 24,
+    "outfit": 112,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.85,
+    "MYSTERY": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_33",
+   "legacyId": 33,
+   "role": "MUSIC",
+   "name": "Rirolat",
+   "grade": "B",
+   "baseRate": 7000000,
+   "baseRating": 9.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 32,
+    "outfit": 57,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.83,
+    "ROMANCE": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_34",
+   "legacyId": 34,
+   "role": "MUSIC",
+   "name": "S. V. Karaguya Rikar",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 16,
+    "outfit": 31,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.82,
+    "DRAMA": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_35",
+   "legacyId": 35,
+   "role": "MUSIC",
+   "name": "Abharam Rakar",
+   "grade": "C",
+   "baseRate": 1000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 2,
+    "hair": 1,
+    "outfit": 8,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "ACTION": 0.87,
+    "POLITICAL": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_36",
+   "legacyId": 36,
+   "role": "MUSIC",
+   "name": "Varat Sash",
+   "grade": "C",
+   "baseRate": 1200000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 17,
+    "outfit": 93,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "CRIME": 0.92,
+    "POLITICAL": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_37",
+   "legacyId": 37,
+   "role": "MUSIC",
+   "name": "Sorinumasakrirokar",
+   "grade": "A",
+   "baseRate": 60000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 26,
+    "outfit": 4,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.94,
+    "ROMANCE": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_38",
+   "legacyId": 38,
+   "role": "MUSIC",
+   "name": "Gaka Samar",
+   "grade": "A",
+   "baseRate": 10000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 14,
+    "outfit": 51,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.82,
+    "COMEDY": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_39",
+   "legacyId": 39,
+   "role": "MUSIC",
+   "name": "Soraj M.R.",
+   "grade": "C",
+   "baseRate": 1500000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 8,
+    "outfit": 76,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.93,
+    "ROMANCE": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_40",
+   "legacyId": 40,
+   "role": "MUSIC",
+   "name": "Vosuvi Siraj",
+   "grade": "C",
+   "baseRate": 1800000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 6,
+    "hair": 31,
+    "outfit": 87,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "DRAMA": 0.79,
+    "FAMILY": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_41",
+   "legacyId": 41,
+   "role": "MUSIC",
+   "name": "Padev CH",
+   "grade": "B",
+   "baseRate": 5000000,
+   "baseRating": 9.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 19,
+    "outfit": 99,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ACTION": 0.84,
+    "FANTASY": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "music_42",
+   "legacyId": 42,
+   "role": "MUSIC",
+   "name": "Ajamar Ravisujadev",
+   "grade": "A",
+   "baseRate": 70000000,
+   "baseRating": 11,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 14,
+    "outfit": 31,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "FAMILY": 0.8,
+    "ROMANCE": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_1",
+   "legacyId": 1,
+   "role": "CINE",
+   "name": "K. K. Simar Kidev",
+   "grade": " A",
+   "baseRate": 150000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 25,
+    "outfit": 13,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "FANTASY": 0.78,
+    "FAMILY": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_2",
+   "legacyId": 2,
+   "role": "CINE",
+   "name": "Cushaka K. Nani",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 0,
+    "hair": 6,
+    "outfit": 58,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.84,
+    "HISTORICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_4",
+   "legacyId": 4,
+   "role": "CINE",
+   "name": "G. Remamin",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 18,
+    "outfit": 6,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.82,
+    "ACTION": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_5",
+   "legacyId": 5,
+   "role": "CINE",
+   "name": "P. C. Sanush",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 23,
+    "outfit": 103,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.89,
+    "ROMANCE": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_8",
+   "legacyId": 8,
+   "role": "CINE",
+   "name": "Ajani Sasat",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 20,
+    "outfit": 88,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "DRAMA": 0.84,
+    "COMEDY": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_9",
+   "legacyId": 9,
+   "role": "CINE",
+   "name": "Ataviniya Baraj",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 5,
+    "hair": 5,
+    "outfit": 88,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.81,
+    "COMEDY": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_10",
+   "legacyId": 10,
+   "role": "CINE",
+   "name": "Ronath Tetiya",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 15,
+    "outfit": 46,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.94,
+    "SPORTS": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_11",
+   "legacyId": 11,
+   "role": "CINE",
+   "name": "Anita",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 19,
+    "outfit": 82,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.87,
+    "SCIFI": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_12",
+   "legacyId": 12,
+   "role": "CINE",
+   "name": "Heya Anirona",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 2,
+    "hair": 7,
+    "outfit": 23,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.78,
+    "COMEDY": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_13",
+   "legacyId": 13,
+   "role": "CINE",
+   "name": "Riraj Enaya",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 0,
+    "outfit": 47,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.8,
+    "FAMILY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_14",
+   "legacyId": 14,
+   "role": "CINE",
+   "name": "Kavish Ginudakanura",
+   "grade": " A",
+   "baseRate": 40000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 21,
+    "outfit": 64,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.83,
+    "HORROR": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_15",
+   "legacyId": 15,
+   "role": "CINE",
+   "name": "K. V. Gunath",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 2,
+    "hair": 2,
+    "outfit": 116,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HISTORICAL": 0.76,
+    "ADVENTURE": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_16",
+   "legacyId": 16,
+   "role": "CINE",
+   "name": "Vish C. Kinath",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 31,
+    "outfit": 0,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "FAMILY": 0.78,
+    "ACTION": 0.7
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_17",
+   "legacyId": 17,
+   "role": "CINE",
+   "name": "Potadev Minisuta",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 28,
+    "outfit": 81,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "CRIME": 0.78,
+    "ACTION": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_18",
+   "legacyId": 18,
+   "role": "CINE",
+   "name": "Sipan K. Navi",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 8,
+    "outfit": 9,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "DRAMA": 0.94,
+    "CRIME": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_19",
+   "legacyId": 19,
+   "role": "CINE",
+   "name": "R. Rishanuvira",
+   "grade": " A",
+   "baseRate": 150000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 0,
+    "hair": 25,
+    "outfit": 41,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "SCIFI": 0.92,
+    "MUSICAL": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_20",
+   "legacyId": 20,
+   "role": "CINE",
+   "name": "Sesan Rand",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 5,
+    "hair": 34,
+    "outfit": 60,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.95,
+    "HISTORICAL": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_21",
+   "legacyId": 21,
+   "role": "CINE",
+   "name": "Tula",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 12,
+    "outfit": 38,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "DRAMA": 0.79,
+    "FAMILY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_22",
+   "legacyId": 22,
+   "role": "CINE",
+   "name": "P. G. Vidaka",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 26,
+    "outfit": 0,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.85,
+    "FANTASY": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_23",
+   "legacyId": 23,
+   "role": "CINE",
+   "name": "P. S. Vamar",
+   "grade": " A",
+   "baseRate": 60000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 39,
+    "outfit": 20,
+    "accessory": 10
+   },
+   "genreAffinity": {
+    "ACTION": 0.79,
+    "HORROR": 0.66
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_24",
+   "legacyId": 24,
+   "role": "CINE",
+   "name": "Sebhat Sasat",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 4,
+    "outfit": 54,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "SPORTS": 0.93,
+    "ACTION": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_25",
+   "legacyId": 25,
+   "role": "CINE",
+   "name": "R. Memila",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 3,
+    "hair": 0,
+    "outfit": 64,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "SCIFI": 0.91,
+    "MYSTERY": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_26",
+   "legacyId": 26,
+   "role": "CINE",
+   "name": "Amaram Malodahatamar",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 3,
+    "hair": 16,
+    "outfit": 74,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.94,
+    "DRAMA": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_27",
+   "legacyId": 27,
+   "role": "CINE",
+   "name": "Pend Kosh",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 1,
+    "hair": 25,
+    "outfit": 77,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "COMEDY": 0.89,
+    "DRAMA": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_28",
+   "legacyId": 28,
+   "role": "CINE",
+   "name": "Susha Viyasha",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 22,
+    "outfit": 21,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ACTION": 0.89,
+    "DRAMA": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_29",
+   "legacyId": 29,
+   "role": "CINE",
+   "name": "Jimaram Vemiraj",
+   "grade": " C",
+   "baseRate": 15000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 6,
+    "outfit": 51,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.91,
+    "FANTASY": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_31",
+   "legacyId": 31,
+   "role": "CINE",
+   "name": "Mutan Pirokehata",
+   "grade": " A",
+   "baseRate": 60000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 7,
+    "hair": 6,
+    "outfit": 117,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.8,
+    "ADVENTURE": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_32",
+   "legacyId": 32,
+   "role": "CINE",
+   "name": "Sika Sovikar",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 7,
+    "hair": 4,
+    "outfit": 6,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "CRIME": 0.8,
+    "FAMILY": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_33",
+   "legacyId": 33,
+   "role": "CINE",
+   "name": "Videv C. Daket",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 6,
+    "outfit": 54,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.84,
+    "HISTORICAL": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_34",
+   "legacyId": 34,
+   "role": "CINE",
+   "name": "K. U. Momat",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 23,
+    "outfit": 111,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "SPORTS": 0.93,
+    "COMEDY": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_35",
+   "legacyId": 35,
+   "role": "CINE",
+   "name": "Jakar Kimar",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 3,
+    "hair": 11,
+    "outfit": 119,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FAMILY": 0.87,
+    "CRIME": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_36",
+   "legacyId": 36,
+   "role": "CINE",
+   "name": "Sihakar Duna",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 15,
+    "outfit": 64,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.79,
+    "SCIFI": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_37",
+   "legacyId": 37,
+   "role": "CINE",
+   "name": "Gaka C. Wishanath",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 0,
+    "outfit": 35,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FAMILY": 0.94,
+    "HORROR": 0.78
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_38",
+   "legacyId": 38,
+   "role": "CINE",
+   "name": "Sekar Moguka",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 16,
+    "outfit": 18,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "DRAMA": 0.94,
+    "ADVENTURE": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_39",
+   "legacyId": 39,
+   "role": "CINE",
+   "name": "M. S. Pala",
+   "grade": " C",
+   "baseRate": 10000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 21,
+    "outfit": 47,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "SCIFI": 0.79,
+    "HORROR": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_40",
+   "legacyId": 40,
+   "role": "CINE",
+   "name": "Tusha",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 19,
+    "outfit": 92,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "COMEDY": 0.94,
+    "MUSICAL": 0.61
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_41",
+   "legacyId": 41,
+   "role": "CINE",
+   "name": "Movinath Kivi Binath",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 0,
+    "hair": 2,
+    "outfit": 39,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ACTION": 0.79,
+    "HISTORICAL": 0.68
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_42",
+   "legacyId": 42,
+   "role": "CINE",
+   "name": "G. K. Vela",
+   "grade": " A",
+   "baseRate": 80000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 20,
+    "outfit": 94,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "COMEDY": 0.89,
+    "SCIFI": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_43",
+   "legacyId": 43,
+   "role": "CINE",
+   "name": "Biraj Giya",
+   "grade": " A",
+   "baseRate": 50000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 4,
+    "outfit": 23,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ROMANCE": 0.83,
+    "FAMILY": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_44",
+   "legacyId": 44,
+   "role": "CINE",
+   "name": "Roka K. Citaram",
+   "grade": " A",
+   "baseRate": 100000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 8,
+    "outfit": 28,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.76,
+    "FAMILY": 0.73
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_45",
+   "legacyId": 45,
+   "role": "CINE",
+   "name": "Sarokar Sakar",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 2,
+    "hair": 16,
+    "outfit": 109,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "FANTASY": 0.91,
+    "COMEDY": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_46",
+   "legacyId": 46,
+   "role": "CINE",
+   "name": "Setaraj Sebhanath",
+   "grade": " A",
+   "baseRate": 40000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 6,
+    "hair": 3,
+    "outfit": 31,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MYSTERY": 0.92,
+    "COMEDY": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_47",
+   "legacyId": 47,
+   "role": "CINE",
+   "name": "Nukridev Bogushadev",
+   "grade": " B",
+   "baseRate": 25000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 2,
+    "hair": 1,
+    "outfit": 38,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "ACTION": 0.79,
+    "HORROR": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_48",
+   "legacyId": 48,
+   "role": "CINE",
+   "name": "Rina Vukar",
+   "grade": " A",
+   "baseRate": 80000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 1,
+    "hair": 9,
+    "outfit": 105,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "FANTASY": 0.8,
+    "DRAMA": 0.72
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "cine_49",
+   "legacyId": 49,
+   "role": "CINE",
+   "name": "Gomar Gibhavepanin",
+   "grade": " B",
+   "baseRate": 30000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 16,
+    "outfit": 94,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "FAMILY": 0.93,
+    "FANTASY": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_3",
+   "legacyId": 3,
+   "role": "EDITOR",
+   "name": "Movinuram K. Vatalat",
+   "grade": " A",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 1,
+    "hair": 35,
+    "outfit": 29,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.91,
+    "HORROR": 0.63
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_4",
+   "legacyId": 4,
+   "role": "EDITOR",
+   "name": "Kinamera Vapapahamila Reni",
+   "grade": " B",
+   "baseRate": 20000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 14,
+    "outfit": 85,
+    "accessory": 1
+   },
+   "genreAffinity": {
+    "FANTASY": 0.84,
+    "SCIFI": 0.77
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_5",
+   "legacyId": 5,
+   "role": "EDITOR",
+   "name": "K. Sivend",
+   "grade": " C",
+   "baseRate": 5000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 6,
+    "hair": 25,
+    "outfit": 14,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "SPORTS": 0.79,
+    "HORROR": 0.64
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_6",
+   "legacyId": 6,
+   "role": "EDITOR",
+   "name": "Poraj Peka",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 7,
+    "hair": 28,
+    "outfit": 107,
+    "accessory": 11
+   },
+   "genreAffinity": {
+    "FANTASY": 0.94,
+    "DRAMA": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_10",
+   "legacyId": 10,
+   "role": "EDITOR",
+   "name": "Ajararaj",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 21,
+    "outfit": 41,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "HORROR": 0.87,
+    "POLITICAL": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_12",
+   "legacyId": 12,
+   "role": "EDITOR",
+   "name": "Pokrira GK",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "M1",
+    "skin": 4,
+    "hair": 36,
+    "outfit": 26,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "FANTASY": 0.82,
+    "SPORTS": 0.65
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_13",
+   "legacyId": 13,
+   "role": "EDITOR",
+   "name": "Dehadamaya Kiguta",
+   "grade": " C",
+   "baseRate": 8000000,
+   "baseRating": 7,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 0,
+    "hair": 9,
+    "outfit": 6,
+    "accessory": 4
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.8,
+    "ACTION": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_15",
+   "legacyId": 15,
+   "role": "EDITOR",
+   "name": "Nashand Nurara",
+   "grade": " A",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 3,
+    "hair": 6,
+    "outfit": 76,
+    "accessory": 0
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.87,
+    "COMEDY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_16",
+   "legacyId": 16,
+   "role": "EDITOR",
+   "name": "A. Sijan Pasund",
+   "grade": " A",
+   "baseRate": 30000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 7,
+    "hair": 22,
+    "outfit": 56,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "SCIFI": 0.86,
+    "ACTION": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_17",
+   "legacyId": 17,
+   "role": "EDITOR",
+   "name": "Kusupani Sayanath",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 1,
+    "hair": 39,
+    "outfit": 0,
+    "accessory": 6
+   },
+   "genreAffinity": {
+    "ACTION": 0.82,
+    "FAMILY": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_19",
+   "legacyId": 19,
+   "role": "EDITOR",
+   "name": "Rebhakar Piloka",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 38,
+    "outfit": 75,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "SCIFI": 0.94,
+    "DRAMA": 0.71
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_20",
+   "legacyId": 20,
+   "role": "EDITOR",
+   "name": "Piraj K. L.",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F3",
+    "skin": 0,
+    "hair": 33,
+    "outfit": 119,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "MUSICAL": 0.91,
+    "ADVENTURE": 0.74
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_22",
+   "legacyId": 22,
+   "role": "EDITOR",
+   "name": "Rorosh",
+   "grade": " A",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 6,
+    "hair": 15,
+    "outfit": 19,
+    "accessory": 3
+   },
+   "genreAffinity": {
+    "ACTION": 0.79,
+    "FAMILY": 0.79
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_23",
+   "legacyId": 23,
+   "role": "EDITOR",
+   "name": "Sidev Samashamar",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 4,
+    "hair": 21,
+    "outfit": 89,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "SCIFI": 0.87,
+    "ROMANCE": 0.75
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_24",
+   "legacyId": 24,
+   "role": "EDITOR",
+   "name": "Umaram Keniroya",
+   "grade": " A",
+   "baseRate": 20000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M3",
+    "skin": 5,
+    "hair": 34,
+    "outfit": 99,
+    "accessory": 5
+   },
+   "genreAffinity": {
+    "CRIME": 0.89,
+    "ROMANCE": 0.6
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_25",
+   "legacyId": 25,
+   "role": "EDITOR",
+   "name": "Pomerind Rekar",
+   "grade": " A",
+   "baseRate": 25000000,
+   "baseRating": 10,
+   "status": "available",
+   "appearance": {
+    "body": "M2",
+    "skin": 5,
+    "hair": 12,
+    "outfit": 91,
+    "accessory": 8
+   },
+   "genreAffinity": {
+    "POLITICAL": 0.89,
+    "DRAMA": 0.76
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_26",
+   "legacyId": 26,
+   "role": "EDITOR",
+   "name": "R. Nudev",
+   "grade": " B",
+   "baseRate": 12000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 4,
+    "hair": 8,
+    "outfit": 92,
+    "accessory": 9
+   },
+   "genreAffinity": {
+    "HORROR": 0.95,
+    "FAMILY": 0.62
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_27",
+   "legacyId": 27,
+   "role": "EDITOR",
+   "name": "Madev Mishakar",
+   "grade": " B",
+   "baseRate": 10000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F1",
+    "skin": 0,
+    "hair": 6,
+    "outfit": 26,
+    "accessory": 2
+   },
+   "genreAffinity": {
+    "HORROR": 0.8,
+    "SCIFI": 0.67
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  },
+  {
+   "id": "editor_28",
+   "legacyId": 28,
+   "role": "EDITOR",
+   "name": "Semar Migudat",
+   "grade": " B",
+   "baseRate": 15000000,
+   "baseRating": 8.5,
+   "status": "available",
+   "appearance": {
+    "body": "F2",
+    "skin": 7,
+    "hair": 15,
+    "outfit": 64,
+    "accessory": 7
+   },
+   "genreAffinity": {
+    "ADVENTURE": 0.9,
+    "HISTORICAL": 0.69
+   },
+   "generated": [
+    "appearance",
+    "genreAffinity",
+    "name"
+   ]
+  }
+ ]
+}
