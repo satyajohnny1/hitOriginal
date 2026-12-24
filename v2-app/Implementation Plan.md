@@ -245,15 +245,15 @@ Phases **P0 → P1 → P2 → P3 → P4** and **P11** (Data Hub) can start as so
 
 ## 3. Doubts and questions for you
 
-### A. Blocking before Phase 1 (please answer)
+### A. Blocking before Phase 1 — **answered 2026-12-24** (logged in [`docs/decisions.md`](docs/decisions.md))
 
-| # | Question | My default if you don't answer |
+| # | Question | Decision |
 |---|---|---|
-| **A1** | **Remote and branch policy:** this repo has two remotes (`upstream` = satyajohnny1, which master tracks; `origin` = smlcodes, diverged history). Push `v2-app` and phase branches to **which one**? | `upstream` only; I will not touch `origin` |
-| **A2** | **Where does the Unity project live?** *(Legacy PHP reference now lives in `old/`; everything else of the old site is removed on this branch.)* Same repo (needs Git LFS for art/audio) or a separate repo? The PHP game stays in this repo. | Same repo under `v2-app/unity-project`, with Git LFS (**not installed yet**: `brew install git-lfs`, I'd need your OK) |
-| **A3** | **Real names in a public repo:** the legacy data uses real Telugu film personalities. Should `content/` ship **only fictional names** (mapping kept private) or keep real names for internal testing? | Fictional names in the repo; real-name mapping not committed |
-| **A4** | **Package / app id** and studio name (e.g. `com.<you>.hitandfut`). | I'll propose one for approval |
-| **A5** | **Tooling OK?** Download Gradle wrapper and Kotlin/Android dependencies from Maven Central/Google (network). | Ask before each download |
+| **A1** | Which remote? | `upstream` only; `origin` unused |
+| **A2** | Where does the Unity project live? | Same repo (`v2-app/unity-project`), Git LFS for art/audio (install after your OK in P0) |
+| **A3** | Real names in the repo? | **Semi-real names derived from the originals** (altered, never identical); faces always fictional; real-name mapping not committed; you review the list in P1.6 |
+| **A4** | App id / package | `com.hitandfut.producer` (placeholder) |
+| **A5** | Downloads | Ask before each download |
 
 ### B. Needed before Phase 5–7
 
@@ -290,4 +290,4 @@ Phases **P0 → P1 → P2 → P3 → P4** and **P11** (Data Hub) can start as so
 
 ## 4. Next step
 
-Reply with answers to **A1–A5** (or "use your defaults") and say **go for P0 + P1**. I'll create `v2/p0-setup` and `v2/p1-extractor` branches off `v2-app`.
+A1–A5 are answered. When you say **go for P0 + P1**, I'll create `v2/p0-setup` and `v2/p1-extractor` branches off `v2-app`. P0 will ask your OK before installing Git LFS.
