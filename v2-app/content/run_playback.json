@@ -9,7 +9,7 @@
    "unit": null,
    "centSwitchAfterDay": null,
    "centSwitchVar": null,
-   "minCentOne": false
+   "minCentVar": null
   },
   {
    "dayLt": 14,
@@ -21,7 +21,7 @@
    "unit": "wk2",
    "centSwitchAfterDay": null,
    "centSwitchVar": null,
-   "minCentOne": false
+   "minCentVar": null
   },
   {
    "dayLt": 21,
@@ -34,12 +34,12 @@
    "unit": "d25",
    "centSwitchAfterDay": null,
    "centSwitchVar": null,
-   "minCentOne": false
+   "minCentVar": null
   },
   {
    "dayLt": 28,
    "dayOffset": 14,
-   "centVar": "wk2",
+   "centVar": "d25",
    "prefixColl": [
     "wk1",
     "wk2"
@@ -47,7 +47,7 @@
    "unit": "d25",
    "centSwitchAfterDay": null,
    "centSwitchVar": null,
-   "minCentOne": true
+   "minCentVar": "d25"
   },
   {
    "dayLt": 51,
@@ -61,7 +61,7 @@
    "unit": "d50",
    "centSwitchAfterDay": 35,
    "centSwitchVar": "d50",
-   "minCentOne": true
+   "minCentVar": "d50"
   },
   {
    "dayLt": 75,
@@ -76,7 +76,7 @@
    "unit": "d75",
    "centSwitchAfterDay": 53,
    "centSwitchVar": "d75",
-   "minCentOne": true
+   "minCentVar": "d75"
   },
   {
    "dayLt": 100,
@@ -92,7 +92,7 @@
    "unit": "d100",
    "centSwitchAfterDay": 78,
    "centSwitchVar": "d100",
-   "minCentOne": true
+   "minCentVar": "d100"
   },
   {
    "dayLt": 125,
@@ -109,7 +109,7 @@
    "unit": "d125",
    "centSwitchAfterDay": 104,
    "centSwitchVar": "d125",
-   "minCentOne": true
+   "minCentVar": "d125"
   },
   {
    "dayLt": 150,
@@ -127,7 +127,7 @@
    "unit": "d150",
    "centSwitchAfterDay": 128,
    "centSwitchVar": "d150",
-   "minCentOne": true
+   "minCentVar": "d150"
   },
   {
    "dayLt": 175,
@@ -146,7 +146,7 @@
    "unit": "d175",
    "centSwitchAfterDay": 154,
    "centSwitchVar": "d175",
-   "minCentOne": true
+   "minCentVar": "d175"
   }
  ],
  "unitDivisors": {

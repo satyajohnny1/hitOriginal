@@ -254,7 +254,8 @@ def parse_tier_block(lines):
             assert terms, l
             stmts.append({'op': 'collection', 'target': tgt, 'terms': terms})
         elif l.startswith('$max_coll'):
-            sumvars = re.findall(r'\$(\w+?)_coll', l)
+            sumvars = [x for x in re.findall(r'\$(\w+?)_coll', l) if x != 'max']
+            assert len(sumvars) == 18 and len(set(sumvars)) == 18, ('max_coll must sum 18 buckets', sumvars)
             stmts.append({'op': 'sum', 'target': 'max', 'of': sumvars})
         elif l in ('{', '}') or re.match(r'^\}? ?(else ?)?\{?$', l):
             pass
@@ -301,15 +302,18 @@ def parse_playback(src):
         op, lim, blk = m.groups()
         blk = re.sub(r'\s+', '', blk)
         off = re.search(r'\$day=\$day-(\d+);', blk)
-        cent = re.search(r'\$cent=\$(\w+?)_cen;', blk)
+        uncond = re.sub(r'if\(.*?\)\{.*?\}', '', blk)                      # strip conditional blocks
+        cents = re.findall(r'\$cent=\$(\w+?)_cen;', uncond)
         coll = re.search(r'\$coll=round\((.*?)\);', blk)
         parts = re.findall(r'\$(\w+?)_coll', coll.group(1)) if coll else []
         unit = re.search(r'\(\$(\w+?)_unit\*\$day\)', coll.group(1)) if coll else None
         sw = re.search(r'if\(\$cday>(\d+)\)\{\$cent=\$(\w+?)_cen;', blk)
-        segs.append({'dayLt': int(lim) + (1 if op == '<=' else 0), 'dayOffset': int(off.group(1)) if off else 0, 'centVar': cent.group(1),
-                     'prefixColl': parts[:-0] if False else [p for p in parts], 'unit': unit.group(1) if unit else None,
+        mc = re.search(r'if\(\$(\w+?)_cen<1\)\{\$cent=1;', blk)
+        segs.append({'dayLt': int(lim) + (1 if op == '<=' else 0), 'dayOffset': int(off.group(1)) if off else 0, 'centVar': cents[-1],
+                     'prefixColl': parts,
+                     'unit': unit.group(1) if unit else None,
                      'centSwitchAfterDay': int(sw.group(1)) if sw else None, 'centSwitchVar': sw.group(2) if sw else None,
-                     'minCentOne': bool(re.search(r'if\(\$\w+_cen<1\)\{\$cent=1;', blk))})
+                     'minCentVar': mc.group(1) if mc else None})
     units = {k: int(v) for k, v in re.findall(r'\$(\w+?)_unit\s*=\s*\$\w+?_coll/(\d+);', src)}
     assert len(units) == 9, units
     return {'segments': segs, 'unitDivisors': units,

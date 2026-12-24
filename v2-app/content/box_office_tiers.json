@@ -622,7 +622,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -1133,7 +1132,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -1645,7 +1643,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -2149,7 +2146,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -2651,7 +2647,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -3154,7 +3149,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -3657,7 +3651,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -4162,7 +4155,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -4671,7 +4663,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
@@ -5185,7 +5176,6 @@
      "op": "sum",
      "target": "max",
      "of": [
-      "max",
       "wk1",
       "wk2",
       "d25",
