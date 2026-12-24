@@ -23,6 +23,9 @@ namespace HitandFut.Bridge
 
         public string Send(string requestJson) => plugin.CallStatic<string>("send", requestJson);
 
+        /// <summary>JSON like {"roomId":"EDITING","filmId":"m1"} when the Data Hub asked to walk to a room, else {}. Call from OnApplicationFocus(true).</summary>
+        public string ConsumePendingRoom() => plugin.CallStatic<string>("consumePendingRoom");
+
         /// <summary>Launch a native Android screen on top of Unity (Spike S1: placeholder DataHubActivity).</summary>
         public void OpenNative(string screenId, string argsJson = "{}")
         {

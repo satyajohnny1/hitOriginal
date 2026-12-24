@@ -2,6 +2,7 @@ package com.hitandfut.producer.bridge
 
 import com.hitandfut.producer.engine.*
 import com.hitandfut.producer.game.Role
+import com.hitandfut.producer.game.Payout
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 import java.io.File
@@ -111,4 +112,15 @@ class BridgeTest {
     }
 
     @Test fun hostReturnsErrorBeforeInit() { assertTrue(GameCoreBridgeHost.send("{}").contains("NOT_INITIALISED") || GameCoreBridgeHost.send("{}").contains("ok")) }
+
+    @Test fun rewardsProfileAndPayoutMessages() {
+        val b = newBridge()
+        val r = b.call("CLAIM_DAILY"); assertTrue(r.ok()); assertEquals(500_000L, (r["amount"] as Number).toLong()); assertEquals(1L, r["streak"])
+        assertEquals(0L, (b.call("CLAIM_DAILY")["amount"] as Number).toLong())                                            // same real day
+        assertTrue(b.call("CLAIM_SHARE").ok()); assertEquals("RULE_VIOLATION", b.call("CLAIM_SHARE").code())              // cooldown
+        assertEquals("Sri", b.call("SET_PROFILE", """"name":"Sri","banner":"Arts","avatarBody":1,"outfit":2,"bannerColor":3""")["name"]); assertEquals("Sri", b.studio.profile.name)
+        assertEquals("AT_END", b.call("SET_PAYOUT", """"mode":"AT_END"""")["mode"]); assertEquals(Payout.AT_END, b.studio.payout)
+        assertEquals("BAD_REQUEST", b.call("SET_PAYOUT", """"mode":"SOMETIMES"""").code())
+        assertEquals(3, b.read { s, d -> s.ledger.entries.size })          // start fund + daily + share
+    }
 }

@@ -31,7 +31,7 @@ class GameCoreBridge(
         "CASTING" to setOf(FilmState.DEVELOPING), "STORYBOARD" to setOf(FilmState.READY, FilmState.SHOOTING), "SET" to setOf(FilmState.READY, FilmState.SHOOTING),
         "EDITING" to setOf(FilmState.POST), "MARKETING" to setOf(FilmState.LOCKED, FilmState.PROMO),
         "PREMIERE" to setOf(FilmState.LOCKED, FilmState.PROMO, FilmState.SCHEDULED), "BOXOFFICE" to setOf(FilmState.RUNNING, FilmState.OUT))
-    private val mutating = setOf("CREATE_FILM", "SIGN_CONTRACT", "RECORD_CLASSIC_TAKE", "PRINT_STAGE", "SUBMIT_POST", "LOCK_FINAL_CUT", "BOOK_PROMO", "SCHEDULE_RELEASE", "TICK", "FORCE_OUT", "BUY_UPGRADE")
+    private val mutating = setOf("CREATE_FILM", "SIGN_CONTRACT", "RECORD_CLASSIC_TAKE", "PRINT_STAGE", "SUBMIT_POST", "LOCK_FINAL_CUT", "BOOK_PROMO", "SCHEDULE_RELEASE", "TICK", "FORCE_OUT", "BUY_UPGRADE", "CLAIM_DAILY", "CLAIM_SHARE", "SET_PROFILE", "SET_PAYOUT")
 
     /** Entry point used by JNI/Unity. Never throws. */
     @Synchronized fun send(json: String): String {
@@ -119,6 +119,10 @@ class GameCoreBridge(
             }
             "FORCE_OUT" -> mapOf("film" to filmView(studio.forceOut(r.s("filmId"), day)), "wallet" to studio.balance())
             "BUY_UPGRADE" -> mapOf("level" to studio.buyUpgrade(r.e<Upgrade>("upgrade"), day), "wallet" to studio.balance())
+            "CLAIM_DAILY" -> { val amt = studio.claimDaily(day); mapOf("amount" to amt, "streak" to studio.streak, "tickets" to studio.tickets, "wallet" to studio.balance()) }
+            "CLAIM_SHARE" -> mapOf("amount" to studio.claimShare(day), "wallet" to studio.balance())
+            "SET_PROFILE" -> { studio.profile = StudioProfile(r.s("name").take(40), r.s("banner").take(60), r.i("avatarBody"), r.i("outfit"), r.i("bannerColor")); mapOf("name" to studio.profile.name, "banner" to studio.profile.banner) }
+            "SET_PAYOUT" -> { studio.payout = r.e<Payout>("mode"); mapOf("mode" to studio.payout) }
             "START_SHOOTING", "TAKE_COMPLETED" -> throw BridgeError("NOT_IMPLEMENTED", "Direct-mode shooting arrives with Phase 6; use RECORD_CLASSIC_TAKE")
             else -> throw BridgeError("UNKNOWN_TYPE", "unknown message type $type")
         }
@@ -138,6 +142,9 @@ class GameCoreBridge(
     }
 
     fun snapshotJson(): String = Snapshot.export(studio, rev)
+
+    /** Read access for in-process native screens (the Data Hub); serialised with `send`. */
+    @Synchronized fun <T> read(block: (Studio, Int) -> T): T = block(studio, nowDay())
 }
 
 /** Process-wide holder used by the Android plugin / JNI (`GameCoreBridgeHost.send(json)`). */
@@ -145,6 +152,11 @@ object GameCoreBridgeHost {
     @Volatile private var bridge: GameCoreBridge? = null
     @JvmStatic fun install(b: GameCoreBridge) { bridge = b }
     @JvmStatic fun isInstalled(): Boolean = bridge != null
+    @Volatile private var pendingRoom: String? = null
+    /** The Data Hub asks Unity to walk to a room (e.g. from a pipeline row); Unity reads it when it resumes. */
+    @JvmStatic fun setPendingRoom(room: String, filmId: String?) { pendingRoom = JsonOut.write(mapOf("roomId" to room, "filmId" to filmId)) }
+    @JvmStatic fun consumePendingRoom(): String { val p = pendingRoom ?: "{}"; pendingRoom = null; return p }
+    fun <T> read(block: (Studio, Int) -> T): T? = bridge?.read(block)
     @JvmStatic fun send(json: String): String = bridge?.send(json)
         ?: JsonOut.write(mapOf("protocolVersion" to Protocol.VERSION, "type" to "ERROR", "ok" to false, "code" to "NOT_INITIALISED", "message" to "GameCoreBridgeHost.install() has not run"))
 }

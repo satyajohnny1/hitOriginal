@@ -13,3 +13,4 @@
 | D15 | 2026-12-24 | **Auto-Direct accuracy fixed at 0.58** (`scoring.autoDirectTimingAccuracy`). | Mean rating 3.15, i.e. between Classic first takes and Classic with re-shoots. |
 | D16 | 2026-12-24 | **OPEN — owner:** level pacing. Measured: L3 ≈ 2 h, L6 ≈ 3–3.5 h, L10 ≈ 6–8 h wall time. Option: scale XP thresholds ×2. | Not changed. |
 | D17 | 2026-12-24 | Promotion calibrated to **+5 % centres / +3 % week-1 rate** at Buzz 100 (was 15 % / 10 %). | Return on promo spend 1.4–2.3×; promoting a flop loses money. Pending owner approval with the rest of `economy.json` v1. |
+| D18 | 2026-12-24 | **OPEN — owner:** the Data Hub shows the legacy box-office playback faithfully, including a visible dip in the daily-collection chart around days 14–28 (bucket ÷ 11 quirk). Recommend switching the default to the **FIXED** (interpolated) playback; the engine supports both. | Seen in `docs/data-hub-screens/analytics.png`. |

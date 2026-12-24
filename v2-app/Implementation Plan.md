@@ -54,7 +54,7 @@ flowchart LR
 | P8 | Shooting complete (5 stages, 3 modes) | 🤝 | 1–2 wk | P7 | ⏳ Not started | |
 | P9 | Post-production | 🤝 | 1 wk | P8 | ⏳ Not started | |
 | P10 | Marketing, release, run, vault | 🤝 | 1–2 wk | P9 | ⏳ Not started | |
-| P11 | Native Data Hub (N01–N19) | 🤖 | 1–2 wk | P3 | ⏳ Not started | |
+| P11 | Native Data Hub (N01–N19) | 🤖 | 1–2 wk | P3 | ✅ Done (verified on emulator) | **19 screens** (N01–N19) in Compose, run on the Pixel_7 emulator with the real engine (no crashes; screenshots in `docs/data-hub-screens/`). `hubmodel` layer: 11 golden tests (every chart value = engine value; rate trends replay to live rates). New engine bits: rewards (daily streak, share bonus, tickets), studio profile, bridge messages `CLAIM_DAILY/CLAIM_SHARE/SET_PROFILE/SET_PAYOUT`, room hand-off to Unity. Run: `tools/run-hub-demo.sh`. **Not done / later:** real share sheet, Play Games, WorkManager/widget (P12), Unity Gradle Compose dependencies untested until Unity exists. **Decide:** D18 (legacy playback dip). |
 | P12 | Sync, notifications, widget | 🤝 | 1 wk | P11 | ⏳ Not started | |
 | P13 | Art integration + quality tiers | 👤/🤝 | art-bound | P8 | ⏳ Not started | |
 | P14 | QA + store release | 👤/🤝 | 2–4 wk | P10, P12, P13 | ⏳ Not started | |
