@@ -425,16 +425,16 @@ def music_vfx():
                                                                    'particleCaps': {'LOW': 300, 'MEDIUM': 800, 'HIGH': 1500}}
 
 def economy(consts):
-    return {'status': 'PROPOSED baselines (Design §15); calibrated in P4', 'legacy': consts,
+    return {'status': 'CALIBRATED v1 in P4 (promo Buzz coefficients, auto-direct accuracy); pending owner approval. See docs/parity/economy-report.md', 'legacy': consts,
             'time': {'gameDayMs': 60000, 'daysPerYear': 365, 'festivals': {'SANKRANTI': ['01-12', '01-16'], 'UGADI': ['03-28', '04-02'], 'SUMMER': ['05-01', '05-31'], 'DASARA': ['10-01', '10-08'], 'DIWALI': ['10-28', '11-02'], 'XMAS_NEWYEAR': ['12-24', '01-01']},
                      'festivalCollectionFactor': 1.10, 'rivalClashFactor': [0.85, 0.95], 'offlineClockClampDays': 30 * 1440},
             'scoring': {'weights': {'timing': .40, 'crewFit': .25, 'camera': .15, 'performance': .10, 'investment': .05, 'luck': .05}, 'sceneRatingFormula': '1 + 9 * raw clamp 1..10',
                         'timing': {'action': .5, 'marks': .5}, 'cameraMatch': {'best': 1.0, 'ok': 0.6, 'other': 0.2}, 'performance': {'cardFit': .5, 'continuity': .3, 'genreFit': .2},
-                        'efficientShootBonusRateavg': 0.1},
+                        'efficientShootBonusRateavg': 0.1, 'autoDirectTimingAccuracy': 0.58},
             'post': {'E': {'cut': .5, 'sound': .3, 'vfx': .2}, 'P': {'base': -0.10, 'slope': 0.30}, 'cut': {'runtimeFit': .55, 'paceFit': .30, 'editorSkill': .15, 'runtimeToleranceMin': 25},
                      'sound': {'mood': .40, 'director': .25, 'genre': .20, 'titleSong': .15}, 'vfx': {'packFit': .5, 'climax': .3, 'tier': .2}},
             'promo': {'channels': {'WEB': {'unlock': 1, 'cap': 25, 'costPct': [0.3, 2], 'days': [3, 7]}, 'POSTER': {'unlock': 2, 'cap': 25, 'costPct': [0.5, 3], 'days': [7, 7]}, 'TV': {'unlock': 3, 'cap': 40, 'costPct': [1, 6], 'days': [5, 10]}},
-                      'synergy': {'1': 1.0, '2': 1.10, '3': 1.20}, 'centresPerBuzz': 0.15, 'week1RatePerBuzz': 0.10, 'hypeGapWeek2Penalty': 0.10, 'hypeGapRatingScale': 20, 'repeatDiminish': 0.5,
+                      'synergy': {'1': 1.0, '2': 1.10, '3': 1.20}, 'centresPerBuzz': 0.05, 'week1RatePerBuzz': 0.03, 'hypeGapWeek2Penalty': 0.10, 'hypeGapRatingScale': 20, 'repeatDiminish': 0.5,
                       'campaignSlotsBase': 2},
             'revenue': {'payout': 'WEEKLY', 'musicRights': {'budgetPct': 0.03, 'base': 0.5, 'delayDays': 14}, 'tvOttRights': {'DISASTER': .02, 'UTTER FLOP': .02, 'FLOP': .03, 'BELOW AVERAGE': .04, 'AVERAGE': .05, 'ABOVE AVERAGE': .06, 'HIT': .07, 'SUPER HIT': .08, 'BLOCKBUSTER': .09, 'INDUSTRY HIT': .10},
                         'forceOutRightsFactor': 0.98, 'nonTheatricalCap': 0.18, 'pullOutRefundMax': 0.5},

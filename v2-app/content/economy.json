@@ -1,5 +1,5 @@
 {
- "status": "PROPOSED baselines (Design §15); calibrated in P4",
+ "status": "CALIBRATED v1 in P4 (promo Buzz coefficients, auto-direct accuracy); pending owner approval. See docs/parity/economy-report.md",
  "legacy": {
   "centreCostRupees": 400000,
   "addCentreRange": [
@@ -74,7 +74,8 @@
    "continuity": 0.3,
    "genreFit": 0.2
   },
-  "efficientShootBonusRateavg": 0.1
+  "efficientShootBonusRateavg": 0.1,
+  "autoDirectTimingAccuracy": 0.58
  },
  "post": {
   "E": {
@@ -148,8 +149,8 @@
    "2": 1.1,
    "3": 1.2
   },
-  "centresPerBuzz": 0.15,
-  "week1RatePerBuzz": 0.1,
+  "centresPerBuzz": 0.05,
+  "week1RatePerBuzz": 0.03,
   "hypeGapWeek2Penalty": 0.1,
   "hypeGapRatingScale": 20,
   "repeatDiminish": 0.5,
