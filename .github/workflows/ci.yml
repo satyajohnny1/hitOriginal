@@ -1,0 +1,45 @@
+name: CI
+
+# Fast checks on every push to the v2 branches and on pull requests: content validation, Kotlin tests, and a build of the Data Hub APK (kept as an artifact).
+on:
+  push:
+    branches: ['v2-app', 'v2/**']
+  pull_request:
+    branches: ['v2-app', 'master']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Android SDK (platform 36 + build tools)
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;36.0.0" >/dev/null
+      - name: Content checks
+        run: python3 ../content-validator/validate.py && python3 -W ignore -m unittest -q test_extract
+        working-directory: v2-app/tools/legacy-extractor
+      - name: Game logic tests
+        run: ./gradlew :engine:test :bridge:test :hubmodel:test --no-daemon
+        working-directory: v2-app/android-core
+      - name: Build debug APK
+        run: ../android-core/gradlew --no-daemon :hub-app:assembleDebug
+        working-directory: v2-app/android-plugin
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-hub-debug-apk
+          path: v2-app/android-plugin/hub-app/build/outputs/apk/debug/*.apk
+          retention-days: 14

@@ -1436,11 +1436,11 @@ IK: foot placement, hand-on-prop, head/eye look-at (target = other character or 
 | Input | How it is captured | Output to Kotlin |
 |---|---|---|
 | **Live camera cut** | 4 buttons (WIDE, MEDIUM, CLOSE-UP, LOW; more per scene); each beat has a *best* and *acceptable* set | `cameraCuts[{t, camera}]` |
-| **Marks** | 3–4 ◆ pulses per take; tap within ±0.25 s (window scales with Timing difficulty) | `marks[{id, dt}]` |
-| **ACTION** | One tap inside the sweet-spot zone at the key moment | `actionAccuracy` 0–1 |
+| **Marks** | 3–4 ◆ pulses per take; score falls linearly to 0 at ±0.25 s (window × Easy 1.4 / Normal 1.0 / Pro 0.7) | `marks[{id, dt}]` |
+| **ACTION** | One tap at the key moment | `actionDt` (seconds from perfect; Kotlin turns it into accuracy using the window) |
 
 ```
-timingScore      = 0.5 · actionAccuracy + 0.5 · Σ markHit(dt)·w / Σ w
+timingScore      = 0.5 · max(0, 1 − |actionDt|/0.30 s) + 0.5 · Σ max(0, 1 − |dt|/0.25 s)·w / Σ w
 cameraScore      = Σ w_b · match(cut_b, bestSet_b) / Σ w_b            match = 1 best · 0.6 acceptable · 0.2 other
 crewFitScore     = mean of beat→role fits (base doc §5.3) + chemistry + genre strength   (no double counting)
 performanceScore = 0.5·cardFit(beat) + 0.3·continuity(prev card→card) + 0.2·genreFit        (Approach V2 story score)
@@ -1746,7 +1746,7 @@ Transport: JNI (`GameCoreBridge.send(json): json`) plus callbacks via `UnitySend
   "sceneId": "action_interval_003", "stage": "INTERVAL", "attempt": 1, "seed": 99123,
   "cameraCuts": [{"t": 0.0, "camera": "LOW_ANGLE"}, {"t": 8.2, "camera": "MEDIUM"}, {"t": 18.1, "camera": "CLOSE_UP"}],
   "marks": [{"id": "m1", "dt": 0.12}, {"id": "m2", "dt": -0.31}, {"id": "m3", "dt": 0.05}, {"id": "m4", "dt": 0.2}],
-  "actionAccuracy": 0.86, "durationMs": 41800, "completed": true }
+  "actionDt": 0.04, "durationMs": 41800, "completed": true }
 ```
 ```json
 { "protocolVersion": 2, "type": "TAKE_SCORED", "requestId": "req-2041", "sceneRating": 8.2, "isBest": true, "cost": 15600000,
