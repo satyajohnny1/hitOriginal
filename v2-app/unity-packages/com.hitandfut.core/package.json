@@ -1,0 +1,9 @@
+{
+  "name": "com.hitandfut.core",
+  "displayName": "HitandFut Core",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Unity <-> Kotlin game-core bridge, editor tooling and device spikes for HitandFut v2. Written in Phase 5 (not yet compiled in Unity).",
+  "keywords": ["hitandfut", "bridge"],
+  "author": { "name": "HitandFut" }
+}

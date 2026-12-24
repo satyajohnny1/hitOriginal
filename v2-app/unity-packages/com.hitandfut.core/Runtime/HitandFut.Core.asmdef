@@ -1,0 +1,12 @@
+{
+  "name": "HitandFut.Core",
+  "rootNamespace": "HitandFut",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "versionDefines": [
+    { "name": "com.unity.render-pipelines.universal", "expression": "", "define": "HF_URP" }
+  ]
+}

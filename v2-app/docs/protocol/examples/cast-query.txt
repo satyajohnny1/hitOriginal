@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":2,"type":"CAST_QUERY","requestId":"cast-query","role":"DIRECTOR","sort":"rate","limit":2}
+// response
+{"protocolVersion":2,"type":"CAST_QUERY_OK","requestId":"cast-query","ok":true,"role":"DIRECTOR","total":105,"candidates":[{"id":"director_64","name":"Sina Kadev Akrina","grade":"C","rate":500000,"rating":9.0,"films":0,"pl":0,"available":true,"bookedUntilDay":0},{"id":"director_28","name":"R. Namasha Mera","grade":"C","rate":600000,"rating":9.0,"films":0,"pl":0,"available":true,"bookedUntilDay":0}]}

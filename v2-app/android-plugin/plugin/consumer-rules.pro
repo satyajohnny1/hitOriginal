@@ -1,0 +1,2 @@
+-keep class com.hitandfut.producer.plugin.** { *; }
+-keep class com.hitandfut.producer.bridge.GameCoreBridgeHost { *; }

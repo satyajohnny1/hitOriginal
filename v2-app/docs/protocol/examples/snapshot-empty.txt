@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":2,"type":"GET_SNAPSHOT","requestId":"snapshot-empty"}
+// response
+{"protocolVersion":2,"type":"GET_SNAPSHOT_OK","requestId":"snapshot-empty","ok":true,"day":12,"date":{"year":1,"month":1,"day":12},"wallet":50000000,"level":1,"xp":0,"productionSlots":1,"films":[],"events":[]}
