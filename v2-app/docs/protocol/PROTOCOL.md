@@ -7,7 +7,7 @@ Request: `{"protocolVersion":2,"type":"<TYPE>","requestId":"<unique>", …fields
 
 Rules: unknown fields are ignored · a different `protocolVersion` → `UNSUPPORTED_VERSION` · **a repeated `requestId` returns the first response and changes nothing** · money is `Long` rupees · Unity never computes money, scores or transitions · every mutating call is idempotent.
 
-Error codes: `BAD_JSON, BAD_REQUEST, UNSUPPORTED_VERSION, UNKNOWN_TYPE, UNKNOWN_FILM, ROOM_NOT_AVAILABLE, RULE_VIOLATION, INSUFFICIENT_FUNDS, NOT_IMPLEMENTED, NOT_INITIALISED, INTERNAL`.
+Error codes: `SESSION_EXPIRED, BAD_JSON, BAD_REQUEST, UNSUPPORTED_VERSION, UNKNOWN_TYPE, UNKNOWN_FILM, ROOM_NOT_AVAILABLE, RULE_VIOLATION, INSUFFICIENT_FUNDS, NOT_IMPLEMENTED, NOT_INITIALISED, INTERNAL`.
 
 ## Messages (Phase 5 set)
 | Type | Request fields | Response fields | Mutates |
@@ -33,6 +33,8 @@ Error codes: `BAD_JSON, BAD_REQUEST, UNSUPPORTED_VERSION, UNKNOWN_TYPE, UNKNOWN_
 | `CLAIM_SHARE` | – | `amount, wallet` (3-day cooldown → RULE_VIOLATION) | ✔ |
 | `SET_PROFILE` | `name, banner, avatarBody, outfit, bannerColor` | `name, banner` | ✔ |
 | `SET_PAYOUT` | `mode` (WEEKLY/AT_END) | `mode` | ✔ |
-| `START_SHOOTING` / `TAKE_COMPLETED` | – | `NOT_IMPLEMENTED` until Phase 6 (Direct mode scoring) | – |
+| `SET_STORYBOARD` | `filmId, cards[5] (one scene-card id per stage), environments? {"stage":"envId"}` | `film` (allowed after signing, before the first take) | ✔ |
+| `START_SHOOTING` | `filmId, stage, attempt, mode (DIRECT/AUTO), timingWindow? (EASY/NORMAL/PRO)` | **DIRECT:** `session{sessionId, sceneId, durationSec, environmentId, cameras, cost, seed, markWindowSec, actionWindowSec, cast[], marks[], beats[], tracks[]}` – nothing is charged yet · **AUTO:** resolves and records at once (`rating, breakdown, hint, …, autoResolved:true`) | AUTO ✔ |
+| `TAKE_COMPLETED` | `sessionId, filmId, stage, attempt, cameraCuts[{t,camera}], marks[{id,dt}], actionDt (seconds from perfect, or null if missed), durationMs` | `rating, breakdown{timing,cast,camera,story,investment,luck}, hint, cost, best, isBest, wallet, film` (charged once; `SESSION_EXPIRED` after a restart or a repeat) | ✔ |
 
 Persistence: after every mutating call the Kotlin side writes the snapshot (schema 4) atomically (`save.json`, previous kept as `save.prev.json`).

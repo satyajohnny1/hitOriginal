@@ -32,6 +32,12 @@ class ProtocolExamplesTest {
         val rule = q("LOCK_FINAL_CUT", "error-rule", """"filmId":"m1""""); check("error-rule-violation", rule, b.send(rule))
         val creds = Role.values().joinToString(",", "[", "]") { r -> val m = content.crew.filter { it.role == r.name }.minByOrNull { it.baseRate }!!; """{"role":"${r.name}","crewId":"${m.id}","primary":true}""" }
         val sign = q("SIGN_CONTRACT", "sign", """"filmId":"m1","credits":$creds"""); check("sign-contract", sign, b.send(sign))
-        val take = q("RECORD_CLASSIC_TAKE", "take", """"filmId":"m1","stage":1,"attempt":"a""""); check("classic-take", take, b.send(take))
+        val board = q("SET_STORYBOARD", "storyboard", """"filmId":"m1","cards":["EMOTION","ROMANCE","TWIST","REVENGE","SACRIFICE"]"""); check("set-storyboard", board, b.send(board))
+        val start = q("START_SHOOTING", "start-shooting", """"filmId":"m1","stage":3,"attempt":"a","mode":"DIRECT","timingWindow":"NORMAL""""); val startResp = b.send(start); check("start-shooting", start, startResp)
+        val sess = Json.parse(startResp).obj()["session"].obj()
+        val cuts = sess["beats"].arr().joinToString(",", "[", "]") { """{"t":${it.obj()["t"]},"camera":"${it.obj()["best"].arr()[0]}"}""" }; val marks = sess["marks"].arr().joinToString(",", "[", "]") { """{"id":"${it.obj()["id"]}","dt":0.05}""" }
+        val done = q("TAKE_COMPLETED", "take-completed", """"sessionId":"${sess["sessionId"]}","filmId":"m1","stage":3,"attempt":"a","cameraCuts":$cuts,"marks":$marks,"actionDt":0.04,"durationMs":23500"""); check("take-completed", done, b.send(done))
+        val auto = q("START_SHOOTING", "start-auto", """"filmId":"m1","stage":1,"attempt":"a","mode":"AUTO""""); check("start-shooting-auto", auto, b.send(auto))
+        val take = q("RECORD_CLASSIC_TAKE", "take", """"filmId":"m1","stage":2,"attempt":"a""""); check("classic-take", take, b.send(take))
     }
 }

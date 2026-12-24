@@ -56,6 +56,24 @@ if len(eco['progression']['levelThresholds']) != 12: err('12 level thresholds ex
 m = load('music.json')
 if len(m['bgm']) != 40 or len(m['titleSongs']) != 12: err('music catalogue size')
 
+# ---- scenes / choreography (Direct-mode shooting)
+sc = load('scenes.json'); clips = set(load('animations.json')['all']); cams = set(sc['cameras'])
+if len(sc['scenes']) != 50 or len({x['sceneId'] for x in sc['scenes']}) != 50: err('need 50 unique scenes (10 cards x 5 stages)')
+if {(x['cardId'], x['stage']) for x in sc['scenes']} != {(c['id'], st) for c in load('sceneCards.json')['cards'] for st in sc['stages']}: err('every card x stage needs exactly one scene')
+for x in sc['scenes']:
+    ch = x['choreography']; d = ch['durationSec']; sid = x['sceneId']
+    if not ch['marks'] or any(not (0 < m['t'] < d) for m in ch['marks']) or [m['t'] for m in ch['marks']] != sorted(m['t'] for m in ch['marks']): err(f'{sid}: marks must be sorted and inside the duration')
+    if len({m['id'] for m in ch['marks']}) != len(ch['marks']): err(f'{sid}: duplicate mark ids')
+    bt = [b['t'] for b in ch['beats']]
+    if bt[0] != 0 or bt != sorted(bt) or bt[-1] >= d: err(f'{sid}: beats must start at 0, be sorted and end inside the duration')
+    for b in ch['beats']:
+        if not b['best'] or not set(b['best'] + b['ok']) <= cams or set(b['best']) & set(b['ok']): err(f'{sid}: bad camera sets in beat {b}')
+    for r, tr in ch['tracks'].items():
+        if r not in x['roles']: err(f'{sid}: track for unknown role {r}')
+        if [k['t'] for k in tr] != sorted(k['t'] for k in tr) or any(k['clip'] not in clips for k in tr): err(f'{sid}: unsorted track or unknown clip for {r}')
+    for m in ch['marks']:
+        if not any(abs(m['t'] - k['t']) <= 12 for tr in ch['tracks'].values() for k in tr): err(f'{sid}: mark {m["id"]} has no nearby choreography key')
+
 if errors:
     print('VALIDATION FAILED:'); [print(' -', e) for e in errors]; sys.exit(1)
-print(f'content OK: {len(crew)} crew, {len(theatres)} theatres, {len(tiers["tiers"])} tiers, {len(envs)} environments')
+print(f'content OK: {len(sc["scenes"])} scenes, {len(crew)} crew, {len(theatres)} theatres, {len(tiers["tiers"])} tiers, {len(envs)} environments')

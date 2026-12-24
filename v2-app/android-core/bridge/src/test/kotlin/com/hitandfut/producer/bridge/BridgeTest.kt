@@ -36,7 +36,7 @@ class BridgeTest {
         assertEquals("UNSUPPORTED_VERSION", Json.parse(b.send(req("HELLO", version = 99))).obj().code())
         assertEquals("UNKNOWN_TYPE", b.call("DANCE").code())
         assertEquals("BAD_REQUEST", b.call("CREATE_FILM", """"filmId":"a"""").code())                                                 // missing fields
-        assertEquals("NOT_IMPLEMENTED", b.call("START_SHOOTING").code())
+        assertEquals("BAD_REQUEST", b.call("START_SHOOTING").code())                                                                // fields required
         assertTrue(b.send("{}").contains("\"ok\":false"))
     }
 
@@ -122,5 +122,47 @@ class BridgeTest {
         assertEquals("AT_END", b.call("SET_PAYOUT", """"mode":"AT_END"""")["mode"]); assertEquals(Payout.AT_END, b.studio.payout)
         assertEquals("BAD_REQUEST", b.call("SET_PAYOUT", """"mode":"SOMETIMES"""").code())
         assertEquals(3, b.read { s, d -> s.ledger.entries.size })          // start fund + daily + share
+    }
+
+    private fun readyFilm(b: GameCoreBridge) { b.call("CREATE_FILM", """"filmId":"m1","title":"T","genre":"ACTION","budget":40000000,"seed":7"""); b.call("SIGN_CONTRACT", """"filmId":"m1","credits":${cheapCredits(b)}""") }
+
+    @Test fun directShootingRoundTrip() {
+        val b = newBridge(); readyFilm(b)
+        assertTrue(b.call("SET_STORYBOARD", """"filmId":"m1","cards":["EMOTION","ROMANCE","TWIST","REVENGE","SACRIFICE"]""").ok())
+        val st = b.call("START_SHOOTING", """"filmId":"m1","stage":3,"attempt":"a","mode":"DIRECT","timingWindow":"NORMAL""""); assertTrue(st.ok())
+        val sess = st["session"].obj(); assertEquals("twist_interval_01", sess["sceneId"]); assertEquals(24.0, (sess["durationSec"] as Number).toDouble()); assertEquals(0.25, (sess["markWindowSec"] as Number).toDouble(), 1e-9)
+        assertTrue(sess["tracks"].arr().isNotEmpty()); assertEquals(3, sess["marks"].arr().size); assertEquals(2, sess["cast"].arr().size)
+        val walletBefore = (b.call("GET_SNAPSHOT")["wallet"] as Number).toLong()
+        val marks = sess["marks"].arr().joinToString(",", "[", "]") { """{"id":"${it.obj()["id"]}","dt":0.05}""" }
+        val cuts = sess["beats"].arr().joinToString(",", "[", "]") { """{"t":${it.obj()["t"]},"camera":"${it.obj()["best"].arr()[0]}"}""" }
+        val done = """"sessionId":"${sess["sessionId"]}","filmId":"m1","stage":3,"attempt":"a","cameraCuts":$cuts,"marks":$marks,"actionDt":0.04,"durationMs":23500"""
+        val r = b.call("TAKE_COMPLETED", done, id = "take-1"); assertTrue(r.ok(), r.toString())
+        val rating = (r["rating"] as Number).toDouble(); assertTrue(rating in 1.0..10.0); assertTrue(r["breakdown"].obj().keys.containsAll(listOf("timing", "cast", "camera", "story", "investment", "luck")))
+        assertEquals(walletBefore - (r["cost"] as Number).toLong(), (r["wallet"] as Number).toLong()); assertEquals(true, r["isBest"]); assertTrue((r["hint"] as String).isNotBlank())
+        assertEquals(r.toString(), b.call("TAKE_COMPLETED", done, id = "take-1").toString())                                       // replay by requestId
+        assertEquals("SESSION_EXPIRED", b.call("TAKE_COMPLETED", done, id = "take-2").code())                                       // a new request for a finished session
+        assertTrue(b.call("PRINT_STAGE", """"filmId":"m1","stage":3""").ok())
+        assertEquals(1, b.studio.films.getValue("m1").takeBreakdown.size)
+    }
+
+    @Test fun directTakeRejectsBadInputAndSessionMismatch() {
+        val b = newBridge(); readyFilm(b)
+        val sess = b.call("START_SHOOTING", """"filmId":"m1","stage":1,"attempt":"a","mode":"DIRECT"""")["session"].obj()
+        val sid = sess["sessionId"]
+        assertEquals("RULE_VIOLATION", b.call("TAKE_COMPLETED", """"sessionId":"$sid","filmId":"m1","stage":1,"attempt":"a","cameraCuts":[{"t":1,"camera":"DRONE"}],"marks":[],"actionDt":0""").code())
+        assertEquals("RULE_VIOLATION", b.call("TAKE_COMPLETED", """"sessionId":"$sid","filmId":"m1","stage":1,"attempt":"a","cameraCuts":[],"marks":[{"id":"zz","dt":0}],"actionDt":0""").code())
+        assertEquals("BAD_REQUEST", b.call("TAKE_COMPLETED", """"sessionId":"$sid","filmId":"m1","stage":2,"attempt":"a","cameraCuts":[],"marks":[],"actionDt":0""").code())
+        assertEquals("SESSION_EXPIRED", b.call("TAKE_COMPLETED", """"sessionId":"nope","filmId":"m1","stage":1,"attempt":"a","cameraCuts":[],"marks":[]""").code())
+        assertEquals("BAD_REQUEST", b.call("START_SHOOTING", """"filmId":"m1","stage":1,"attempt":"a","mode":"JOYSTICK"""").code())
+        assertEquals(0, b.studio.films.getValue("m1").takes.size); assertTrue(b.call("TAKE_COMPLETED", """"sessionId":"$sid","filmId":"m1","stage":1,"attempt":"a","cameraCuts":[],"marks":[],"actionDt":null""").ok())   // a missed action still scores
+    }
+
+    @Test fun autoDirectResolvesImmediatelyAndChargesOnce() {
+        val b = newBridge(); readyFilm(b)
+        val r = b.call("START_SHOOTING", """"filmId":"m1","stage":1,"attempt":"a","mode":"AUTO"""", id = "auto-1"); assertTrue(r.ok()); assertEquals(true, r["autoResolved"]); assertTrue((r["rating"] as Number).toDouble() in 1.0..10.0)
+        val bal = b.studio.balance(); assertEquals(bal, b.studio.balance())
+        assertEquals("RULE_VIOLATION", b.call("START_SHOOTING", """"filmId":"m1","stage":1,"attempt":"a","mode":"AUTO"""").code())   // already recorded
+        assertEquals(1, b.studio.films.getValue("m1").takes.size); assertTrue(saved.isNotEmpty())
+        val b2 = b.call("START_SHOOTING", """"filmId":"m1","stage":1,"attempt":"b","mode":"AUTO""""); assertTrue(b2.ok()); assertTrue((b2["cost"] as Number).toLong() > (r["cost"] as Number).toLong())
     }
 }

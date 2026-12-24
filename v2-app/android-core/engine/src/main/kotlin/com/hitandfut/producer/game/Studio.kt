@@ -33,6 +33,9 @@ class Film(val id: String, val title: String, val genre: String, val budget: Lon
     var sceneCosts: List<SceneCost> = emptyList()
     val takes = LinkedHashMap<String, Double>()            // "stage:attempt" -> rating
     val printed = LinkedHashSet<Int>()
+    val stageCards = LinkedHashMap<Int, String>()             // storyboard: stage 1..5 -> scene card id
+    val stageEnv = LinkedHashMap<Int, String>()               // location scout: stage -> environment id
+    val takeBreakdown = LinkedHashMap<String, Map<String, Double>>()   // "stage:attempt" -> score components (for the dailies screen)
     var spend = 0L                                         // cast + shooting (drives opening centres)
     var cut = 0.0; var sound = 0.0; var vfx = 0.0; var soundPaid = false; var vfxPaid = false
     var baseRate = 0.0; var polish = 0.0; var efficientBonus = 0.0
@@ -134,6 +137,28 @@ class Studio(val content: GameContent, val parity: ParityConfig = ParityConfig.L
         ledger.post(LedgerEntry("SHOOT:$filmId:$stage:$attempt", day, TxType.SHOOT, -cost, filmId))
         film.spend += cost; film.takes[key] = rating; film.state = FilmState.SHOOTING
         return rating
+    }
+
+
+    /** Storyboard (5 scene cards, one per stage) and optional locations; allowed until the first take is recorded. Idempotent. */
+    fun setStoryboard(filmId: String, cards: List<String>, environments: Map<Int, String> = emptyMap(), day: Int): Film {
+        val film = film(filmId)
+        need(film.state == FilmState.READY) { "storyboard can only be set after signing and before the first take (${film.state})" }
+        need(cards.size == 5) { "five cards required (one per stage)" }
+        val catalog = content.cards ?: throw RuleViolation("scene cards not loaded")
+        cards.forEach { c -> need(catalog.cards.any { it.id == c }) { "unknown scene card $c" } }
+        environments.forEach { (st, id) -> need(st in 1..5) { "bad stage $st" }; val e = content.environments.firstOrNull { it.id == id } ?: throw RuleViolation("unknown environment $id")
+            need(level() >= e.unlockLevel) { "${e.name} unlocks at level ${e.unlockLevel}" } }
+        film.stageCards.clear(); cards.forEachIndexed { i, c -> film.stageCards[i + 1] = c }
+        film.stageEnv.clear(); film.stageEnv.putAll(environments)
+        return film
+    }
+
+    /** Records a Direct/Auto take with its score components (same charging/idempotency rules as [recordTake]). */
+    fun recordScoredTake(filmId: String, stage: Int, attempt: Char, rating: Double, breakdown: Map<String, Double>, day: Int): Double {
+        val r = recordTake(filmId, stage, attempt, rating, day)
+        film(filmId).takeBreakdown.putIfAbsent("$stage:$attempt", breakdown)
+        return r
     }
 
     fun printStage(filmId: String, stage: Int): Film {

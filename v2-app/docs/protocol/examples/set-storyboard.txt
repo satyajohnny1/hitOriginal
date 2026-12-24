@@ -1,0 +1,4 @@
+// request
+{"protocolVersion":2,"type":"SET_STORYBOARD","requestId":"storyboard","filmId":"m1","cards":["EMOTION","ROMANCE","TWIST","REVENGE","SACRIFICE"]}
+// response
+{"protocolVersion":2,"type":"SET_STORYBOARD_OK","requestId":"storyboard","ok":true,"film":{"id":"m1","title":"Nela Raju","genre":"ACTION","state":"READY","budget":40000000,"castCost":24600000,"spend":24600000,"stagesPrinted":[],"takes":{},"sceneCosts":[[1842623,3701667,6523044],[1559029,3069890,5012846],[1744584,3747984,6436698],[1831652,3727797,6144026],[1757276,3459665,6011977],[1731038,3637368,6523251],[1645090,3318454,5657074],[1716693,3295844,5888001],[1769333,3570601,6081064]],"verdict":null,"finalRate":0.0,"relCentres":0,"releaseDay":0,"releasedDay":0,"cards":{"1":"EMOTION","2":"ROMANCE","3":"TWIST","4":"REVENGE","5":"SACRIFICE"},"environments":{},"centresFinal":0,"buzz":0.0,"profit":0}}

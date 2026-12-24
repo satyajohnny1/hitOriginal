@@ -122,3 +122,23 @@ Because runs are passive and settle weekly, even a 500-day run (8 h 20 m) only n
 
 **Active play per film** (design §6.3): develop 3–6 + pre-prod 1–2 + shoot 5–8 + post 3–4 = **12–20 minutes**, then promotion/release/run are passive. A level-3 studio (2 slots) can therefore have 1 film in production while others run.
 
+## H. The same targets through the *real* scoring engine
+
+Sections A–G model a player with abstract skill numbers. Here simulated players play every stage through `ShootingEngine` (the code Unity will call): camera cuts chosen with the stated accuracy, mark and ACTION taps with a random error of σ seconds, one re-shoot when a take is below 6.5. Windows: marks ±0.25 s, ACTION ±0.30 s (Normal difficulty). **The solver finds the tap error σ at which a competent player averages 3.3 (mid cast) and a skilled player 4.1 (star cast).**
+
+| Player | cast quality | target mean rating | solved tap error σ | what that means |
+|---|---|---|---|---|
+| Competent (60 % best camera) | median | 3.3 | **0.22 s** | typical tap lands within ±219 ms of perfect (1σ) |
+| Skilled (85 % best camera) | top 8 % | 4.1 | **0.07 s** | within ±73 ms |
+
+Reference points with those σ values (300 films each):
+
+| Check | mean final rating | hit-or-better % |
+|---|---|---|
+| Competent σ=0.22 | 3.31 | 0.3 |
+| Skilled σ=0.07 | 4.12 | 100.0 |
+| Skilled but median cast | 3.94 | 100.0 |
+| Competent but star cast | 3.47 | 10.7 |
+
+**Use in Phase 6/8:** design the sweet-spot so that an average player's tap error is ≈ 0.22 s (the mark window of ±0.25 s then gives timing ≈ 0.30) and a good player's ≈ 0.07 s; tune the Easy/Normal/Pro window scale (1.4 / 1.0 / 0.7) in play-tests until measured σ matches.
+
