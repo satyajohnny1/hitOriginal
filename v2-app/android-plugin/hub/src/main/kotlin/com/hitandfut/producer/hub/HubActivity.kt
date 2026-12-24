@@ -17,7 +17,10 @@ class HubActivity : ComponentActivity() {
         WindowCompat.setDecorFitsSystemWindows(window, false)
         WindowInsetsControllerCompat(window, window.decorView).apply { hide(WindowInsetsCompat.Type.systemBars()); systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE }
         val settings = SettingsStore(this)
-        val ctl = HubController(settings, filesDir, onExit = { finish() }, onOpenRoom = { room, film -> GameCoreBridgeHost.setPendingRoom(room, film); finish() })
+        val ctl = HubController(settings, filesDir, onExit = { finish() }, onOpenRoom = { room, film ->
+            // standalone demo (no Unity to return to): explain instead of closing the Hub
+            if (intent.getBooleanExtra("standalone", false)) Toast.makeText(this, "3D room \"$room\": Unity-only, not in this demo.", Toast.LENGTH_LONG).show()
+            else { GameCoreBridgeHost.setPendingRoom(room, film); finish() } })
         ctl.awaySince = intent.getIntExtra("awaySince", -1).takeIf { it >= 0 }
         setContent { HubApp(ctl, startConsent = !settings.bool("consentDone", false)) { settings.put("consentDone", true) } }
     }

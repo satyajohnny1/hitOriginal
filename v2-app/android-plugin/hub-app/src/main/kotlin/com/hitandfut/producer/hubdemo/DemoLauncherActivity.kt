@@ -19,8 +19,8 @@ class DemoLauncherActivity : Activity() {
             val demo = DemoStudio.build(content); val t0 = SystemClock.elapsedRealtime()
             // game days keep advancing while the demo runs: 1 real minute = 1 game day
             GameCoreBridgeHost.install(GameCoreBridge(content, nowDay = { demo.day + ((SystemClock.elapsedRealtime() - t0) / 60_000).toInt() }, snapshot = Snapshot.export(demo.studio)))
-            startActivity(Intent().setClassName(this, "com.hitandfut.producer.hub.HubActivity").putExtra("awaySince", demo.awaySinceDay))
-        } else startActivity(Intent().setClassName(this, "com.hitandfut.producer.hub.HubActivity"))
+            startActivity(Intent().setClassName(this, "com.hitandfut.producer.hub.HubActivity").putExtra("awaySince", demo.awaySinceDay).putExtra("standalone", true))
+        } else startActivity(Intent().setClassName(this, "com.hitandfut.producer.hub.HubActivity").putExtra("standalone", true))
         finish()
     }
 }
