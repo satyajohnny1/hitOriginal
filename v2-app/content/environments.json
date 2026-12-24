@@ -1,0 +1,4325 @@
+{
+ "source": "merged design §16.2",
+ "environments": [
+  {
+   "environmentId": "action_modern_city_street",
+   "index": 1,
+   "displayName": "Modern city street",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_industrial_warehouse",
+   "index": 2,
+   "displayName": "Industrial warehouse",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_factory_floor",
+   "index": 3,
+   "displayName": "Factory floor",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_shipping_dock_container_yard",
+   "index": 4,
+   "displayName": "Shipping dock / container yard",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_police_station_exterior",
+   "index": 5,
+   "displayName": "Police station exterior",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_prison_corridor_yard",
+   "index": 6,
+   "displayName": "Prison corridor / yard",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_highway_roadside",
+   "index": 7,
+   "displayName": "Highway roadside",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_underground_parking_garage",
+   "index": 8,
+   "displayName": "Underground parking garage",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_construction_site",
+   "index": 9,
+   "displayName": "Construction site",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "action_abandoned_commercial_building",
+   "index": 10,
+   "displayName": "Abandoned commercial building",
+   "genreTags": [
+    "ACTION",
+    "CRIME"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_traditional_family_home",
+   "index": 11,
+   "displayName": "Traditional family home",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_modern_apartment_living_room",
+   "index": 12,
+   "displayName": "Modern apartment living room",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_hospital_ward",
+   "index": 13,
+   "displayName": "Hospital ward",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_school_classroom",
+   "index": 14,
+   "displayName": "School classroom",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_college_corridor",
+   "index": 15,
+   "displayName": "College corridor",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_courtroom",
+   "index": 16,
+   "displayName": "Courtroom",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_railway_platform",
+   "index": 17,
+   "displayName": "Railway platform",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_government_office",
+   "index": 18,
+   "displayName": "Government office",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_village_home_courtyard",
+   "index": 19,
+   "displayName": "Village home courtyard",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "drama_farmhouse_veranda",
+   "index": 20,
+   "displayName": "Farmhouse veranda",
+   "genreTags": [
+    "DRAMA",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_seaside_beach",
+   "index": 21,
+   "displayName": "Seaside beach",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_hill_station_viewpoint",
+   "index": 22,
+   "displayName": "Hill-station viewpoint",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_flower_garden",
+   "index": 23,
+   "displayName": "Flower garden",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_college_campus_lawn",
+   "index": 24,
+   "displayName": "College campus lawn",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_rooftop_at_sunset",
+   "index": 25,
+   "displayName": "Rooftop at sunset",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_caf_interior",
+   "index": 26,
+   "displayName": "Café interior",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_lakeside_walkway",
+   "index": 27,
+   "displayName": "Lakeside walkway",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_rainy_city_street",
+   "index": 28,
+   "displayName": "Rainy city street",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_palace_garden",
+   "index": 29,
+   "displayName": "Palace garden",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "romance_city_park",
+   "index": 30,
+   "displayName": "City park",
+   "genreTags": [
+    "ROMANCE",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_wedding_function_hall",
+   "index": 31,
+   "displayName": "Wedding function hall",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_busy_local_market",
+   "index": 32,
+   "displayName": "Busy local market",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_small_restaurant",
+   "index": 33,
+   "displayName": "Small restaurant",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_bus_stop",
+   "index": 34,
+   "displayName": "Bus stop",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_hotel_lobby",
+   "index": 35,
+   "displayName": "Hotel lobby",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_apartment_corridor",
+   "index": 36,
+   "displayName": "Apartment corridor",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_office_floor",
+   "index": 37,
+   "displayName": "Office floor",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 1,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_village_square",
+   "index": 38,
+   "displayName": "Village square",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_community_function_stage",
+   "index": 39,
+   "displayName": "Community function stage",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "comedy_small_police_outpost",
+   "index": 40,
+   "displayName": "Small police outpost",
+   "genreTags": [
+    "COMEDY",
+    "FAMILY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_royal_palace_courtyard",
+   "index": 41,
+   "displayName": "Royal palace courtyard",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_fort_entrance",
+   "index": 42,
+   "displayName": "Fort entrance",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_ancient_village_street",
+   "index": 43,
+   "displayName": "Ancient village street",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_royal_court_hall",
+   "index": 44,
+   "displayName": "Royal court hall",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_historical_battlefield",
+   "index": 45,
+   "displayName": "Historical battlefield",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_temple_complex",
+   "index": 46,
+   "displayName": "Temple complex",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_ancient_market",
+   "index": 47,
+   "displayName": "Ancient market",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_stone_prison_dungeon",
+   "index": 48,
+   "displayName": "Stone prison dungeon",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_royal_garden",
+   "index": 49,
+   "displayName": "Royal garden",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "historical_military_encampment",
+   "index": 50,
+   "displayName": "Military encampment",
+   "genreTags": [
+    "HISTORICAL",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_haunted_mansion_exterior",
+   "index": 51,
+   "displayName": "Haunted mansion exterior",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_abandoned_hospital_corridor",
+   "index": 52,
+   "displayName": "Abandoned hospital corridor",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_cemetery",
+   "index": 53,
+   "displayName": "Cemetery",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_foggy_forest_path",
+   "index": 54,
+   "displayName": "Foggy forest path",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_old_bungalow_interior",
+   "index": 55,
+   "displayName": "Old bungalow interior",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_underground_tunnel",
+   "index": 56,
+   "displayName": "Underground tunnel",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_deserted_village_lane",
+   "index": 57,
+   "displayName": "Deserted village lane",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_abandoned_school",
+   "index": 58,
+   "displayName": "Abandoned school",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_basement_room",
+   "index": 59,
+   "displayName": "Basement room",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "horror_ruined_temple",
+   "index": 60,
+   "displayName": "Ruined temple",
+   "genreTags": [
+    "HORROR",
+    "MYSTERY"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_space_station_corridor",
+   "index": 61,
+   "displayName": "Space station corridor",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_spaceship_bridge",
+   "index": 62,
+   "displayName": "Spaceship bridge",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_futuristic_city_street",
+   "index": 63,
+   "displayName": "Futuristic city street",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_alien_planet_surface",
+   "index": 64,
+   "displayName": "Alien planet surface",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_research_laboratory",
+   "index": 65,
+   "displayName": "Research laboratory",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_robot_assembly_facility",
+   "index": 66,
+   "displayName": "Robot assembly facility",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_underground_science_bunker",
+   "index": 67,
+   "displayName": "Underground science bunker",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_mission_control_room",
+   "index": 68,
+   "displayName": "Mission control room",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_space_colony_habitat",
+   "index": 69,
+   "displayName": "Space colony habitat",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "scifi_futuristic_arena",
+   "index": 70,
+   "displayName": "Futuristic arena",
+   "genreTags": [
+    "SCIFI",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_magical_forest_clearing",
+   "index": 71,
+   "displayName": "Magical forest clearing",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_castle_throne_room",
+   "index": 72,
+   "displayName": "Castle throne room",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_dragon_cave",
+   "index": 73,
+   "displayName": "Dragon cave",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_enchanted_lake",
+   "index": 74,
+   "displayName": "Enchanted lake",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_mountain_kingdom_gate",
+   "index": 75,
+   "displayName": "Mountain kingdom gate",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_wizard_tower_interior",
+   "index": 76,
+   "displayName": "Wizard tower interior",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_mystical_temple",
+   "index": 77,
+   "displayName": "Mystical temple",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 8,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_underground_fantasy_hall",
+   "index": 78,
+   "displayName": "Underground fantasy hall",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_waterfall_valley",
+   "index": 79,
+   "displayName": "Waterfall valley",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "fantasy_fantasy_battlefield",
+   "index": 80,
+   "displayName": "Fantasy battlefield",
+   "genreTags": [
+    "FANTASY",
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_dense_jungle_trail",
+   "index": 81,
+   "displayName": "Dense jungle trail",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_desert_dunes",
+   "index": 82,
+   "displayName": "Desert dunes",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_mountain_pass",
+   "index": 83,
+   "displayName": "Mountain pass",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_waterfall_basin",
+   "index": 84,
+   "displayName": "Waterfall basin",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_natural_cave",
+   "index": 85,
+   "displayName": "Natural cave",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_tropical_island_beach",
+   "index": 86,
+   "displayName": "Tropical island beach",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_riverbank",
+   "index": 87,
+   "displayName": "Riverbank",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_snowy_mountain_camp",
+   "index": 88,
+   "displayName": "Snowy mountain camp",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_archaeological_ruins",
+   "index": 89,
+   "displayName": "Archaeological ruins",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "adventure_remote_forest_village",
+   "index": 90,
+   "displayName": "Remote forest village",
+   "genreTags": [
+    "ADVENTURE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_cricket_stadium",
+   "index": 91,
+   "displayName": "Cricket stadium",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_football_ground",
+   "index": 92,
+   "displayName": "Football ground",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_boxing_ring",
+   "index": 93,
+   "displayName": "Boxing ring",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_racing_circuit",
+   "index": 94,
+   "displayName": "Racing circuit",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_indoor_badminton_court",
+   "index": 95,
+   "displayName": "Indoor badminton court",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_kabaddi_arena",
+   "index": 96,
+   "displayName": "Kabaddi arena",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_training_gym",
+   "index": 97,
+   "displayName": "Training gym",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_swimming_pool_arena",
+   "index": 98,
+   "displayName": "Swimming pool arena",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_sports_press_conference_room",
+   "index": 99,
+   "displayName": "Sports press conference room",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "sports_stadium_dressing_room",
+   "index": 100,
+   "displayName": "Stadium dressing room",
+   "genreTags": [
+    "SPORTS",
+    "DRAMA"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_concert_stage",
+   "index": 101,
+   "displayName": "Concert stage",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_dance_studio",
+   "index": 102,
+   "displayName": "Dance studio",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_music_festival_ground",
+   "index": 103,
+   "displayName": "Music festival ground",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_theatre_auditorium",
+   "index": 104,
+   "displayName": "Theatre auditorium",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_rehearsal_room",
+   "index": 105,
+   "displayName": "Rehearsal room",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_rooftop_music_performance",
+   "index": 106,
+   "displayName": "Rooftop music performance",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_temple_festival_stage",
+   "index": 107,
+   "displayName": "Temple festival stage",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 5,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_nightclub_dance_floor",
+   "index": 108,
+   "displayName": "Nightclub dance floor",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_recording_studio",
+   "index": 109,
+   "displayName": "Recording studio",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "musical_college_cultural_stage",
+   "index": 110,
+   "displayName": "College cultural stage",
+   "genreTags": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_detective_office",
+   "index": 111,
+   "displayName": "Detective office",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_interrogation_room",
+   "index": 112,
+   "displayName": "Interrogation room",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_police_control_room",
+   "index": 113,
+   "displayName": "Police control room",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_city_alley_at_night",
+   "index": 114,
+   "displayName": "City alley at night",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_bank_lobby",
+   "index": 115,
+   "displayName": "Bank lobby",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_newsroom",
+   "index": 116,
+   "displayName": "Newsroom",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_underground_passage",
+   "index": 117,
+   "displayName": "Underground passage",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 2,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_luxury_hotel_corridor",
+   "index": 118,
+   "displayName": "Luxury hotel corridor",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_airport_terminal",
+   "index": 119,
+   "displayName": "Airport terminal",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  },
+  {
+   "environmentId": "crime_secure_evidence_room",
+   "index": 120,
+   "displayName": "Secure evidence room",
+   "genreTags": [
+    "CRIME",
+    "MYSTERY",
+    "ACTION"
+   ],
+   "stageTags": [
+    "INTRO",
+    "FIRST_HALF",
+    "INTERVAL",
+    "SECOND_HALF",
+    "CLIMAX"
+   ],
+   "timeVariants": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "weatherVariants": [
+    "CLEAR",
+    "CLOUDY",
+    "RAIN"
+   ],
+   "cameraPresetIds": [
+    "WIDE",
+    "MEDIUM",
+    "CLOSE_UP",
+    "LOW_ANGLE"
+   ],
+   "maxVisibleCharacters": 8,
+   "unlockLevel": 10,
+   "status": "planned"
+  }
+ ]
+}

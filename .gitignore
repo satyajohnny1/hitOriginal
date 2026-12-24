@@ -34,3 +34,6 @@ unity-project/.vs/
 
 # OS
 .DS_Store
+
+# private mappings (decision A3: real-name mapping is never committed)
+v2-app/tools/legacy-extractor/private/

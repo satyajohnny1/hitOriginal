@@ -1,0 +1,109 @@
+{
+ "source": "old/shootout.php",
+ "rateavgFormula": "(sum(best of 5 scenes) / 5) / 2, 2 decimals",
+ "verdicts": [
+  {
+   "name": "DISASTER",
+   "lo": null,
+   "hi": 1.5
+  },
+  {
+   "name": "UTTER FLOP",
+   "lo": 1.5,
+   "hi": 1.75
+  },
+  {
+   "name": "FLOP",
+   "lo": 1.75,
+   "hi": 2.75
+  },
+  {
+   "name": "BELOW AVERAGE",
+   "lo": 2.75,
+   "hi": 3
+  },
+  {
+   "name": "AVERAGE",
+   "lo": 3,
+   "hi": 3.25
+  },
+  {
+   "name": "ABOVE AVERAGE",
+   "lo": 3.25,
+   "hi": 3.65
+  },
+  {
+   "name": "HIT",
+   "lo": 3.65,
+   "hi": 4
+  },
+  {
+   "name": "SUPER HIT",
+   "lo": 4,
+   "hi": 4.2
+  },
+  {
+   "name": "BLOCKBUSTER",
+   "lo": 4.2,
+   "hi": 4.4
+  },
+  {
+   "name": "INDUSTRY HIT",
+   "lo": 4.4,
+   "hi": null
+  }
+ ],
+ "crewPoint": [
+  {
+   "lo": null,
+   "hi": 1.25,
+   "point": -5
+  },
+  {
+   "lo": 1.25,
+   "hi": 2.0,
+   "point": -4
+  },
+  {
+   "lo": 2.0,
+   "hi": 2.5,
+   "point": -3
+  },
+  {
+   "lo": 2.5,
+   "hi": 2.85,
+   "point": -2.5
+  },
+  {
+   "lo": 2.85,
+   "hi": 3,
+   "point": -2
+  },
+  {
+   "lo": 3.25,
+   "hi": 3.5,
+   "point": -1
+  },
+  {
+   "lo": 3.5,
+   "hi": 3.75,
+   "point": 1
+  },
+  {
+   "lo": 3.75,
+   "hi": 4.0,
+   "point": 2.5
+  },
+  {
+   "lo": 4.0,
+   "hi": 4.5,
+   "point": 3.5
+  },
+  {
+   "lo": 4.5,
+   "hi": null,
+   "point": 5
+  }
+ ],
+ "crewPointNote": "gap 3.0..3.25 falls to default 0; 3.25..3.5 is -1 (legacy quirk)"
+}

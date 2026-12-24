@@ -1,0 +1,114 @@
+{
+ "source": "old/shootout.php",
+ "basis": "actual spend (sofar) in rupees",
+ "brackets": [
+  {
+   "spendLt": 10000000,
+   "min": 40,
+   "max": 120
+  },
+  {
+   "spendGte": 10000000,
+   "spendLt": 30000000,
+   "min": 70,
+   "max": 185
+  },
+  {
+   "spendGte": 30000000,
+   "spendLt": 50000000,
+   "min": 125,
+   "max": 280
+  },
+  {
+   "spendGte": 50000000,
+   "spendLt": 80000000,
+   "min": 150,
+   "max": 350
+  },
+  {
+   "spendGte": 80000000,
+   "spendLt": 120000000,
+   "min": 200,
+   "max": 420
+  },
+  {
+   "spendGte": 120000000,
+   "spendLt": 150000000,
+   "min": 300,
+   "max": 490
+  },
+  {
+   "spendGte": 150000000,
+   "spendLt": 200000000,
+   "min": 400,
+   "max": 800
+  },
+  {
+   "spendGte": 200000000,
+   "spendLt": 300000000,
+   "min": 500,
+   "max": 900
+  },
+  {
+   "spendGte": 300000000,
+   "spendLt": 400000000,
+   "min": 800,
+   "max": 1200
+  },
+  {
+   "spendGte": 400000000,
+   "spendLt": 500000000,
+   "min": 800,
+   "max": 1400
+  },
+  {
+   "spendGte": 500000000,
+   "spendLt": 600000000,
+   "min": 1200,
+   "max": 1500
+  },
+  {
+   "spendGte": 600000000,
+   "spendLt": 750000000,
+   "min": 1500,
+   "max": 2000
+  },
+  {
+   "spendGte": 750000000,
+   "spendLt": 900000000,
+   "min": 2000,
+   "max": 2500
+  },
+  {
+   "spendGte": 900000000,
+   "spendLt": 1100000000,
+   "min": 2500,
+   "max": 3300
+  },
+  {
+   "spendGte": 1100000000,
+   "spendLt": 1250000000,
+   "min": 3200,
+   "max": 3800
+  },
+  {
+   "spendGte": 1250000000,
+   "spendLt": 1500000000,
+   "min": 3400,
+   "max": 4000
+  },
+  {
+   "spendGt": 1500000000,
+   "min": 3800,
+   "max": 4000
+  },
+  {
+   "fallback": true,
+   "min": 200,
+   "max": 2500
+  }
+ ],
+ "phpQuirks": [
+  "spend exactly 1500000000 matches no bracket and falls to the fallback rand(200,2500)"
+ ]
+}

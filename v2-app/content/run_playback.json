@@ -1,0 +1,170 @@
+{
+ "source": "old/runningAjax.php",
+ "segments": [
+  {
+   "dayLt": 7,
+   "dayOffset": 0,
+   "centVar": "rel",
+   "prefixColl": [],
+   "unit": null,
+   "centSwitchAfterDay": null,
+   "centSwitchVar": null,
+   "minCentOne": false
+  },
+  {
+   "dayLt": 14,
+   "dayOffset": 7,
+   "centVar": "wk1",
+   "prefixColl": [
+    "wk1"
+   ],
+   "unit": "wk2",
+   "centSwitchAfterDay": null,
+   "centSwitchVar": null,
+   "minCentOne": false
+  },
+  {
+   "dayLt": 21,
+   "dayOffset": 14,
+   "centVar": "wk2",
+   "prefixColl": [
+    "wk1",
+    "wk2"
+   ],
+   "unit": "d25",
+   "centSwitchAfterDay": null,
+   "centSwitchVar": null,
+   "minCentOne": false
+  },
+  {
+   "dayLt": 28,
+   "dayOffset": 14,
+   "centVar": "wk2",
+   "prefixColl": [
+    "wk1",
+    "wk2"
+   ],
+   "unit": "d25",
+   "centSwitchAfterDay": null,
+   "centSwitchVar": null,
+   "minCentOne": true
+  },
+  {
+   "dayLt": 51,
+   "dayOffset": 25,
+   "centVar": "d25",
+   "prefixColl": [
+    "wk1",
+    "wk2",
+    "d25"
+   ],
+   "unit": "d50",
+   "centSwitchAfterDay": 35,
+   "centSwitchVar": "d50",
+   "minCentOne": true
+  },
+  {
+   "dayLt": 75,
+   "dayOffset": 50,
+   "centVar": "d50",
+   "prefixColl": [
+    "wk1",
+    "wk2",
+    "d25",
+    "d50"
+   ],
+   "unit": "d75",
+   "centSwitchAfterDay": 53,
+   "centSwitchVar": "d75",
+   "minCentOne": true
+  },
+  {
+   "dayLt": 100,
+   "dayOffset": 75,
+   "centVar": "d75",
+   "prefixColl": [
+    "wk1",
+    "wk2",
+    "d25",
+    "d50",
+    "d75"
+   ],
+   "unit": "d100",
+   "centSwitchAfterDay": 78,
+   "centSwitchVar": "d100",
+   "minCentOne": true
+  },
+  {
+   "dayLt": 125,
+   "dayOffset": 100,
+   "centVar": "d100",
+   "prefixColl": [
+    "wk1",
+    "wk2",
+    "d25",
+    "d50",
+    "d75",
+    "d100"
+   ],
+   "unit": "d125",
+   "centSwitchAfterDay": 104,
+   "centSwitchVar": "d125",
+   "minCentOne": true
+  },
+  {
+   "dayLt": 150,
+   "dayOffset": 125,
+   "centVar": "d125",
+   "prefixColl": [
+    "wk1",
+    "wk2",
+    "d25",
+    "d50",
+    "d75",
+    "d100",
+    "d125"
+   ],
+   "unit": "d150",
+   "centSwitchAfterDay": 128,
+   "centSwitchVar": "d150",
+   "minCentOne": true
+  },
+  {
+   "dayLt": 175,
+   "dayOffset": 150,
+   "centVar": "d150",
+   "prefixColl": [
+    "wk1",
+    "wk2",
+    "d25",
+    "d50",
+    "d75",
+    "d100",
+    "d125",
+    "d150"
+   ],
+   "unit": "d175",
+   "centSwitchAfterDay": 154,
+   "centSwitchVar": "d175",
+   "minCentOne": true
+  }
+ ],
+ "unitDivisors": {
+  "wk1": 7,
+  "wk2": 7,
+  "d25": 11,
+  "d50": 25,
+  "d75": 25,
+  "d100": 25,
+  "d125": 25,
+  "d150": 25,
+  "d175": 25
+ },
+ "firstSegment": {
+  "dayLt": 7,
+  "centVar": "rel",
+  "collUnit": "wk1"
+ },
+ "tail": "for day >= 175 and < maxDays legacy returns total_coll (jump)",
+ "end": "day >= maxDays => status out, credit total once"
+}

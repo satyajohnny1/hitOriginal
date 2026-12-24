@@ -1,0 +1,60 @@
+{
+ "source": "old/makemovieAjax.php + old/ratingAjax.php",
+ "unitDivisor": 9,
+ "unitFormula": "(budget - castCost) / 9",
+ "scenesCharged": 5,
+ "scenesGenerated": 9,
+ "aMultiplier": 1.0,
+ "bMultiplier": 2.0,
+ "cMultiplier": 3.5,
+ "jitterPct": [
+  10,
+  20
+ ],
+ "jitterNet": "plus rand(10..20 %) minus rand(10..20 %)",
+ "parityQuirk": "b and c jitter use scene-1 cost_a for every scene",
+ "rolls": {
+  "a": [
+   10,
+   100
+  ],
+  "b": [
+   25,
+   100
+  ],
+  "c": [
+   40,
+   100
+  ],
+  "divisor": 10
+ },
+ "progressMap": {
+  "s1_a": 40,
+  "s1_b": 40,
+  "s1_c": 20,
+  "s2_a": 50,
+  "s2_b": 50,
+  "s2_c": 50,
+  "s3_a": 60,
+  "s3_b": 60,
+  "s3_c": 65,
+  "s4_a": 65,
+  "s4_b": 65,
+  "s4_c": 70,
+  "s5_a": 70,
+  "s5_b": 70,
+  "s5_c": 75,
+  "s6_a": 75,
+  "s6_b": 75,
+  "s6_c": 80,
+  "s7_a": 80,
+  "s7_b": 80,
+  "s7_c": 80,
+  "s8_a": 85,
+  "s8_b": 85,
+  "s8_c": 85,
+  "s9_a": 90,
+  "s9_b": 95,
+  "s9_c": 95
+ }
+}

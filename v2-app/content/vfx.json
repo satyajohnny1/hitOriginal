@@ -1,0 +1,106 @@
+{
+ "packs": [
+  {
+   "id": "rain_fog",
+   "name": "Rain & Fog",
+   "tier": "BASIC",
+   "costRupees": 500000,
+   "genreFit": [
+    "HORROR",
+    "ROMANCE",
+    "CRIME"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "impact_sparks",
+   "name": "Impact Sparks",
+   "tier": "BASIC",
+   "costRupees": 800000,
+   "genreFit": [
+    "ACTION",
+    "CRIME"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "slowmo_flare",
+   "name": "Slow-mo + Lens flare",
+   "tier": "PRO",
+   "costRupees": 2000000,
+   "genreFit": [
+    "ACTION",
+    "SPORTS"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "magic_orbs",
+   "name": "Magic Orbs",
+   "tier": "PRO",
+   "costRupees": 1800000,
+   "genreFit": [
+    "FANTASY"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "hologram_ui",
+   "name": "Hologram UI",
+   "tier": "PRO",
+   "costRupees": 2200000,
+   "genreFit": [
+    "SCIFI"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "explosion",
+   "name": "Explosion Pack",
+   "tier": "PREMIUM",
+   "costRupees": 4500000,
+   "genreFit": [
+    "ACTION",
+    "ADVENTURE"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "snow_dust",
+   "name": "Snow & Dust Storm",
+   "tier": "BASIC",
+   "costRupees": 600000,
+   "genreFit": [
+    "ADVENTURE"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks",
+   "tier": "PREMIUM",
+   "costRupees": 3500000,
+   "genreFit": [
+    "MUSICAL",
+    "ROMANCE"
+   ],
+   "status": "planned"
+  },
+  {
+   "id": "film_grain_grade",
+   "name": "Film grain + colour grade",
+   "tier": "PRO",
+   "costRupees": 1500000,
+   "genreFit": [
+    "DRAMA",
+    "HISTORICAL"
+   ],
+   "status": "planned"
+  }
+ ],
+ "particleCaps": {
+  "LOW": 300,
+  "MEDIUM": 800,
+  "HIGH": 1500
+ }
+}
